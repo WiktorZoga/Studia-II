@@ -9,11 +9,7 @@ logging.set_verbosity_error()
 MODEL_NAME = "sdadas/polish-gpt2-large"
 # MODEL_NAME = "flax-community/papuGaPT2"
 
-device = (
-    "mps"
-    if torch.backends.mps.is_available()
-    else ("cuda" if torch.cuda.is_available() else "cpu")
-)
+device = "mps"
 
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 model = AutoModelForCausalLM.from_pretrained(MODEL_NAME).to(device)

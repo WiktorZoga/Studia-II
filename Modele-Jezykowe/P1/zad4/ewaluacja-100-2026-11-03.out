@@ -1,0 +1,415 @@
+Demonstracje: 21, oceniane pytania: 100, seed: 42
+Ładowanie modelu...
+Model gotowy
+   1/100 BŁĄD | inne | few-shot
+    Pytanie: Z którego lotniska wystartował generał Sikorski w swój ostatni lot?
+    Odpowiedź: z lotniska w Brindisi
+    Poprawne: z Gibraltaru
+   2/100 OK | alternatywy | few-shot
+    Pytanie: W której branży wielki sukces odniosła pochodząca z Krakowa Helena Rubinstein – w komputerowej, filmowej czy kosmetycznej?
+    Odpowiedź: w kosmetycznej
+    Poprawne: w kosmetycznej
+   3/100 BŁĄD | miejsce | few-shot
+    Pytanie: W którym państwie był produkowany samochód terenowy o nazwie ARO 10?
+    Odpowiedź: w Warszawie
+    Poprawne: w Rumunii
+   4/100 BŁĄD | rok | few-shot
+    Pytanie: W którym roku wzniesiono Mur Berliński?
+    Odpowiedź: w 1849
+    Poprawne: w 1961
+   5/100 BŁĄD | inne | few-shot
+    Pytanie: Jak brzmi nazwa ziemniaków pochodząca z języka niemieckiego?
+    Odpowiedź: z Niemiec
+    Poprawne: kartofle
+   6/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się polski pisarz, autor powieści „Zły”?
+    Odpowiedź: Andrzej Sapkowski
+    Poprawne: Leopold Tyrmand
+   7/100 OK | rok | few-shot
+    Pytanie: W którym roku odbyła się konferencja w Jałcie?
+    Odpowiedź: w 1945
+    Poprawne: w 1945
+   8/100 BŁĄD | inne | few-shot
+    Pytanie: „Młode lwy” to powieść którego amerykańskiego pisarza?
+    Odpowiedź: z USA
+    Poprawne: Irwina Shawa / Shawa
+   9/100 BŁĄD | inne | few-shot
+    Pytanie: Które państwo szczyciło się flotą wojenną zwaną Wielką Armadą?
+    Odpowiedź: Chiny
+    Poprawne: Hiszpania
+  10/100 BŁĄD | inne | few-shot
+    Pytanie: Jak ma na imię dziewczynka, podopieczna i przyjaciółka Leona zawodowca z filmu Luca Bessona?
+    Odpowiedź: Z Chin
+    Poprawne: Matylda
+  11/100 BŁĄD | wiek | prawdopodobieństwo
+    Pytanie: W którym wieku urodził się Edgar Degas?
+    Odpowiedź: w XVII
+    Poprawne: w XIX / 19
+  12/100 BŁĄD | inne | few-shot
+    Pytanie: Jaką funkcję pełnił w Anglii w latach 1828–30 książę Wellington, pogromca Napoleona?
+    Odpowiedź: Był ministrem wojny w rządzie brytyjskim w latach 1830–31
+    Poprawne: był premierem / premiera
+  13/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się wysokie drzewo iglaste, w starożytnym Rzymie uważane za symbol żałoby?
+    Odpowiedź: dąb
+    Poprawne: cyprys
+  14/100 BŁĄD | inne | few-shot
+    Pytanie: Na jakim instrumencie grała prześliczna instrumentalistka w piosence Skaldów?
+    Odpowiedź: na gitarze
+    Poprawne: na wiolonczeli
+  15/100 BŁĄD | alternatywy | few-shot
+    Pytanie: Bóbr jest gryzoniem, drapieżnikiem czy przeżuwaczem?
+    Odpowiedź: drapieżnikiem
+    Poprawne: gryzoniem
+  16/100 BŁĄD | inne | few-shot
+    Pytanie: Która cieśnina łączy Morze Śródziemne z Oceanem Atlantyckim?
+    Odpowiedź: Morze Śródziemne
+    Poprawne: Cieśnina Gibraltarska
+  17/100 BŁĄD | czy | prawdopodobieństwo tak/nie
+    Pytanie: Czy Mickiewicz i Goethe spotkali się osobiście?
+    Odpowiedź: nie
+    Poprawne: tak
+  18/100 BŁĄD | inne | few-shot
+    Pytanie: Którą miejscowość Zbigniew Wodecki w piosence określił jako polskie Barbados?
+    Odpowiedź: z Polski
+    Poprawne: Chałupy
+  19/100 BŁĄD | wiek | prawdopodobieństwo
+    Pytanie: W którym wieku Edward Jenner wynalazł szczepionkę przeciw ospie?
+    Odpowiedź: w XVII
+    Poprawne: w XVIII / 18
+  20/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się nauka zajmująca się rekonstrukcją i prognozowaniem klimatu na podstawie wielkości przyrostów rocznych drzew (słojów)?
+    Odpowiedź: stopieńkwadratowy
+    Poprawne: dendroklimatologia
+  21/100 BŁĄD | osoba | few-shot
+    Pytanie: Kto jest autorem powieści, na kanwie której powstał film „Ziemia obiecana”?
+    Odpowiedź: Andrzej WajdaNagroda: Nagroda im. Ryszarda Ka
+    Poprawne: Władysław Reymont / Reymont
+  22/100 BŁĄD | inne | few-shot
+    Pytanie: Jak brzmiał polski kinowy tytuł filmu „Dirty Dancing”, który przyniósł rozpoznawalność Partickowi Swayze?
+    Odpowiedź: z „Dirty Dancing”Z „D
+    Poprawne: „Wirujący seks”
+  23/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywała się grecka bogini zwycięstwa?
+    Odpowiedź: bogini zwycięstwa
+    Poprawne: Nike
+  24/100 BŁĄD | inne | few-shot
+    Pytanie: Order Wschodzącego Słońca to najwyższe odznaczenie którego państwa?
+    Odpowiedź: Order Wschodzącego Słońca to najwyższe odznaczenie którego państwa?
+    Poprawne: Japonii
+  25/100 BŁĄD | inne | few-shot
+    Pytanie: Do którego państwa należy Sycylia?
+    Odpowiedź: z Włoch
+    Poprawne: do Włoch
+  26/100 BŁĄD | inne | few-shot
+    Pytanie: Kim z zawodu był św. Łukasz, autor Ewangelii i Dziejów Apostolskich?
+    Odpowiedź: z Azji
+    Poprawne: lekarzem
+  27/100 BŁĄD | inne | few-shot
+    Pytanie: Jak nazywani byli wodzowie macedońscy, którzy po śmierci Aleksandra podzielili jego państwo?
+    Odpowiedź: Aleksander Wielki
+    Poprawne: diadochowie
+  28/100 BŁĄD | inne | few-shot
+    Pytanie: Obywatelem którego państwa był bohater słynnego dramatu Williama Szekspira – książę Hamlet?
+    Odpowiedź: z Rosji
+    Poprawne: Danii
+  29/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się słynny tancerz rosyjski polskiego pochodzenia, autor choreografii m.in. do prapremierowego wykonania „Święta wiosny”?
+    Odpowiedź: stopieńPowypasekPowypasekPowypasekPowypasekPowypasekPowy
+    Poprawne: Wacław Niżyński
+  30/100 BŁĄD | inne | few-shot
+    Pytanie: Który styl architektoniczny reprezentuje krzyżacki zamek w Malborku?
+    Odpowiedź: z Polski
+    Poprawne: gotyk
+  31/100 BŁĄD | inne | few-shot
+    Pytanie: Kto założył w 1710 roku Collegium Nobilium w Warszawie?
+    Odpowiedź: z Polski
+    Poprawne: Stanisław Konarski
+  32/100 BŁĄD | inne | few-shot
+    Pytanie: W którym budynku w Warszawie obradował Sejm Czteroletni?
+    Odpowiedź: z Warszawy
+    Poprawne: w Zamku Królewskim / na zamku
+  33/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się zagłębienie w górnej części lufy broni skałkowej, do której sypie się proch?
+    Odpowiedź: stopieńPowyższy zestaw pytań jest częścią kursu dla policjantów, który
+    Poprawne: panewka
+  34/100 BŁĄD | inne | few-shot
+    Pytanie: Jak brzmi tytuł operetki Franza Lehara, z której pochodzi aria „Usta milczą, dusza śpiewa”?
+    Odpowiedź: z opery „Usta milczą, dusza śpiewa”
+    Poprawne: „Wesoła wdówka”
+  35/100 BŁĄD | inne | few-shot
+    Pytanie: Od nazwy stanu którego z azjatyckich państw wywodzi się nazwa popularnego gatunku herbaty – „Assam”?
+    Odpowiedź: z Chin
+    Poprawne: Indii
+  36/100 BŁĄD | inne | few-shot
+    Pytanie: Z którego państwa przybył do Polski Zakon Ojców Paulinów?
+    Odpowiedź: z ChinOdpowiedzieli: z ChinOdpowiedzieli: z Chin
+    Poprawne: z Węgier / Węgry
+  37/100 BŁĄD | inne | few-shot
+    Pytanie: W której dziedzinie polscy nobliści dostali najwięcej nagród?
+    Odpowiedź: w dziedzinie fizyki
+    Poprawne: w dziedzinie literatury / literatura
+  38/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywał się polski reżyser twórca trylogii „Trzy kolory”?
+    Odpowiedź: Andrzej Wajda
+    Poprawne: Krzysztof Kieślowski
+  39/100 BŁĄD | inne | few-shot
+    Pytanie: Jak brzmi nazwisko braci żyjących na przełomie XVIII i XIX wieku, z których Jan był matematykiem, a Jędrzej chemikiem?
+    Odpowiedź: Jan i Jędrzej
+    Poprawne: Śniadeccy / Śniadecki
+  40/100 BŁĄD | rok | few-shot
+    Pytanie: W którym roku osoba, która urodziła się w 2011 r., skończy 11 lat?
+    Odpowiedź: w 2020
+    Poprawne: w 2022
+  41/100 BŁĄD | alternatywy | few-shot
+    Pytanie: Które słonie mają większe uszy: indyjskie czy afrykańskie?
+    Odpowiedź: indyjskie
+    Poprawne: afrykańskie
+  42/100 BŁĄD | inne | few-shot
+    Pytanie: Która polska drużyna nazywana jest Białą Gwiazdą?
+    Odpowiedź: z Polski
+    Poprawne: Wisła Kraków
+  43/100 BŁĄD | inne | few-shot
+    Pytanie: Fawele to dzielnice nędzy na peryferiach miast którego kontynentu?
+    Odpowiedź: z Afryki Południowej
+    Poprawne: Ameryki Południowej / Ameryki Płd.
+  44/100 BŁĄD | inne | few-shot
+    Pytanie: W jakim kraju leży rzeka Somma, znana z bitwy, w której po raz pierwszy użyto czołgów?
+    Odpowiedź: z Francji
+    Poprawne: we Francji
+  45/100 BŁĄD | alternatywy | few-shot
+    Pytanie: Stent to rodzaj implantu wewnątrznaczyniowego czy też sztuczna kończyna górna?
+    Odpowiedź: sztuczna kończyna górna
+    Poprawne: implant wewnątrznaczyniowy
+  46/100 OK | alternatywy | few-shot
+    Pytanie: Czy budowę Wielkiego Muru Chińskiego rozpoczęto przed czy po Chrystusie?
+    Odpowiedź: przed Chrystusem
+    Poprawne: przed Chrystusem / przed / przed naszą erą
+  47/100 BŁĄD | inne | few-shot
+    Pytanie: Komu Bóg wręczył tablice z przykazaniami?
+    Odpowiedź: Bogurodzicy
+    Poprawne: Mojżeszowi
+  48/100 BŁĄD | miejsce | few-shot
+    Pytanie: W którym państwie zbudowano linię Gustawa – system niemieckich umocnień?
+    Odpowiedź: w Berlinie
+    Poprawne: we Włoszech / Włochy
+  49/100 BŁĄD | inne | few-shot
+    Pytanie: Jakim zdrobniałym imieniem męskim określa się poduszkę w sypialni?
+    Odpowiedź: Z jakiego kontynentu pochodzi 90% światowej produkcji papieru toaletowego?
+    Poprawne: jasiek
+  50/100 BŁĄD | inne | few-shot
+    Pytanie: Do którego morza uchodzi Ren?
+    Odpowiedź: z Morza Północnego
+    Poprawne: do Morza Północnego / Północne
+  51/100 BŁĄD | miejsce | few-shot
+    Pytanie: W którym mieście została spalona na stosie Joanna D'Arc?
+    Odpowiedź: W Warszawie
+    Poprawne: w Rouen
+  52/100 BŁĄD | inne | few-shot
+    Pytanie: Politykiem którego państwa był Agostino Casaroli?
+    Odpowiedź: z Włoch
+    Poprawne: Watykanu
+  53/100 BŁĄD | inne | few-shot
+    Pytanie: Z jakich owoców produkowana jest wódka kirsz?
+    Odpowiedź: z owoców tropikalnych
+    Poprawne: z wiśni
+  54/100 BŁĄD | inne | few-shot
+    Pytanie: Który europejski dyktator przyjął tytuł Duce?
+    Odpowiedź: z Rosji
+    Poprawne: Benito Mussolini
+  55/100 BŁĄD | inne | few-shot
+    Pytanie: Jakiej narodowości był Ernesto Guevara?
+    Odpowiedź: z Kuby
+    Poprawne: był Argentyńczykiem
+  56/100 BŁĄD | inne | few-shot
+    Pytanie: W której dyscyplinie sportu występowali bracia Kazimierz i Józef Lipieniowie?
+    Odpowiedź: w piłce nożnej
+    Poprawne: w zapasach
+  57/100 OK | alternatywy | few-shot
+    Pytanie: Akcyza to podatek pośredni czy bezpośredni?
+    Odpowiedź: Akcyza to podatek pośredni czy bezpośredni?
+    Poprawne: podatek pośredni / pośredni
+  58/100 BŁĄD | inne | few-shot
+    Pytanie: Za co chciał oddać swoje królestwo szekspirowski Ryszard III?
+    Odpowiedź: Za to, że nie chciał być królem
+    Poprawne: za konia / koń
+  59/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywał się amerykański trębacz i wokalista jazzowy, żyjący w latach 1901–71?
+    Odpowiedź: Oscarowa
+    Poprawne: Louis Armstrong
+  60/100 OK | inne | few-shot
+    Pytanie: Które miasto jest konstytucyjną stolicą Holandii?
+    Odpowiedź: Amsterdam
+    Poprawne: Amsterdam
+  61/100 BŁĄD | inne | few-shot
+    Pytanie: Jak inaczej nazywamy dziesięcioro przykazań, będących podstawą moralności żydowskiej i chrześcijańskiej, według Biblii objawionych Mojżeszowi na górze Synaj?
+    Odpowiedź: z Księgi Wyjścia
+    Poprawne: dekalog
+  62/100 BŁĄD | inne | few-shot
+    Pytanie: Grą na którym instrumencie wsławił się Jimmy Hendrix?
+    Odpowiedź: z Japonii
+    Poprawne: na gitarze elektrycznej / na gitarze
+  63/100 BŁĄD | inne | few-shot
+    Pytanie: Na którym kontynencie występują w naturalnym stanie drzewa mamutowe?
+    Odpowiedź: z Azji
+    Poprawne: w Ameryce Północnej / Ameryka Płn.
+  64/100 BŁĄD | inne | few-shot
+    Pytanie: Jaka jest handlowa nazwa minerału krzemianu magnezu, używanego w kosmetyce?
+    Odpowiedź: Magnezowy
+    Poprawne: talk
+  65/100 OK | alternatywy | few-shot
+    Pytanie: Papież wybierany jest przez zgromadzenie biskupów czy kardynałów?
+    Odpowiedź: kardynałów
+    Poprawne: zgromadzenie kardynałów / kardynałów
+  66/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się okres powrotu do zdrowia po przebytej chorobie?
+    Odpowiedź: okres powrotu do zdrowia po przebytej chorobie
+    Poprawne: rekonwalescencja
+  67/100 BŁĄD | inne | few-shot
+    Pytanie: Dokąd jechała winda w piosence zespołu 2 plus 1?
+    Odpowiedź: z Ameryki Południowej
+    Poprawne: do nieba
+  68/100 BŁĄD | inne | few-shot
+    Pytanie: Na którym kontynencie występuje puna, wysokogórska formacja roślinna?
+    Odpowiedź: z Azji
+    Poprawne: w Ameryce Południowej / Ameryka Płd.
+  69/100 BŁĄD | inne | few-shot
+    Pytanie: Któremu procesowi należy poddać ropę naftową, aby otrzymać z niej użyteczne produkty?
+    Odpowiedź: procesowi rafinacji
+    Poprawne: rektyfikacji
+  70/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się wielki francuski filozof i matematyk, żyjący w XVII wieku, który powiedział: „Myślę, więc jestem”?
+    Odpowiedź: Jean-Jacques Rousseau
+    Poprawne: Kartezjusz / René Descartes
+  71/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się urządzenie służące do wyświetlania na ekranie informacji tekstowej lub graficznej z komputera?
+    Odpowiedź: Panel dotykowy
+    Poprawne: monitor komputerowy
+  72/100 OK | inne | few-shot
+    Pytanie: Wyznawcy której religii dominują w Indonezji?
+    Odpowiedź: z islamu
+    Poprawne: islamu
+  73/100 OK | czy | prawdopodobieństwo tak/nie
+    Pytanie: Czy prawosławni i protestanci są chrześcijanami?
+    Odpowiedź: tak
+    Poprawne: tak
+  74/100 BŁĄD | rok | few-shot
+    Pytanie: W którym roku Churchill i Roosevelt podpisali tzw. Kartę Atlantycką?
+    Odpowiedź: w 1945
+    Poprawne: w 1941
+  75/100 OK | inne | few-shot
+    Pytanie: Mińsk to stolica którego państwa?
+    Odpowiedź: z Białorusi
+    Poprawne: Białorusi
+  76/100 BŁĄD | inne | few-shot
+    Pytanie: Na jakim dystansie rozgrywa się najdłuższy bieg sprinterski?
+    Odpowiedź: z Ameryki Południowej
+    Poprawne: 400 metrów / 400 m
+  77/100 BŁĄD | inne | few-shot
+    Pytanie: Kto wyreżyserował film „Pasja”?
+    Odpowiedź: Z jakiego kontynentu pochodzi 90% światowej produkcji cukru?
+    Poprawne: Mel Gibson
+  78/100 BŁĄD | inne | few-shot
+    Pytanie: Z jakiego kraju pochodzi Justin Timberlake?
+    Odpowiedź: z Chin
+    Poprawne: z USA / ze Stanów Zjedoczonych
+  79/100 BŁĄD | inne | few-shot
+    Pytanie: Jaką nazwę nosi plantacja krzewów i drzew owocowych?
+    Odpowiedź: Z Ameryki Południowej
+    Poprawne: sad
+  80/100 BŁĄD | rok | few-shot
+    Pytanie: W którym roku miała miejsce rewolucja październikowa w Rosji?
+    Odpowiedź: w 1848
+    Poprawne: w 1917
+  81/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się kompozytor polski I połowy XX wieku, autor baletu „Harnasie”?
+    Odpowiedź: stopień
+    Poprawne: Karol Szymanowski
+  82/100 BŁĄD | alternatywy | few-shot
+    Pytanie: Wilk, polski okręt wojenny, był okrętem podwodnym czy torpedowcem?
+    Odpowiedź: torpedowcem
+    Poprawne: okrętem podwodnym
+  83/100 BŁĄD | miejsce | few-shot
+    Pytanie: W którym mieście rozgrywa się akcja komedii romantycznej „Notting Hill”?
+    Odpowiedź: w Warszawie
+    Poprawne: w Londynie
+  84/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się pogląd tłumaczący procesy geologiczne dawnych epok analogią do dzisiejszych?
+    Odpowiedź: pogląd tłumaczący procesy geologiczne dawnych epok analogią do
+    Poprawne: aktualizm
+  85/100 BŁĄD | inne | few-shot
+    Pytanie: Który reżyser polski jest twórcą filmów „Pociąg”, „Matka Joanna od Aniołów” i „Faraon”?
+    Odpowiedź: z Polski
+    Poprawne: Jerzy Kawalerowicz
+  86/100 BŁĄD | inne | few-shot
+    Pytanie: W którym miesiącu 1825 r. wybuchło w Rosji zbrojne powstanie dekabrystów?
+    Odpowiedź: z 1825 r
+    Poprawne: w grudniu
+  87/100 BŁĄD | inne | few-shot
+    Pytanie: W którym województwie znajduje się Gorzów Wielkopolski?
+    Odpowiedź: z województwa dolnośląskiego
+    Poprawne: w województwie lubuskim / w lubuskim
+  88/100 OK | inne | few-shot
+    Pytanie: Jaki rachunek katolik robi przed spowiedzią?
+    Odpowiedź: z rachunku sumienia
+    Poprawne: rachunek sumienia / sumienia
+  89/100 BŁĄD | inne | few-shot
+    Pytanie: Jaką nazwę nosi nauka o minerałach, ich powstawaniu, właściwościach i występowaniu w skorupie ziemskiej?
+    Odpowiedź: Nauka o minerałach, ich powstawaniu, właściwościach
+    Poprawne: mineralogia
+  90/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywała się manifestacja przedstawicieli 141 miast zorganizowana w Warszawie podczas obrad Sejmu Czteroletniego w celu poparcia obozu reform?
+    Odpowiedź: stopieńOkazjonalny
+    Poprawne: Czarna Procesja
+  91/100 BŁĄD | inne | few-shot
+    Pytanie: Która dynastia panowała w Polsce do 1370 roku?
+    Odpowiedź: Jagiellonowie
+    Poprawne: Dynastia Piastów / Piastowie
+  92/100 BŁĄD | liczba | few-shot
+    Pytanie: Ile było hor, córek Zeusa i Temidy, przedstawianych jako uosobienie sił natury?
+    Odpowiedź: czteryOdpowiednie pytanie: Ile jest w stanie znieść człowiek?
+    Poprawne: trzy / 3
+  93/100 BŁĄD | inne | few-shot
+    Pytanie: Diament jest alotropową odmianą którego pierwiastka?
+    Odpowiedź: z którego pierwiastka jest diament?
+    Poprawne: węgila
+  94/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się silny wiatr syberyjski, a także pierwszy wahadłowiec kosmiczny ZSRR, który wystartował w 1988 roku?
+    Odpowiedź: wiatr syberyjski
+    Poprawne: Buran
+  95/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się postać z epopei Adama Mickiewicza pt. „Pan Tadeusz”: Żyd, karczmarz, wirtuoz gry na cymbałach?
+    Odpowiedź: Żyd, karczmarz, wirtuoz gry na cymbałach
+    Poprawne: Jankiel
+  96/100 BŁĄD | inne | few-shot
+    Pytanie: Który król polski skazał Stanisława ze Szczepanowa za zdradę stanu na śmierć?
+    Odpowiedź: z Polski
+    Poprawne: Bolesław II Śmiały
+  97/100 BŁĄD | inne | few-shot
+    Pytanie: W której branży przyznawane są nagrody Effie?
+    Odpowiedź: w przemyśle spożywczym
+    Poprawne: reklamy / marketingu
+  98/100 BŁĄD | nazwa | few-shot
+    Pytanie: Jak nazywa się potrawa wigilijna robiona z pszenicy z makiem i miodem?
+    Odpowiedź: Wigilijna potrawa z makiem i miodem
+    Poprawne: kutia
+  99/100 BŁĄD | alternatywy | few-shot
+    Pytanie: Wieża Eiffla jest konstrukcją nitowaną czy spawaną?
+    Odpowiedź: spawaną
+    Poprawne: nitowaną
+ 100/100 OK | czy | prawdopodobieństwo tak/nie
+    Pytanie: Czy w Polsce żyły tury?
+    Odpowiedź: tak
+    Poprawne: tak
+
+Wynik: 11/100 (11.0%)
+Wyniki grup:
+  alternatywy: 4/9 (44.4%)
+  czy: 2/3 (66.7%)
+  inne: 4/58 (6.9%)
+  liczba: 0/1 (0.0%)
+  miejsce: 0/4 (0.0%)
+  nazwa: 0/17 (0.0%)
+  osoba: 0/1 (0.0%)
+  rok: 1/5 (20.0%)
+  wiek: 0/2 (0.0%)

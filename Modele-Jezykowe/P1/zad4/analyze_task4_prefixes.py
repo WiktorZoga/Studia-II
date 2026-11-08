@@ -25,6 +25,7 @@ def main():
     print("\nWybrane grupy:")
     for group, group_prefixes in GROUPS.items():
         print(f"{group:<12} {counts[group]:>4}   {', '.join(group_prefixes)}")
+    print(f"{'alternatywy':<12} {counts['alternatywy']:>4}")
     print(f"{'inne':<12} {counts['inne']:>4}")
 
 

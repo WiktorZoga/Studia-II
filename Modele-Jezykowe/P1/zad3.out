@@ -1,0 +1,9 @@
+--- Ewaluacja: Metoda 1: Całkowity Loss zdania ---
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+Skuteczność (Metoda 1: Całkowity Loss zdania): 57.50% (230/400)
+
+--- Ewaluacja: Metoda 2: Prawdopodobieństwo całej etykiety ---
+Skuteczność (Metoda 2: Prawdopodobieństwo całej etykiety): 50.00% (200/400)
+
+--- Ewaluacja: Metoda 3: Opinia po prefiksie ---
+Skuteczność (Metoda 3: Opinia po prefiksie): 72.50% (290/400)

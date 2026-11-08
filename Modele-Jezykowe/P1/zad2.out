@@ -1,0 +1,37 @@
+zoga@mac Modele-Jezykowe % uv run P1/zad2.py
+Loading weights: 100%|████████████| 436/436 [00:00<00:00, 8699.47it/s]
+--------------------------------------------------
+Liczba wariantów: 120
+1. [loss: 3.3016] Miała babuleńka dwa rogate koziołki.
+2. [loss: 3.5384] Miała babuleńka dwa koziołki rogate.
+3. [loss: 3.6205] Babuleńka miała dwa rogate koziołki.
+4. [loss: 3.7928] Miała babuleńka rogate dwa koziołki.
+5. [loss: 3.8123] Babuleńka miała dwa koziołki rogate.
+--------------------------------------------------
+Liczba wariantów: 120
+1. [loss: 4.0075] Wiewiórki zaczepiają przechodniów w parku.
+2. [loss: 4.1279] Przechodniów zaczepiają wiewiórki w parku.
+3. [loss: 4.1672] Wiewiórki w parku zaczepiają przechodniów.
+4. [loss: 4.2151] Przechodniów zaczepiają w parku wiewiórki.
+5. [loss: 4.3297] Zaczepiają przechodniów w parku wiewiórki.
+--------------------------------------------------
+Liczba wariantów: 720
+1. [loss: 4.4861] Która jest teraz godzina dzień dobry.
+2. [loss: 4.6397] Która teraz jest godzina dzień dobry.
+3. [loss: 4.6972] Teraz która jest godzina dzień dobry.
+4. [loss: 4.8809] Godzina dzień dobry która jest teraz.
+5. [loss: 4.9188] Dzień dobry która jest teraz godzina.
+--------------------------------------------------
+Liczba wariantów: 24
+1. [loss: 4.9518] Śpi kot na kanapie.
+2. [loss: 5.1055] Kot śpi na kanapie.
+3. [loss: 5.1402] Na kanapie śpi kot.
+4. [loss: 5.8229] Śpi na kanapie kot.
+5. [loss: 6.0018] Kot na kanapie śpi.
+--------------------------------------------------
+Liczba wariantów: 12
+1. [loss: 4.6099] Bardzo bardzo lubię kawę.
+2. [loss: 5.1159] Kawę bardzo lubię bardzo.
+3. [loss: 5.2358] Kawę bardzo bardzo lubię.
+4. [loss: 5.3354] Lubię bardzo bardzo kawę.
+5. [loss: 5.5946] Kawę lubię bardzo bardzo.
