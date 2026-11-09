@@ -15,13 +15,6 @@ if tokenizer.pad_token_id is None:
 
 
 def continuation_scores(pairs):
-    """Logarytm prawdopodobieństwa dopisku przy ustalonym początku.
-
-    Zwraca sumę i średnią na token. Suma to prawdopodobieństwo całego
-    dopisku. Średnia przydaje się, gdy model tnie porównywane słowa na
-    różną liczbę kawałków i sama suma karze podział, a nie treść.
-    Pary liczymy partiami; dla jednej opinii wynik jest ten sam.
-    """
     encoded = []
     for context, continuation in pairs:
         encoded.append((
@@ -58,12 +51,6 @@ def continuation_scores(pairs):
             means.append(total / len(continuation))
     return sums, means
 
-
-# Trzy konstrukcje tego samego pomysłu: dopisujemy ocenę i porównujemy,
-# który dopisek jest prawdopodobniejszy. Bez few-shot.
-# „sum” = prawdopodobieństwo całego dopisku.
-# „mean” = średnia na token, gdy wielka litera tnie słowa na nierówne kawałki
-# („Pole”+„cam” wobec „Od”+„ra”+„dzam”).
 CONSTRUCTIONS = [
     (
         "W skrócie: polecam / nie polecam",
@@ -110,7 +97,6 @@ def majority(votes):
 
 
 def evaluate_all(dataset):
-    """Każda konstrukcja głosuje. Przy trzech głosach zawsze jest większość."""
     print("\n--- Ewaluacja ---")
     reviews = [review for review, _ in dataset]
     columns = []
