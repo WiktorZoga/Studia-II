@@ -7,11 +7,17 @@ build, game references, and [post-mortem research](soak-overflow/RESEARCH.md).
 Course materials and development history remain outside the game project.
 Start with `soak-overflow/README.md` to understand and run the bot.
 
+Current priority: [Fall Challenge 2026 / TryAngle Catch](docs/fall-challenge-2026-setup.md),
+in the private [codingame repository](https://github.com/WiktorZoga/codingame).
+Local referee matches now run through the professor's benchmarker; the
+[autonomous workflow](docs/automated-challenge-workflow.md) remains the implementation plan.
+Soak Overflow remains available for a later return.
+
 ## Course work
 
 - [Assignment 1](P1/README.md): game choice and Bronze; due October 21, 14:00.
 - [Assignment 2](P2/README.md): local testing, measured improvements, and Silver;
-  due November 4, 14:00. Start here for the current work.
+  due November 4, 14:00.
 - [Lecture 1 notes](docs/course/lecture-1.md) and
   [Lecture 2 notes](docs/course/lecture-2.md).
 
