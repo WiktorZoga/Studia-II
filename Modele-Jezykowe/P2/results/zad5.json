@@ -1,0 +1,247 @@
+{
+  "task": 5,
+  "prefix_file": "data/prefixes_demo.txt",
+  "prefix": "Pewien polski polityk",
+  "dataset_kind": "demo",
+  "seed": 42,
+  "model": {
+    "model": "flax-community/papuGaPT2",
+    "revision": null,
+    "parameters": 124439808,
+    "device": "cpu",
+    "versions": {
+      "torch": "2.14.1",
+      "transformers": "5.18.0",
+      "python": "3.12.13"
+    },
+    "context_length": 1024,
+    "load_seconds": 0.2941228329727892
+  },
+  "temperature": 0.8,
+  "min_new_words": 2,
+  "scoring": "mean original LM log-p minus mean positive log-p drops exceeding 3 nats",
+  "methods": {
+    "top_k": {
+      "top_k": 40,
+      "top_p": 1.0,
+      "candidates": [
+        {
+          "text": "Pewien polski polityk powiedział poirytowany panujący przedwyborczym powodzeniem PiSowi.",
+          "valid": true,
+          "failure": null,
+          "token_ids": [
+            3741,
+            291,
+            49595,
+            4589,
+            10010,
+            558,
+            585,
+            46914,
+            2842,
+            10031,
+            6835,
+            449,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -3.849694013595581,
+            -5.813007354736328,
+            -7.148669242858887,
+            -1.025640845298767,
+            -7.682336807250977,
+            -2.5701828002929688,
+            -7.675945281982422,
+            -2.6117093563079834,
+            -1.0691239833831787,
+            -6.5810065269470215,
+            -4.346539497375488,
+            -3.97941517829895,
+            -3.300764560699463
+          ],
+          "log_likelihood": -57.654035449028015,
+          "mean_log_probability": -4.434925803771386,
+          "abrupt_drop_penalty": 0.6364877682465774,
+          "selection_score": -5.071413572017963
+        },
+        {
+          "text": "Pewien polski polityk powiedział posłom PRL przez przypadek.",
+          "valid": true,
+          "failure": null,
+          "token_ids": [
+            3741,
+            291,
+            2182,
+            81,
+            13723,
+            500,
+            11859,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -3.849694013595581,
+            -5.813007354736328,
+            -4.641177177429199,
+            -0.0011393491877242923,
+            -6.648453235626221,
+            -7.424813747406006,
+            -5.166319370269775,
+            -2.688387870788574
+          ],
+          "log_likelihood": -36.23299211903941,
+          "mean_log_probability": -4.529124014879926,
+          "abrupt_drop_penalty": 0.45591423580481205,
+          "selection_score": -4.985038250684738
+        }
+      ],
+      "best": {
+        "text": "Pewien polski polityk powiedział posłom PRL przez przypadek.",
+        "valid": true,
+        "failure": null,
+        "token_ids": [
+          3741,
+          291,
+          2182,
+          81,
+          13723,
+          500,
+          11859,
+          18
+        ],
+        "original_token_log_probabilities": [
+          -3.849694013595581,
+          -5.813007354736328,
+          -4.641177177429199,
+          -0.0011393491877242923,
+          -6.648453235626221,
+          -7.424813747406006,
+          -5.166319370269775,
+          -2.688387870788574
+        ],
+        "log_likelihood": -36.23299211903941,
+        "mean_log_probability": -4.529124014879926,
+        "abrupt_drop_penalty": 0.45591423580481205,
+        "selection_score": -4.985038250684738
+      }
+    },
+    "top_p": {
+      "top_k": 0,
+      "top_p": 0.9,
+      "candidates": [
+        {
+          "text": "Pewien polski polityk powiedział publicznie przedwyborczemu PSLowi posłom PO.",
+          "valid": true,
+          "failure": null,
+          "token_ids": [
+            3741,
+            18541,
+            585,
+            46914,
+            337,
+            441,
+            26484,
+            449,
+            291,
+            2182,
+            81,
+            2830,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -3.849694013595581,
+            -5.630634307861328,
+            -4.463835716247559,
+            -4.59598445892334,
+            -0.3426775336265564,
+            -2.8256208896636963,
+            -6.382002830505371,
+            -3.961984634399414,
+            -7.137270450592041,
+            -2.4851179122924805,
+            -0.004875912796705961,
+            -4.622541904449463,
+            -4.655116558074951
+          ],
+          "log_likelihood": -50.95735712302849,
+          "mean_log_probability": -3.919796701771422,
+          "abrupt_drop_penalty": 0.18071798066823527,
+          "selection_score": -4.100514682439657
+        },
+        {
+          "text": "Pewien polski polityk powiedział podczas poniedziałkowej pikiety przed Pałacem Prezydenckim.",
+          "valid": true,
+          "failure": null,
+          "token_ids": [
+            3741,
+            1239,
+            12159,
+            2983,
+            719,
+            6127,
+            585,
+            12490,
+            2681,
+            6566,
+            3726,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -3.849694013595581,
+            -5.220584869384766,
+            -5.4454145431518555,
+            -0.3563806116580963,
+            -6.134320259094238,
+            -0.12610892951488495,
+            -1.8770430088043213,
+            -2.1434221267700195,
+            -0.000809699238743633,
+            -0.0672050416469574,
+            -0.0009046276099979877,
+            -4.357954978942871
+          ],
+          "log_likelihood": -29.579842709412333,
+          "mean_log_probability": -2.464986892451028,
+          "abrupt_drop_penalty": 0.3445824998974179,
+          "selection_score": -2.809569392348446
+        }
+      ],
+      "best": {
+        "text": "Pewien polski polityk powiedział podczas poniedziałkowej pikiety przed Pałacem Prezydenckim.",
+        "valid": true,
+        "failure": null,
+        "token_ids": [
+          3741,
+          1239,
+          12159,
+          2983,
+          719,
+          6127,
+          585,
+          12490,
+          2681,
+          6566,
+          3726,
+          18
+        ],
+        "original_token_log_probabilities": [
+          -3.849694013595581,
+          -5.220584869384766,
+          -5.4454145431518555,
+          -0.3563806116580963,
+          -6.134320259094238,
+          -0.12610892951488495,
+          -1.8770430088043213,
+          -2.1434221267700195,
+          -0.000809699238743633,
+          -0.0672050416469574,
+          -0.0009046276099979877,
+          -4.357954978942871
+        ],
+        "log_likelihood": -29.579842709412333,
+        "mean_log_probability": -2.464986892451028,
+        "abrupt_drop_penalty": 0.3445824998974179,
+        "selection_score": -2.809569392348446
+      }
+    }
+  }
+}

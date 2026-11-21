@@ -1,0 +1,165 @@
+{
+  "task": 4,
+  "dataset_kind": "demo",
+  "input_path": "/Users/zoga/Studia-II/Modele-Jezykowe/P2/data/variants_demo.txt",
+  "model": {
+    "model": "flax-community/papuGaPT2",
+    "revision": null,
+    "parameters": 124439808,
+    "device": "cpu",
+    "versions": {
+      "torch": "2.14.1",
+      "transformers": "5.18.0",
+      "python": "3.12.13"
+    },
+    "context_length": 1024,
+    "load_seconds": 0.2838611659826711
+  },
+  "config": {
+    "beam_width": 8,
+    "batch_size": 8,
+    "length_penalty": 0.0
+  },
+  "summary": {
+    "beam": {
+      "correct_words": 6,
+      "total_words": 7,
+      "word_accuracy": 0.8571428571428571,
+      "sentence_accuracy": 0.0
+    },
+    "greedy": {
+      "correct_words": 6,
+      "total_words": 7,
+      "word_accuracy": 0.8571428571428571,
+      "sentence_accuracy": 0.0
+    }
+  },
+  "samples": [
+    {
+      "input": "wprost|wyprosty|wyprostu|wyprost uwielbiała|wielbił|wielbiła|uwielbił|wielbiło|uwielbiał|uwielbiało|uwielbiały słuchać|osłuchać|słychać|usłuchać o|i|e|a|ó|ę|y|ą|u wartościach własnych|owłosionych macierzy|mocarz|macierzą|macierze|mocarza|mocarze|mocarzy|macierz",
+      "reference": "wprost uwielbiała słuchać o wartościach własnych macierzy",
+      "beam": {
+        "prediction": "wprost uwielbiał słuchać o wartościach własnych macierzy",
+        "hypotheses": [
+          {
+            "words": [
+              "wprost",
+              "uwielbiał",
+              "słuchać",
+              "o",
+              "wartościach",
+              "własnych",
+              "macierzy"
+            ],
+            "log_probability": -65.00179290771484,
+            "ranking_score": -65.00179290771484
+          },
+          {
+            "words": [
+              "wprost",
+              "uwielbiała",
+              "słuchać",
+              "o",
+              "wartościach",
+              "własnych",
+              "macierzy"
+            ],
+            "log_probability": -65.12366485595703,
+            "ranking_score": -65.12366485595703
+          },
+          {
+            "words": [
+              "wprost",
+              "uwielbiały",
+              "słuchać",
+              "o",
+              "wartościach",
+              "własnych",
+              "macierzy"
+            ],
+            "log_probability": -66.44467163085938,
+            "ranking_score": -66.44467163085938
+          },
+          {
+            "words": [
+              "wprost",
+              "uwielbiało",
+              "słuchać",
+              "o",
+              "wartościach",
+              "własnych",
+              "macierzy"
+            ],
+            "log_probability": -68.30965423583984,
+            "ranking_score": -68.30965423583984
+          },
+          {
+            "words": [
+              "wprost",
+              "uwielbiał",
+              "słuchać",
+              "o",
+              "wartościach",
+              "własnych",
+              "mocarzy"
+            ],
+            "log_probability": -68.82366180419922,
+            "ranking_score": -68.82366180419922
+          },
+          {
+            "words": [
+              "wprost",
+              "uwielbiała",
+              "słuchać",
+              "o",
+              "wartościach",
+              "własnych",
+              "mocarzy"
+            ],
+            "log_probability": -70.53026580810547,
+            "ranking_score": -70.53026580810547
+          },
+          {
+            "words": [
+              "wprost",
+              "uwielbiał",
+              "słuchać",
+              "o",
+              "wartościach",
+              "własnych",
+              "macierz"
+            ],
+            "log_probability": -71.81758117675781,
+            "ranking_score": -71.81758117675781
+          },
+          {
+            "words": [
+              "wprost",
+              "uwielbiały",
+              "słuchać",
+              "o",
+              "wartościach",
+              "własnych",
+              "mocarzy"
+            ],
+            "log_probability": -72.01699829101562,
+            "ranking_score": -72.01699829101562
+          }
+        ],
+        "correct_words": 6,
+        "total_words": 7,
+        "word_accuracy": 0.8571428571428571,
+        "exact_match": false
+      },
+      "greedy": {
+        "prediction": "wprost uwielbiał słuchać o wartościach własnych macierzy",
+        "log_probability": -65.00179290771484,
+        "ranking_score": -65.00179290771484,
+        "correct_words": 6,
+        "total_words": 7,
+        "word_accuracy": 0.8571428571428571,
+        "exact_match": false
+      }
+    }
+  ]
+}

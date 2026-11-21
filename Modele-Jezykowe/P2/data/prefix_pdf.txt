@@ -1,0 +1,2 @@
+# Pojedynczy prefiks przytoczony w poleceniu zadania 5, nie cała lista SKOS.
+Prawdziwy piekarz przyprawia pieczywo pieprzem

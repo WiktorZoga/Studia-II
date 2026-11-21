@@ -1,0 +1,319 @@
+{
+  "task": 2,
+  "model": {
+    "model": "flax-community/papuGaPT2",
+    "revision": null,
+    "parameters": 124439808,
+    "device": "cpu",
+    "versions": {
+      "torch": "2.14.1",
+      "transformers": "5.18.0",
+      "python": "3.12.13"
+    },
+    "context_length": 1024,
+    "load_seconds": 0.28691424999851733
+  },
+  "vocabulary_size": 8085,
+  "data": {
+    "riddles": {
+      "path": "data/official/zagadki_do_testow_clean.txt",
+      "sha256": "fc7129886bc3d80f75e9da3a156decd26dbe3e4835103d98f93c783f70eeeefe"
+    },
+    "definitions": {
+      "path": "data/official/plwiktionary_definitions_clean.txt",
+      "sha256": "e2281b06c8d65ab557114ecc917cc1203b227e9a1cdec99698f379e5f9bcfc09"
+    }
+  },
+  "config": {
+    "model": "flax-community/papuGaPT2",
+    "device": "auto",
+    "threads": 4,
+    "local_only": true,
+    "riddles": "data/official/zagadki_do_testow_clean.txt",
+    "definitions": "data/official/plwiktionary_definitions_clean.txt",
+    "split": "test",
+    "limit": 10,
+    "samples": 4,
+    "batch_size": 8,
+    "temperature": 1.0,
+    "seed": 42,
+    "output": "results/zad2.json",
+    "quick": true
+  },
+  "summary": {
+    "n": 10,
+    "correct": 0,
+    "accuracy": 0.0,
+    "accuracy_wilson95": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mrr@20": 0.0,
+    "vocabulary_coverage": 1.0,
+    "uniform_random_accuracy": 0.00012368583797155226,
+    "seconds": 1.452118707995396
+  },
+  "predictions": [
+    {
+      "id": 80,
+      "answer": "bezprzedmiotowość",
+      "query": "stan lub sytuacja, w której brakuje określonego przedmiotu, celu lub obiektu. może być także interpretowana jako brak istotnych treści albo zawartości.",
+      "prompt": "Zagadka: stan lub sytuacja, w której brakuje określonego przedmiotu, celu lub obiektu. może być także interpretowana jako brak istotnych treści albo zawartości.\nOdpowiedź:",
+      "samples": [
+        "niestabilność",
+        "stan",
+        "stan",
+        "wniesienie"
+      ],
+      "counts": {
+        "niestabilność": 1,
+        "stan": 2,
+        "wniesienie": 1
+      },
+      "ranking": [
+        "stan",
+        "niestabilność",
+        "wniesienie"
+      ],
+      "seconds": 0.17118183299317025,
+      "samples_per_second": 23.366965583080248
+    },
+    {
+      "id": 1143,
+      "answer": "jaskier",
+      "query": "roślina z rodziny jaskrowatych, charakteryzująca się pięknymi, kolorowymi kwiatami.",
+      "prompt": "Zagadka: roślina z rodziny jaskrowatych, charakteryzująca się pięknymi, kolorowymi kwiatami.\nOdpowiedź:",
+      "samples": [
+        "jaskółka",
+        "ananas",
+        "drzewostan",
+        "gatunek"
+      ],
+      "counts": {
+        "jaskółka": 1,
+        "ananas": 1,
+        "drzewostan": 1,
+        "gatunek": 1
+      },
+      "ranking": [
+        "ananas",
+        "drzewostan",
+        "gatunek",
+        "jaskółka"
+      ],
+      "seconds": 0.1359675420098938,
+      "samples_per_second": 29.418785843086994
+    },
+    {
+      "id": 775,
+      "answer": "elektrownia",
+      "query": "miejsce, w którym energia elektryczna jest wytwarzana z różnych źródeł energii, takich jak węgiel, gaz, wiatr, woda czy słońce.",
+      "prompt": "Zagadka: miejsce, w którym energia elektryczna jest wytwarzana z różnych źródeł energii, takich jak węgiel, gaz, wiatr, woda czy słońce.\nOdpowiedź:",
+      "samples": [
+        "wgłębienie",
+        "budynek",
+        "energia",
+        "energia"
+      ],
+      "counts": {
+        "wgłębienie": 1,
+        "budynek": 1,
+        "energia": 2
+      },
+      "ranking": [
+        "energia",
+        "budynek",
+        "wgłębienie"
+      ],
+      "seconds": 0.15332008298719302,
+      "samples_per_second": 26.08921102876082
+    },
+    {
+      "id": 856,
+      "answer": "panienka",
+      "query": "zdrobnienie od słowa \"\"panna\"\", używane w nieformalny sposób do określenia młodej dziewczyny lub kobiety.",
+      "prompt": "Zagadka: zdrobnienie od słowa \"\"panna\"\", używane w nieformalny sposób do określenia młodej dziewczyny lub kobiety.\nOdpowiedź:",
+      "samples": [
+        "wyrażenie",
+        "niebyt",
+        "studentka",
+        "określenie"
+      ],
+      "counts": {
+        "wyrażenie": 1,
+        "niebyt": 1,
+        "studentka": 1,
+        "określenie": 1
+      },
+      "ranking": [
+        "niebyt",
+        "określenie",
+        "studentka",
+        "wyrażenie"
+      ],
+      "seconds": 0.11991549999220297,
+      "samples_per_second": 33.35682209772785
+    },
+    {
+      "id": 1087,
+      "answer": "tygrys",
+      "query": "duży drapieżny ssak z rodziny kotowatych, charakteryzujący się umaszczeniem w pasy oraz silnymi szczękami. jest jednym z najgroźniejszych drapieżników na świecie.",
+      "prompt": "Zagadka: duży drapieżny ssak z rodziny kotowatych, charakteryzujący się umaszczeniem w pasy oraz silnymi szczękami. jest jednym z najgroźniejszych drapieżników na świecie.\nOdpowiedź:",
+      "samples": [
+        "obawa",
+        "polio",
+        "ukąszenie",
+        "dziób"
+      ],
+      "counts": {
+        "obawa": 1,
+        "polio": 1,
+        "ukąszenie": 1,
+        "dziób": 1
+      },
+      "ranking": [
+        "dziób",
+        "obawa",
+        "polio",
+        "ukąszenie"
+      ],
+      "seconds": 0.16516216698801145,
+      "samples_per_second": 24.218621449126097
+    },
+    {
+      "id": 1662,
+      "answer": "żurek",
+      "query": "tradycyjna polska zupa kwasno-mączna, przyrządzana z zakwasu żytniego, białej kiełbasy, jajek i białego kiełbasianego.",
+      "prompt": "Zagadka: tradycyjna polska zupa kwasno-mączna, przyrządzana z zakwasu żytniego, białej kiełbasy, jajek i białego kiełbasianego.\nOdpowiedź:",
+      "samples": [
+        "osioł",
+        "don",
+        "takt",
+        "barszcz"
+      ],
+      "counts": {
+        "osioł": 1,
+        "don": 1,
+        "takt": 1,
+        "barszcz": 1
+      },
+      "ranking": [
+        "barszcz",
+        "don",
+        "osioł",
+        "takt"
+      ],
+      "seconds": 0.15474891601479612,
+      "samples_per_second": 25.848323225847636
+    },
+    {
+      "id": 1224,
+      "answer": "goździk",
+      "query": "popularna roślina ogrodowa należąca do rodziny goździkowatych, charakteryzująca się intensywnym aromatem i pięknymi, różnokolorowymi kwiatami.",
+      "prompt": "Zagadka: popularna roślina ogrodowa należąca do rodziny goździkowatych, charakteryzująca się intensywnym aromatem i pięknymi, różnokolorowymi kwiatami.\nOdpowiedź:",
+      "samples": [
+        "bylina",
+        "ewolucja",
+        "owad",
+        "nawóz"
+      ],
+      "counts": {
+        "bylina": 1,
+        "ewolucja": 1,
+        "owad": 1,
+        "nawóz": 1
+      },
+      "ranking": [
+        "bylina",
+        "ewolucja",
+        "nawóz",
+        "owad"
+      ],
+      "seconds": 0.12174845801200718,
+      "samples_per_second": 32.854625555959885
+    },
+    {
+      "id": 263,
+      "answer": "ewaluacja",
+      "query": "proces oceny, oszacowania lub badania skuteczności, skali, wartości lub wydajności czegoś, zwykle w celu podejmowania decyzji lub wniosków.",
+      "prompt": "Zagadka: proces oceny, oszacowania lub badania skuteczności, skali, wartości lub wydajności czegoś, zwykle w celu podejmowania decyzji lub wniosków.\nOdpowiedź:",
+      "samples": [
+        "wtyczka",
+        "tok",
+        "koncepcja",
+        "nieścisłość"
+      ],
+      "counts": {
+        "wtyczka": 1,
+        "tok": 1,
+        "koncepcja": 1,
+        "nieścisłość": 1
+      },
+      "ranking": [
+        "koncepcja",
+        "nieścisłość",
+        "tok",
+        "wtyczka"
+      ],
+      "seconds": 0.17228441601037048,
+      "samples_per_second": 23.21742205493052
+    },
+    {
+      "id": 1416,
+      "answer": "rezerwa",
+      "query": "zasób lub ilość czegoś, pozostająca niewykorzystana lub oczekująca na użycie w przyszłości.",
+      "prompt": "Zagadka: zasób lub ilość czegoś, pozostająca niewykorzystana lub oczekująca na użycie w przyszłości.\nOdpowiedź:",
+      "samples": [
+        "zamiana",
+        "zachowanie",
+        "odpowiedź",
+        "umysł"
+      ],
+      "counts": {
+        "zamiana": 1,
+        "zachowanie": 1,
+        "odpowiedź": 1,
+        "umysł": 1
+      },
+      "ranking": [
+        "odpowiedź",
+        "umysł",
+        "zachowanie",
+        "zamiana"
+      ],
+      "seconds": 0.11162466701352969,
+      "samples_per_second": 35.83437341421293
+    },
+    {
+      "id": 447,
+      "answer": "służebność",
+      "query": "prawo realne pozwalające na korzystanie z cudzej nieruchomości w określony sposób.",
+      "prompt": "Zagadka: prawo realne pozwalające na korzystanie z cudzej nieruchomości w określony sposób.\nOdpowiedź:",
+      "samples": [
+        "prawodawca",
+        "praworządność",
+        "osoba",
+        "możliwość"
+      ],
+      "counts": {
+        "prawodawca": 1,
+        "praworządność": 1,
+        "osoba": 1,
+        "możliwość": 1
+      },
+      "ranking": [
+        "możliwość",
+        "osoba",
+        "prawodawca",
+        "praworządność"
+      ],
+      "seconds": 0.13431299998774193,
+      "samples_per_second": 29.78118276239128
+    }
+  ],
+  "limitations": [
+    "Lokalne maskowanie zmienia rozkład LM.",
+    "Skończona liczba próbek może nie odnaleźć najlepszej odpowiedzi.",
+    "Wynik dotyczy tylko jawnie zapisanego podzbioru."
+  ]
+}

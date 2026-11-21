@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+!data/
+!data/*.md
+!data/*demo.txt
+!data/prefix_pdf.txt
+data/official/
+!results/*.json

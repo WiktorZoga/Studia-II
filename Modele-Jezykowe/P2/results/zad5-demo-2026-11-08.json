@@ -1,0 +1,1675 @@
+{
+  "task": 5,
+  "prefix_file": "data/prefixes_demo.txt",
+  "word_list": "data/official/superbazy_clean.txt",
+  "seed": 42,
+  "model": {
+    "name": "flax-community/papuGaPT2",
+    "device": "mps"
+  },
+  "samples_per_method": 8,
+  "max_new_words": 6,
+  "temperature": 0.8,
+  "scoring": "mean log-p + 0.25 * minimum log-p - mean adjacent drops above 3 nats",
+  "runs": [
+    {
+      "prefix": "Pewien polski polityk",
+      "lexicon_forms": 325469,
+      "methods": {
+        "top_k": {
+          "top_k": 40,
+          "top_p": 1.0,
+          "candidates": [
+            {
+              "text": "Pewien polski polityk powiedziałby pewnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.849693775177002,
+                -5.918205261230469,
+                -3.6734094619750977,
+                -6.996729850769043
+              ],
+              "log_likelihood": -20.43803834915161,
+              "mean_log_probability": -5.109509587287903,
+              "worst_token_log_probability": -6.996729850769043,
+              "abrupt_drop_penalty": 0.08083009719848633,
+              "selection_score": -6.93952214717865
+            },
+            {
+              "text": "Pewien polski polityk przysyłał projekty.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.171457290649414,
+                -4.336573600769043,
+                -1.1043283939361572,
+                -7.530580520629883,
+                -5.864916801452637
+              ],
+              "log_likelihood": -26.007856607437134,
+              "mean_log_probability": -5.201571321487426,
+              "worst_token_log_probability": -7.530580520629883,
+              "abrupt_drop_penalty": 0.6852504253387451,
+              "selection_score": -7.769466876983643
+            },
+            {
+              "text": "Pewien polski polityk pochodził przecież.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.467857837677002,
+                -0.4155847728252411,
+                -6.424429416656494,
+                -10.077756881713867
+              ],
+              "log_likelihood": -24.385628908872604,
+              "mean_log_probability": -6.096407227218151,
+              "worst_token_log_probability": -10.077756881713867,
+              "abrupt_drop_penalty": 0.9155430272221565,
+              "selection_score": -9.531389474868774
+            },
+            {
+              "text": "Pewien polski polityk przyszedłszy poskarżyć.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.214770317077637,
+                -6.6273369789123535,
+                -3.839661121368408,
+                -3.326507329940796,
+                -0.11357643455266953,
+                -8.336609840393066
+              ],
+              "log_likelihood": -28.45846202224493,
+              "mean_log_probability": -4.743077003707488,
+              "worst_token_log_probability": -8.336609840393066,
+              "abrupt_drop_penalty": 0.8705055676400661,
+              "selection_score": -7.697735031445821
+            },
+            {
+              "text": "Pewien polski polityk próbowałby przekonać patriotów.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.255511283874512,
+                -6.132077217102051,
+                -4.128844738006592,
+                -7.660839080810547,
+                -0.2143820971250534,
+                -5.4622111320495605
+              ],
+              "log_likelihood": -29.853865548968315,
+              "mean_log_probability": -4.975644258161386,
+              "worst_token_log_probability": -7.660839080810547,
+              "abrupt_drop_penalty": 0.46330389628807706,
+              "selection_score": -7.3541579246521
+            },
+            {
+              "text": "Pewien polski polityk postanowił podbić.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.520256519317627,
+                -6.169706344604492,
+                -1.374998927116394,
+                -8.061630249023438
+              ],
+              "log_likelihood": -21.12659204006195,
+              "mean_log_probability": -5.281648010015488,
+              "worst_token_log_probability": -8.061630249023438,
+              "abrupt_drop_penalty": 0.9216578304767609,
+              "selection_score": -8.218713402748108
+            },
+            {
+              "text": "Pewien polski polityk powiedziałby pewnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.849693775177002,
+                -5.918205261230469,
+                -3.6734094619750977,
+                -6.996729850769043
+              ],
+              "log_likelihood": -20.43803834915161,
+              "mean_log_probability": -5.109509587287903,
+              "worst_token_log_probability": -6.996729850769043,
+              "abrupt_drop_penalty": 0.08083009719848633,
+              "selection_score": -6.93952214717865
+            },
+            {
+              "text": "Pewien polski polityk powiedziałby pewnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.849693775177002,
+                -5.918205261230469,
+                -3.6734094619750977,
+                -6.996729850769043
+              ],
+              "log_likelihood": -20.43803834915161,
+              "mean_log_probability": -5.109509587287903,
+              "worst_token_log_probability": -6.996729850769043,
+              "abrupt_drop_penalty": 0.08083009719848633,
+              "selection_score": -6.93952214717865
+            }
+          ],
+          "best": {
+            "text": "Pewien polski polityk powiedziałby pewnie.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -3.849693775177002,
+              -5.918205261230469,
+              -3.6734094619750977,
+              -6.996729850769043
+            ],
+            "log_likelihood": -20.43803834915161,
+            "mean_log_probability": -5.109509587287903,
+            "worst_token_log_probability": -6.996729850769043,
+            "abrupt_drop_penalty": 0.08083009719848633,
+            "selection_score": -6.93952214717865
+          }
+        },
+        "top_p": {
+          "top_k": 0,
+          "top_p": 0.9,
+          "candidates": [
+            {
+              "text": "Pewien polski polityk poprosiłby polskiego.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.887138843536377,
+                -6.359566688537598,
+                -6.242692947387695,
+                -9.233030319213867
+              ],
+              "log_likelihood": -29.722428798675537,
+              "mean_log_probability": -7.430607199668884,
+              "worst_token_log_probability": -9.233030319213867,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -9.738864779472351
+            },
+            {
+              "text": "Pewien polski polityk przysyłał projekty.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.171457290649414,
+                -4.336573600769043,
+                -1.1043283939361572,
+                -7.530580520629883,
+                -5.864916801452637
+              ],
+              "log_likelihood": -26.007856607437134,
+              "mean_log_probability": -5.201571321487426,
+              "worst_token_log_probability": -7.530580520629883,
+              "abrupt_drop_penalty": 0.6852504253387451,
+              "selection_score": -7.769466876983643
+            },
+            {
+              "text": "Pewien polski polityk pochodził przecież.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.467857837677002,
+                -0.4155847728252411,
+                -6.424429416656494,
+                -10.077756881713867
+              ],
+              "log_likelihood": -24.385628908872604,
+              "mean_log_probability": -6.096407227218151,
+              "worst_token_log_probability": -10.077756881713867,
+              "abrupt_drop_penalty": 0.9155430272221565,
+              "selection_score": -9.531389474868774
+            },
+            {
+              "text": "Pewien polski polityk poświęciłby pewnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.066078186035156,
+                -6.211109161376953,
+                -4.5474066734313965,
+                -10.469301223754883
+              ],
+              "log_likelihood": -29.29389524459839,
+              "mean_log_probability": -7.323473811149597,
+              "worst_token_log_probability": -10.469301223754883,
+              "abrupt_drop_penalty": 0.7304736375808716,
+              "selection_score": -10.67127275466919
+            },
+            {
+              "text": "Pewien polski polityk próbowałby przekonać patriotów.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.255511283874512,
+                -6.132077217102051,
+                -4.128844738006592,
+                -7.660839080810547,
+                -0.2143820971250534,
+                -5.4622111320495605
+              ],
+              "log_likelihood": -29.853865548968315,
+              "mean_log_probability": -4.975644258161386,
+              "worst_token_log_probability": -7.660839080810547,
+              "abrupt_drop_penalty": 0.46330389628807706,
+              "selection_score": -7.3541579246521
+            },
+            {
+              "text": "Pewien polski polityk postanowił przejąć podległych.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.520257949829102,
+                -7.017932891845703,
+                -5.812028408050537,
+                -3.5591073036193848,
+                -9.884207725524902
+              ],
+              "log_likelihood": -31.79353427886963,
+              "mean_log_probability": -6.358706855773926,
+              "worst_token_log_probability": -9.884207725524902,
+              "abrupt_drop_penalty": 0.6650200843811035,
+              "selection_score": -9.494778871536255
+            },
+            {
+              "text": "Pewien polski polityk powiedziałby pewnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.849693775177002,
+                -5.918205261230469,
+                -3.6734094619750977,
+                -6.996729850769043
+              ],
+              "log_likelihood": -20.43803834915161,
+              "mean_log_probability": -5.109509587287903,
+              "worst_token_log_probability": -6.996729850769043,
+              "abrupt_drop_penalty": 0.08083009719848633,
+              "selection_score": -6.93952214717865
+            },
+            {
+              "text": "Pewien polski polityk powiedziałby pewnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.849693775177002,
+                -5.918205261230469,
+                -3.6734094619750977,
+                -6.996729850769043
+              ],
+              "log_likelihood": -20.43803834915161,
+              "mean_log_probability": -5.109509587287903,
+              "worst_token_log_probability": -6.996729850769043,
+              "abrupt_drop_penalty": 0.08083009719848633,
+              "selection_score": -6.93952214717865
+            }
+          ],
+          "best": {
+            "text": "Pewien polski polityk powiedziałby pewnie.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -3.849693775177002,
+              -5.918205261230469,
+              -3.6734094619750977,
+              -6.996729850769043
+            ],
+            "log_likelihood": -20.43803834915161,
+            "mean_log_probability": -5.109509587287903,
+            "worst_token_log_probability": -6.996729850769043,
+            "abrupt_drop_penalty": 0.08083009719848633,
+            "selection_score": -6.93952214717865
+          }
+        }
+      }
+    },
+    {
+      "prefix": "Mała mama",
+      "lexicon_forms": 56926,
+      "methods": {
+        "top_k": {
+          "top_k": 40,
+          "top_p": 1.0,
+          "candidates": [
+            {
+              "text": "Mała mama mawiała misiaszku.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -4.420361042022705,
+                -4.948365211486816,
+                -0.974388062953949,
+                -4.125488758087158,
+                -11.869309425354004,
+                -8.13129997253418,
+                -3.6160407066345215
+              ],
+              "log_likelihood": -38.085253179073334,
+              "mean_log_probability": -5.440750454153333,
+              "worst_token_log_probability": -11.869309425354004,
+              "abrupt_drop_penalty": 0.699274480342865,
+              "selection_score": -9.107352290834699
+            },
+            {
+              "text": "Mała mama możejkom mamiła.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.330478668212891,
+                -15.173563957214355,
+                -7.69174861907959,
+                -4.884783744812012,
+                -5.373011589050293,
+                -2.7849931716918945
+              ],
+              "log_likelihood": -41.238579750061035,
+              "mean_log_probability": -6.873096625010173,
+              "worst_token_log_probability": -15.173563957214355,
+              "abrupt_drop_penalty": 1.1405142148335774,
+              "selection_score": -11.80700182914734
+            },
+            {
+              "text": "Mała mama musiałaby musować.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.17929458618164,
+                -4.605798721313477,
+                -7.239593505859375,
+                -9.628888130187988,
+                -3.041750431060791
+              ],
+              "log_likelihood": -32.69532537460327,
+              "mean_log_probability": -6.5390650749206545,
+              "worst_token_log_probability": -9.628888130187988,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -8.94628710746765
+            },
+            {
+              "text": "Mała mama mówiłyście micie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.555301666259766,
+                -6.757238388061523,
+                -6.319554328918457,
+                -3.240419626235962,
+                -11.504266738891602,
+                -3.5626025199890137
+              ],
+              "log_likelihood": -37.93938326835632,
+              "mean_log_probability": -6.323230544726054,
+              "worst_token_log_probability": -11.504266738891602,
+              "abrupt_drop_penalty": 0.8773078521092733,
+              "selection_score": -10.07660508155823
+            },
+            {
+              "text": "Mała mama musiłyście misiowi.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.651516437530518,
+                -13.598299026489258,
+                -3.2766220569610596,
+                -4.795318603515625,
+                -8.087396621704102,
+                -2.9363560676574707,
+                -6.793003559112549
+              ],
+              "log_likelihood": -45.13851237297058,
+              "mean_log_probability": -6.448358910424369,
+              "worst_token_log_probability": -13.598299026489258,
+              "abrupt_drop_penalty": 0.8707868712288993,
+              "selection_score": -10.718720538275582
+            },
+            {
+              "text": "Mała mama macocha mafijna.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -4.420361042022705,
+                -7.199265480041504,
+                -0.4924985468387604,
+                -4.366296768188477,
+                -7.405335426330566,
+                -1.0301200151443481,
+                -2.708138942718506
+              ],
+              "log_likelihood": -27.622016221284866,
+              "mean_log_probability": -3.9460023173264096,
+              "worst_token_log_probability": -7.405335426330566,
+              "abrupt_drop_penalty": 0.13040526849882944,
+              "selection_score": -5.92774144240788
+            },
+            {
+              "text": "Mała mama miałaś mnóstwom.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.218997955322266,
+                -8.914758682250977,
+                -5.331902980804443,
+                -15.390259742736816,
+                -4.197268486022949
+              ],
+              "log_likelihood": -40.05318784713745,
+              "mean_log_probability": -8.010637569427491,
+              "worst_token_log_probability": -15.390259742736816,
+              "abrupt_drop_penalty": 1.4116713523864746,
+              "selection_score": -13.269873857498169
+            },
+            {
+              "text": "Mała mama mawiał minek.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -4.420352935791016,
+                -5.976639270782471,
+                -4.28474235534668,
+                -13.453129768371582,
+                -2.9238123893737793
+              ],
+              "log_likelihood": -31.058676719665527,
+              "mean_log_probability": -6.211735343933105,
+              "worst_token_log_probability": -13.453129768371582,
+              "abrupt_drop_penalty": 1.2336774826049806,
+              "selection_score": -10.80869526863098
+            }
+          ],
+          "best": {
+            "text": "Mała mama macocha mafijna.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -4.420361042022705,
+              -7.199265480041504,
+              -0.4924985468387604,
+              -4.366296768188477,
+              -7.405335426330566,
+              -1.0301200151443481,
+              -2.708138942718506
+            ],
+            "log_likelihood": -27.622016221284866,
+            "mean_log_probability": -3.9460023173264096,
+            "worst_token_log_probability": -7.405335426330566,
+            "abrupt_drop_penalty": 0.13040526849882944,
+            "selection_score": -5.92774144240788
+          }
+        },
+        "top_p": {
+          "top_k": 0,
+          "top_p": 0.9,
+          "candidates": [
+            {
+              "text": "Mała mama mawiała misiaszku.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -4.420361042022705,
+                -4.948365211486816,
+                -0.974388062953949,
+                -4.125488758087158,
+                -11.869309425354004,
+                -8.13129997253418,
+                -3.6160407066345215
+              ],
+              "log_likelihood": -38.085253179073334,
+              "mean_log_probability": -5.440750454153333,
+              "worst_token_log_probability": -11.869309425354004,
+              "abrupt_drop_penalty": 0.699274480342865,
+              "selection_score": -9.107352290834699
+            },
+            {
+              "text": "Mała mama możejkom mamiła.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.330478668212891,
+                -15.173563957214355,
+                -7.69174861907959,
+                -4.884783744812012,
+                -5.373011589050293,
+                -2.7849931716918945
+              ],
+              "log_likelihood": -41.238579750061035,
+              "mean_log_probability": -6.873096625010173,
+              "worst_token_log_probability": -15.173563957214355,
+              "abrupt_drop_penalty": 1.1405142148335774,
+              "selection_score": -11.80700182914734
+            },
+            {
+              "text": "Mała mama marzyła musy.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -4.420352935791016,
+                -4.767776966094971,
+                -7.902987957000732,
+                -11.188738822937012,
+                -4.392874240875244
+              ],
+              "log_likelihood": -32.672730922698975,
+              "mean_log_probability": -6.534546184539795,
+              "worst_token_log_probability": -11.188738822937012,
+              "abrupt_drop_penalty": 0.08419237136840821,
+              "selection_score": -9.415923261642456
+            },
+            {
+              "text": "Mała mama mówiłyście micie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.555301666259766,
+                -6.757238388061523,
+                -6.319554328918457,
+                -3.240419626235962,
+                -11.504266738891602,
+                -3.5626025199890137
+              ],
+              "log_likelihood": -37.93938326835632,
+              "mean_log_probability": -6.323230544726054,
+              "worst_token_log_probability": -11.504266738891602,
+              "abrupt_drop_penalty": 0.8773078521092733,
+              "selection_score": -10.07660508155823
+            },
+            {
+              "text": "Mała mama musicalowa maestrom.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.651444435119629,
+                -10.371626853942871,
+                -1.0715084075927734,
+                -5.15805721282959,
+                -6.118091583251953,
+                -0.23840326070785522,
+                -7.4517364501953125,
+                -2.4160971641540527
+              ],
+              "log_likelihood": -38.47696536779404,
+              "mean_log_probability": -4.809620670974255,
+              "worst_token_log_probability": -10.371626853942871,
+              "abrupt_drop_penalty": 0.8775080516934395,
+              "selection_score": -8.280035436153412
+            },
+            {
+              "text": "Mała mama macocha mafijna.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -4.420361042022705,
+                -7.199265480041504,
+                -0.4924985468387604,
+                -4.366296768188477,
+                -7.405335426330566,
+                -1.0301200151443481,
+                -2.708138942718506
+              ],
+              "log_likelihood": -27.622016221284866,
+              "mean_log_probability": -3.9460023173264096,
+              "worst_token_log_probability": -7.405335426330566,
+              "abrupt_drop_penalty": 0.13040526849882944,
+              "selection_score": -5.92774144240788
+            },
+            {
+              "text": "Mała mama miałaś mnóstwom.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.218997955322266,
+                -8.914758682250977,
+                -5.331902980804443,
+                -15.390259742736816,
+                -4.197268486022949
+              ],
+              "log_likelihood": -40.05318784713745,
+              "mean_log_probability": -8.010637569427491,
+              "worst_token_log_probability": -15.390259742736816,
+              "abrupt_drop_penalty": 1.4116713523864746,
+              "selection_score": -13.269873857498169
+            },
+            {
+              "text": "Mała mama mawiał minek.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -4.420352935791016,
+                -5.976639270782471,
+                -4.28474235534668,
+                -13.453129768371582,
+                -2.9238123893737793
+              ],
+              "log_likelihood": -31.058676719665527,
+              "mean_log_probability": -6.211735343933105,
+              "worst_token_log_probability": -13.453129768371582,
+              "abrupt_drop_penalty": 1.2336774826049806,
+              "selection_score": -10.80869526863098
+            }
+          ],
+          "best": {
+            "text": "Mała mama macocha mafijna.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -4.420361042022705,
+              -7.199265480041504,
+              -0.4924985468387604,
+              -4.366296768188477,
+              -7.405335426330566,
+              -1.0301200151443481,
+              -2.708138942718506
+            ],
+            "log_likelihood": -27.622016221284866,
+            "mean_log_probability": -3.9460023173264096,
+            "worst_token_log_probability": -7.405335426330566,
+            "abrupt_drop_penalty": 0.13040526849882944,
+            "selection_score": -5.92774144240788
+          }
+        }
+      }
+    },
+    {
+      "prefix": "Wesoły wędrowiec",
+      "lexicon_forms": 155166,
+      "methods": {
+        "top_k": {
+          "top_k": 40,
+          "top_p": 1.0,
+          "candidates": [
+            {
+              "text": "Wesoły wędrowiec wyruszają wpierw.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.8741588592529297,
+                -5.590666770935059,
+                -1.1904842853546143,
+                -11.106163024902344,
+                -7.988548755645752
+              ],
+              "log_likelihood": -29.7500216960907,
+              "mean_log_probability": -5.95000433921814,
+              "worst_token_log_probability": -11.106163024902344,
+              "abrupt_drop_penalty": 1.3831357479095459,
+              "selection_score": -10.10968084335327
+            },
+            {
+              "text": "Wesoły wędrowiec wyruszają wstąpią.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.87418532371521,
+                -5.59066915512085,
+                -1.1904549598693848,
+                -13.039700508117676,
+                -2.222496509552002,
+                -6.825065612792969
+              ],
+              "log_likelihood": -32.74257206916809,
+              "mean_log_probability": -5.457095344861348,
+              "worst_token_log_probability": -13.039700508117676,
+              "abrupt_drop_penalty": 1.741969108581543,
+              "selection_score": -10.45898958047231
+            },
+            {
+              "text": "Wesoły wędrowiec wyruszający wsiąść.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.8741588592529297,
+                -5.064253807067871,
+                -1.1351336240768433,
+                -11.714948654174805,
+                -10.169751167297363
+              ],
+              "log_likelihood": -31.958246111869812,
+              "mean_log_probability": -6.391649222373962,
+              "worst_token_log_probability": -11.714948654174805,
+              "abrupt_drop_penalty": 1.5159630060195923,
+              "selection_score": -10.836349391937256
+            },
+            {
+              "text": "Wesoły wędrowiec wracający wprost.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.4398417472839355,
+                -3.311319351196289,
+                -6.759359359741211,
+                -10.452844619750977
+              ],
+              "log_likelihood": -25.963365077972412,
+              "mean_log_probability": -6.490841269493103,
+              "worst_token_log_probability": -10.452844619750977,
+              "abrupt_drop_penalty": 0.2853813171386719,
+              "selection_score": -9.389433741569519
+            },
+            {
+              "text": "Wesoły wędrowiec wniósłby wdzięku.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.4093263149261475,
+                -8.536643981933594,
+                -6.051614761352539,
+                -2.5336854457855225,
+                -9.955089569091797,
+                -0.04884165897965431,
+                -5.093021869659424
+              ],
+              "log_likelihood": -35.62822360172868,
+              "mean_log_probability": -5.089746228818383,
+              "worst_token_log_probability": -9.955089569091797,
+              "abrupt_drop_penalty": 1.2275574287133557,
+              "selection_score": -8.806076049804688
+            },
+            {
+              "text": "Wesoły wędrowiec wdrapał wjedzie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.4093263149261475,
+                -7.768180847167969,
+                -0.9659020304679871,
+                -8.524473190307617,
+                -9.047952651977539,
+                -2.914400339126587,
+                -5.0503339767456055
+              ],
+              "log_likelihood": -37.68056935071945,
+              "mean_log_probability": -5.382938478674207,
+              "worst_token_log_probability": -9.047952651977539,
+              "abrupt_drop_penalty": 0.8453465274402073,
+              "selection_score": -8.4902731691088
+            },
+            {
+              "text": "Wesoły wędrowiec wyruszał wtenczas.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.87418532371521,
+                -4.912187099456787,
+                -1.685401439666748,
+                -12.186159133911133,
+                -0.13886277377605438,
+                -5.975286960601807
+              ],
+              "log_likelihood": -28.77208273112774,
+              "mean_log_probability": -4.795347121854623,
+              "worst_token_log_probability": -12.186159133911133,
+              "abrupt_drop_penalty": 1.722863646845023,
+              "selection_score": -9.56475055217743
+            },
+            {
+              "text": "Wesoły wędrowiec wstępujecie wtajemniczyć.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.4093263149261475,
+                -7.768821716308594,
+                -10.374922752380371,
+                -2.0575554370880127,
+                -8.124547958374023,
+                -1.0857075452804565,
+                -3.4489665031433105
+              ],
+              "log_likelihood": -36.269848227500916,
+              "mean_log_probability": -5.181406889642988,
+              "worst_token_log_probability": -10.374922752380371,
+              "abrupt_drop_penalty": 0.6323554175240653,
+              "selection_score": -8.407492995262146
+            }
+          ],
+          "best": {
+            "text": "Wesoły wędrowiec wstępujecie wtajemniczyć.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -3.4093263149261475,
+              -7.768821716308594,
+              -10.374922752380371,
+              -2.0575554370880127,
+              -8.124547958374023,
+              -1.0857075452804565,
+              -3.4489665031433105
+            ],
+            "log_likelihood": -36.269848227500916,
+            "mean_log_probability": -5.181406889642988,
+            "worst_token_log_probability": -10.374922752380371,
+            "abrupt_drop_penalty": 0.6323554175240653,
+            "selection_score": -8.407492995262146
+          }
+        },
+        "top_p": {
+          "top_k": 0,
+          "top_p": 0.9,
+          "candidates": [
+            {
+              "text": "Wesoły wędrowiec wyruszają wpierw.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.8741588592529297,
+                -5.590666770935059,
+                -1.1904842853546143,
+                -11.106163024902344,
+                -7.988548755645752
+              ],
+              "log_likelihood": -29.7500216960907,
+              "mean_log_probability": -5.95000433921814,
+              "worst_token_log_probability": -11.106163024902344,
+              "abrupt_drop_penalty": 1.3831357479095459,
+              "selection_score": -10.10968084335327
+            },
+            {
+              "text": "Wesoły wędrowiec wyruszają wstąpią.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.87418532371521,
+                -5.59066915512085,
+                -1.1904549598693848,
+                -13.039700508117676,
+                -2.222496509552002,
+                -6.825065612792969
+              ],
+              "log_likelihood": -32.74257206916809,
+              "mean_log_probability": -5.457095344861348,
+              "worst_token_log_probability": -13.039700508117676,
+              "abrupt_drop_penalty": 1.741969108581543,
+              "selection_score": -10.45898958047231
+            },
+            {
+              "text": "Wesoły wędrowiec wyruszający wsiąść.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.8741588592529297,
+                -5.064253807067871,
+                -1.1351336240768433,
+                -11.714948654174805,
+                -10.169751167297363
+              ],
+              "log_likelihood": -31.958246111869812,
+              "mean_log_probability": -6.391649222373962,
+              "worst_token_log_probability": -11.714948654174805,
+              "abrupt_drop_penalty": 1.5159630060195923,
+              "selection_score": -10.836349391937256
+            },
+            {
+              "text": "Wesoły wędrowiec wracający wprawy.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.439878463745117,
+                -3.3112540245056152,
+                -3.66243052482605,
+                -10.754448890686035,
+                -3.3972716331481934
+              ],
+              "log_likelihood": -26.56528353691101,
+              "mean_log_probability": -5.313056707382202,
+              "worst_token_log_probability": -10.754448890686035,
+              "abrupt_drop_penalty": 0.818403673171997,
+              "selection_score": -8.820072603225707
+            },
+            {
+              "text": "Wesoły wędrowiec wniósłby wdzięku.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.4093263149261475,
+                -8.536643981933594,
+                -6.051614761352539,
+                -2.5336854457855225,
+                -9.955089569091797,
+                -0.04884165897965431,
+                -5.093021869659424
+              ],
+              "log_likelihood": -35.62822360172868,
+              "mean_log_probability": -5.089746228818383,
+              "worst_token_log_probability": -9.955089569091797,
+              "abrupt_drop_penalty": 1.2275574287133557,
+              "selection_score": -8.806076049804688
+            },
+            {
+              "text": "Wesoły wędrowiec wdrapał wjedzie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.4093263149261475,
+                -7.768180847167969,
+                -0.9659020304679871,
+                -8.524473190307617,
+                -9.047952651977539,
+                -2.914400339126587,
+                -5.0503339767456055
+              ],
+              "log_likelihood": -37.68056935071945,
+              "mean_log_probability": -5.382938478674207,
+              "worst_token_log_probability": -9.047952651977539,
+              "abrupt_drop_penalty": 0.8453465274402073,
+              "selection_score": -8.4902731691088
+            },
+            {
+              "text": "Wesoły wędrowiec wyruszał wtenczas.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.87418532371521,
+                -4.912187099456787,
+                -1.685401439666748,
+                -12.186159133911133,
+                -0.13886277377605438,
+                -5.975286960601807
+              ],
+              "log_likelihood": -28.77208273112774,
+              "mean_log_probability": -4.795347121854623,
+              "worst_token_log_probability": -12.186159133911133,
+              "abrupt_drop_penalty": 1.722863646845023,
+              "selection_score": -9.56475055217743
+            },
+            {
+              "text": "Wesoły wędrowiec wstępujecie wtajemniczyć.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -3.4093263149261475,
+                -7.768821716308594,
+                -10.374922752380371,
+                -2.0575554370880127,
+                -8.124547958374023,
+                -1.0857075452804565,
+                -3.4489665031433105
+              ],
+              "log_likelihood": -36.269848227500916,
+              "mean_log_probability": -5.181406889642988,
+              "worst_token_log_probability": -10.374922752380371,
+              "abrupt_drop_penalty": 0.6323554175240653,
+              "selection_score": -8.407492995262146
+            }
+          ],
+          "best": {
+            "text": "Wesoły wędrowiec wstępujecie wtajemniczyć.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -3.4093263149261475,
+              -7.768821716308594,
+              -10.374922752380371,
+              -2.0575554370880127,
+              -8.124547958374023,
+              -1.0857075452804565,
+              -3.4489665031433105
+            ],
+            "log_likelihood": -36.269848227500916,
+            "mean_log_probability": -5.181406889642988,
+            "worst_token_log_probability": -10.374922752380371,
+            "abrupt_drop_penalty": 0.6323554175240653,
+            "selection_score": -8.407492995262146
+          }
+        }
+      }
+    },
+    {
+      "prefix": "Życzliwy żeglarz",
+      "lexicon_forms": 6925,
+      "methods": {
+        "top_k": {
+          "top_k": 40,
+          "top_p": 1.0,
+          "candidates": [
+            {
+              "text": "Życzliwy żeglarz życiami żeglarzy.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.513656616210938,
+                -10.115310668945312,
+                -6.739171981811523,
+                -2.01619029045105,
+                -2.2592923641204834
+              ],
+              "log_likelihood": -29.643621921539307,
+              "mean_log_probability": -5.928724384307861,
+              "worst_token_log_probability": -10.115310668945312,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -8.457552051544189
+            },
+            {
+              "text": "Życzliwy żeglarz żoneczką żebrakowi.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -9.944823265075684,
+                -8.229748725891113,
+                -2.9157814979553223,
+                -7.007294654846191,
+                -1.921432614326477,
+                -3.1630825996398926,
+                -2.5705666542053223
+              ],
+              "log_likelihood": -35.75273001194,
+              "mean_log_probability": -5.107532858848572,
+              "worst_token_log_probability": -9.944823265075684,
+              "abrupt_drop_penalty": 0.15593045098440989,
+              "selection_score": -7.749669126101902
+            },
+            {
+              "text": "Życzliwy żeglarz żeglujecie żegnajcie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.969923973083496,
+                -0.8595271110534668,
+                -0.1798684298992157,
+                -8.97170352935791,
+                -5.805501937866211,
+                -0.16626623272895813,
+                -9.115009307861328,
+                -1.3806822299957275,
+                -3.2701852321624756
+              ],
+              "log_likelihood": -36.71866798400879,
+              "mean_log_probability": -4.079851998223199,
+              "worst_token_log_probability": -9.115009307861328,
+              "abrupt_drop_penalty": 1.3045086860656738,
+              "selection_score": -7.663113011254205
+            },
+            {
+              "text": "Życzliwy żeglarz żyjący żeglując.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.807138442993164,
+                -8.570411682128906,
+                -2.1013519763946533,
+                -5.559878826141357
+              ],
+              "log_likelihood": -25.03878092765808,
+              "mean_log_probability": -6.25969523191452,
+              "worst_token_log_probability": -8.807138442993164,
+              "abrupt_drop_penalty": 0.11463171243667603,
+              "selection_score": -8.576111555099487
+            },
+            {
+              "text": "Życzliwy żeglarz żeglujecie żegnajcie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.969923973083496,
+                -0.8595271110534668,
+                -0.1798684298992157,
+                -8.97170352935791,
+                -5.805501937866211,
+                -0.16626623272895813,
+                -9.115009307861328,
+                -1.3806822299957275,
+                -3.2701852321624756
+              ],
+              "log_likelihood": -36.71866798400879,
+              "mean_log_probability": -4.079851998223199,
+              "worst_token_log_probability": -9.115009307861328,
+              "abrupt_drop_penalty": 1.3045086860656738,
+              "selection_score": -7.663113011254205
+            },
+            {
+              "text": "Życzliwy żeglarz żeglarski żegnający.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.051315307617188,
+                -0.13945265114307404,
+                -10.489886283874512,
+                -1.4826170206069946,
+                -8.721914291381836
+              ],
+              "log_likelihood": -28.885185554623604,
+              "mean_log_probability": -5.777037110924721,
+              "worst_token_log_probability": -10.489886283874512,
+              "abrupt_drop_penalty": 2.317946180701256,
+              "selection_score": -10.717454862594604
+            },
+            {
+              "text": "Życzliwy żeglarz żeglujący żaglowcem.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.8825531005859375,
+                -0.18558301031589508,
+                -7.198163032531738,
+                -0.40856027603149414,
+                -2.8941872119903564
+              ],
+              "log_likelihood": -17.56904663145542,
+              "mean_log_probability": -3.513809326291084,
+              "worst_token_log_probability": -7.198163032531738,
+              "abrupt_drop_penalty": 0.8025160044431686,
+              "selection_score": -6.115866088867187
+            },
+            {
+              "text": "Życzliwy żeglarz żyjący życiem.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.807153701782227,
+                -5.698241233825684,
+                -3.1525468826293945
+              ],
+              "log_likelihood": -17.657941818237305,
+              "mean_log_probability": -5.885980606079102,
+              "worst_token_log_probability": -8.807153701782227,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -8.087769031524658
+            }
+          ],
+          "best": {
+            "text": "Życzliwy żeglarz żeglujący żaglowcem.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -6.8825531005859375,
+              -0.18558301031589508,
+              -7.198163032531738,
+              -0.40856027603149414,
+              -2.8941872119903564
+            ],
+            "log_likelihood": -17.56904663145542,
+            "mean_log_probability": -3.513809326291084,
+            "worst_token_log_probability": -7.198163032531738,
+            "abrupt_drop_penalty": 0.8025160044431686,
+            "selection_score": -6.115866088867187
+          }
+        },
+        "top_p": {
+          "top_k": 0,
+          "top_p": 0.9,
+          "candidates": [
+            {
+              "text": "Życzliwy żeglarz życiami żeglarzy.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.513656616210938,
+                -10.115310668945312,
+                -6.739171981811523,
+                -2.01619029045105,
+                -2.2592923641204834
+              ],
+              "log_likelihood": -29.643621921539307,
+              "mean_log_probability": -5.928724384307861,
+              "worst_token_log_probability": -10.115310668945312,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -8.457552051544189
+            },
+            {
+              "text": "Życzliwy żeglarz żeglarski żegnajcie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.051283836364746,
+                -0.1394471526145935,
+                -8.39455795288086,
+                -0.3458007872104645,
+                -10.490151405334473,
+                -2.9306459426879883,
+                -3.7456159591674805
+              ],
+              "log_likelihood": -34.097503036260605,
+              "mean_log_probability": -4.871071862322943,
+              "worst_token_log_probability": -10.490151405334473,
+              "abrupt_drop_penalty": 1.7713516311986106,
+              "selection_score": -9.264961344855172
+            },
+            {
+              "text": "Życzliwy żeglarz żeglujecie żegnajcie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.969923973083496,
+                -0.8595271110534668,
+                -0.1798684298992157,
+                -8.97170352935791,
+                -5.805501937866211,
+                -0.16626623272895813,
+                -9.115009307861328,
+                -1.3806822299957275,
+                -3.2701852321624756
+              ],
+              "log_likelihood": -36.71866798400879,
+              "mean_log_probability": -4.079851998223199,
+              "worst_token_log_probability": -9.115009307861328,
+              "abrupt_drop_penalty": 1.3045086860656738,
+              "selection_score": -7.663113011254205
+            },
+            {
+              "text": "Życzliwy żeglarz żyjący życiem.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.807153701782227,
+                -5.698241233825684,
+                -3.1525468826293945
+              ],
+              "log_likelihood": -17.657941818237305,
+              "mean_log_probability": -5.885980606079102,
+              "worst_token_log_probability": -8.807153701782227,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -8.087769031524658
+            },
+            {
+              "text": "Życzliwy żeglarz żeglujecie żegnajcie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.969923973083496,
+                -0.8595271110534668,
+                -0.1798684298992157,
+                -8.97170352935791,
+                -5.805501937866211,
+                -0.16626623272895813,
+                -9.115009307861328,
+                -1.3806822299957275,
+                -3.2701852321624756
+              ],
+              "log_likelihood": -36.71866798400879,
+              "mean_log_probability": -4.079851998223199,
+              "worst_token_log_probability": -9.115009307861328,
+              "abrupt_drop_penalty": 1.3045086860656738,
+              "selection_score": -7.663113011254205
+            },
+            {
+              "text": "Życzliwy żeglarz żeglarski żegnający.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.051315307617188,
+                -0.13945265114307404,
+                -10.489886283874512,
+                -1.4826170206069946,
+                -8.721914291381836
+              ],
+              "log_likelihood": -28.885185554623604,
+              "mean_log_probability": -5.777037110924721,
+              "worst_token_log_probability": -10.489886283874512,
+              "abrupt_drop_penalty": 2.317946180701256,
+              "selection_score": -10.717454862594604
+            },
+            {
+              "text": "Życzliwy żeglarz żeglujący żaglowcem.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -6.8825531005859375,
+                -0.18558301031589508,
+                -7.198163032531738,
+                -0.40856027603149414,
+                -2.8941872119903564
+              ],
+              "log_likelihood": -17.56904663145542,
+              "mean_log_probability": -3.513809326291084,
+              "worst_token_log_probability": -7.198163032531738,
+              "abrupt_drop_penalty": 0.8025160044431686,
+              "selection_score": -6.115866088867187
+            },
+            {
+              "text": "Życzliwy żeglarz żyjący życiem.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.807153701782227,
+                -5.698241233825684,
+                -3.1525468826293945
+              ],
+              "log_likelihood": -17.657941818237305,
+              "mean_log_probability": -5.885980606079102,
+              "worst_token_log_probability": -8.807153701782227,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -8.087769031524658
+            }
+          ],
+          "best": {
+            "text": "Życzliwy żeglarz żeglujący żaglowcem.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -6.8825531005859375,
+              -0.18558301031589508,
+              -7.198163032531738,
+              -0.40856027603149414,
+              -2.8941872119903564
+            ],
+            "log_likelihood": -17.56904663145542,
+            "mean_log_probability": -3.513809326291084,
+            "worst_token_log_probability": -7.198163032531738,
+            "abrupt_drop_penalty": 0.8025160044431686,
+            "selection_score": -6.115866088867187
+          }
+        }
+      }
+    },
+    {
+      "prefix": "Śmiały śpiewak",
+      "lexicon_forms": 9370,
+      "methods": {
+        "top_k": {
+          "top_k": 40,
+          "top_p": 1.0,
+          "candidates": [
+            {
+              "text": "Śmiały śpiewak śpiewałby świetnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.287545204162598,
+                -0.09465053677558899,
+                -6.293017387390137,
+                -7.973359107971191,
+                -2.7041993141174316
+              ],
+              "log_likelihood": -24.352771550416946,
+              "mean_log_probability": -4.8705543100833895,
+              "worst_token_log_probability": -7.973359107971191,
+              "abrupt_drop_penalty": 0.6396733701229096,
+              "selection_score": -7.503567457199097
+            },
+            {
+              "text": "Śmiały śpiewak świecki śpiewający.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -8.887612342834473,
+                -0.5544713735580444,
+                -5.317376613616943,
+                -3.0694525241851807,
+                -5.196812152862549
+              ],
+              "log_likelihood": -23.02572500705719,
+              "mean_log_probability": -4.605145001411438,
+              "worst_token_log_probability": -8.887612342834473,
+              "abrupt_drop_penalty": 0.3525810480117798,
+              "selection_score": -7.179629135131837
+            },
+            {
+              "text": "Śmiały śpiewak śpiewającego świata.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679422855377197,
+                -5.66749906539917,
+                -5.452212810516357,
+                -1.7239415645599365
+              ],
+              "log_likelihood": -18.52307629585266,
+              "mean_log_probability": -4.630769073963165,
+              "worst_token_log_probability": -5.679422855377197,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -6.050624787807465
+            },
+            {
+              "text": "Śmiały śpiewak śpiewający świetnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679422855377197,
+                -2.2409701347351074,
+                -8.20021915435791,
+                -2.6645050048828125
+              ],
+              "log_likelihood": -18.785117149353027,
+              "mean_log_probability": -4.696279287338257,
+              "worst_token_log_probability": -8.20021915435791,
+              "abrupt_drop_penalty": 0.7398122549057007,
+              "selection_score": -7.486146330833435
+            },
+            {
+              "text": "Śmiały śpiewak śpiewającej świnki.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679421424865723,
+                -7.143176555633545,
+                -8.09359359741211,
+                -0.7540574073791504,
+                -3.1455678939819336
+              ],
+              "log_likelihood": -24.81581687927246,
+              "mean_log_probability": -4.963163375854492,
+              "worst_token_log_probability": -8.09359359741211,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -6.9865617752075195
+            },
+            {
+              "text": "Śmiały śpiewak śpiewający środowy.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679421424865723,
+                -2.2409701347351074,
+                -10.036081314086914,
+                -2.771040916442871,
+                -5.391430854797363
+              ],
+              "log_likelihood": -26.11894464492798,
+              "mean_log_probability": -5.223788928985596,
+              "worst_token_log_probability": -10.036081314086914,
+              "abrupt_drop_penalty": 0.9590222358703613,
+              "selection_score": -8.691831493377686
+            },
+            {
+              "text": "Śmiały śpiewak śpiewałbyś świstaki.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.28763484954834,
+                -0.09465378522872925,
+                -11.111542701721191,
+                -8.862190246582031,
+                -2.453693151473999,
+                -1.4587205648422241,
+                -3.589586019515991
+              ],
+              "log_likelihood": -34.858021318912506,
+              "mean_log_probability": -4.979717331273215,
+              "worst_token_log_probability": -11.111542701721191,
+              "abrupt_drop_penalty": 1.1452698452132088,
+              "selection_score": -8.902872851916722
+            },
+            {
+              "text": "Śmiały śpiewak świetny śpiewakom.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -9.937479019165039,
+                -5.391243934631348,
+                -4.937455177307129,
+                -2.6763503551483154
+              ],
+              "log_likelihood": -22.94252848625183,
+              "mean_log_probability": -5.735632121562958,
+              "worst_token_log_probability": -9.937479019165039,
+              "abrupt_drop_penalty": 0.0,
+              "selection_score": -8.220001876354218
+            }
+          ],
+          "best": {
+            "text": "Śmiały śpiewak śpiewającego świata.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -5.679422855377197,
+              -5.66749906539917,
+              -5.452212810516357,
+              -1.7239415645599365
+            ],
+            "log_likelihood": -18.52307629585266,
+            "mean_log_probability": -4.630769073963165,
+            "worst_token_log_probability": -5.679422855377197,
+            "abrupt_drop_penalty": 0.0,
+            "selection_score": -6.050624787807465
+          }
+        },
+        "top_p": {
+          "top_k": 0,
+          "top_p": 0.9,
+          "candidates": [
+            {
+              "text": "Śmiały śpiewak śpiewałby świetnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.287545204162598,
+                -0.09465053677558899,
+                -6.293017387390137,
+                -7.973359107971191,
+                -2.7041993141174316
+              ],
+              "log_likelihood": -24.352771550416946,
+              "mean_log_probability": -4.8705543100833895,
+              "worst_token_log_probability": -7.973359107971191,
+              "abrupt_drop_penalty": 0.6396733701229096,
+              "selection_score": -7.503567457199097
+            },
+            {
+              "text": "Śmiały śpiewak śpiewający świetnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679422855377197,
+                -2.2409701347351074,
+                -8.20021915435791,
+                -2.6645050048828125
+              ],
+              "log_likelihood": -18.785117149353027,
+              "mean_log_probability": -4.696279287338257,
+              "worst_token_log_probability": -8.20021915435791,
+              "abrupt_drop_penalty": 0.7398122549057007,
+              "selection_score": -7.486146330833435
+            },
+            {
+              "text": "Śmiały śpiewak śpiewający świątecznie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679421424865723,
+                -2.2409701347351074,
+                -10.588815689086914,
+                -0.7802817225456238,
+                -2.45615816116333
+              ],
+              "log_likelihood": -21.745647132396698,
+              "mean_log_probability": -4.349129426479339,
+              "worst_token_log_probability": -10.588815689086914,
+              "abrupt_drop_penalty": 1.0695691108703613,
+              "selection_score": -8.06590245962143
+            },
+            {
+              "text": "Śmiały śpiewak śpiewający świetnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679422855377197,
+                -2.2409701347351074,
+                -8.20021915435791,
+                -2.6645050048828125
+              ],
+              "log_likelihood": -18.785117149353027,
+              "mean_log_probability": -4.696279287338257,
+              "worst_token_log_probability": -8.20021915435791,
+              "abrupt_drop_penalty": 0.7398122549057007,
+              "selection_score": -7.486146330833435
+            },
+            {
+              "text": "Śmiały śpiewak śpiewający świetną.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679422855377197,
+                -2.2409701347351074,
+                -9.907021522521973,
+                -9.034017562866211
+              ],
+              "log_likelihood": -26.86143207550049,
+              "mean_log_probability": -6.715358018875122,
+              "worst_token_log_probability": -9.907021522521973,
+              "abrupt_drop_penalty": 1.1665128469467163,
+              "selection_score": -10.358626246452332
+            },
+            {
+              "text": "Śmiały śpiewak śpiewający środkowemu.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679589748382568,
+                -2.2410404682159424,
+                -10.035950660705566,
+                -2.264472246170044,
+                -7.748762130737305,
+                -4.22191047668457
+              ],
+              "log_likelihood": -32.191725730895996,
+              "mean_log_probability": -5.365287621815999,
+              "worst_token_log_probability": -10.035950660705566,
+              "abrupt_drop_penalty": 1.2132000128428142,
+              "selection_score": -9.087475299835205
+            },
+            {
+              "text": "Śmiały śpiewak śpiewałby świetnie.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -7.287545204162598,
+                -0.09465053677558899,
+                -6.293017387390137,
+                -7.973359107971191,
+                -2.7041993141174316
+              ],
+              "log_likelihood": -24.352771550416946,
+              "mean_log_probability": -4.8705543100833895,
+              "worst_token_log_probability": -7.973359107971191,
+              "abrupt_drop_penalty": 0.6396733701229096,
+              "selection_score": -7.503567457199097
+            },
+            {
+              "text": "Śmiały śpiewak śpiewający świeżością.",
+              "valid": true,
+              "termination": "model_period",
+              "original_token_log_probabilities": [
+                -5.679421424865723,
+                -2.2409701347351074,
+                -9.943933486938477,
+                -3.6838433742523193,
+                -3.376873016357422
+              ],
+              "log_likelihood": -24.925041437149048,
+              "mean_log_probability": -4.985008287429809,
+              "worst_token_log_probability": -9.943933486938477,
+              "abrupt_drop_penalty": 0.9405926704406739,
+              "selection_score": -8.411584329605102
+            }
+          ],
+          "best": {
+            "text": "Śmiały śpiewak śpiewający świetnie.",
+            "valid": true,
+            "termination": "model_period",
+            "original_token_log_probabilities": [
+              -5.679422855377197,
+              -2.2409701347351074,
+              -8.20021915435791,
+              -2.6645050048828125
+            ],
+            "log_likelihood": -18.785117149353027,
+            "mean_log_probability": -4.696279287338257,
+            "worst_token_log_probability": -8.20021915435791,
+            "abrupt_drop_penalty": 0.7398122549057007,
+            "selection_score": -7.486146330833435
+          }
+        }
+      }
+    }
+  ]
+}

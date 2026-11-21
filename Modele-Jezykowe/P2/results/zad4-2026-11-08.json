@@ -1,0 +1,45 @@
+{
+  "task": 4,
+  "model": {
+    "name": "flax-community/papuGaPT2",
+    "device": "mps"
+  },
+  "input_path": "data/variants_demo.txt",
+  "beam_width": 8,
+  "summary": {
+    "beam": {
+      "correct_words": 6,
+      "total_words": 7,
+      "word_accuracy": 0.8571428571428571
+    },
+    "greedy": {
+      "correct_words": 6,
+      "total_words": 7,
+      "word_accuracy": 0.8571428571428571
+    }
+  },
+  "samples": [
+    {
+      "input": "wprost|wyprosty|wyprostu|wyprost uwielbiała|wielbił|wielbiła|uwielbił|wielbiło|uwielbiał|uwielbiało|uwielbiały słuchać|osłuchać|słychać|usłuchać o|i|e|a|ó|ę|y|ą|u wartościach własnych|owłosionych macierzy|mocarz|macierzą|macierze|mocarza|mocarze|mocarzy|macierz",
+      "reference": "wprost uwielbiała słuchać o wartościach własnych macierzy",
+      "reference_log_probability": -65.12449014186859,
+      "beam": {
+        "prediction": "wprost uwielbiał słuchać o wartościach własnych macierzy",
+        "log_probability": -65.0024344921112,
+        "correct_words": 6,
+        "total_words": 7,
+        "word_accuracy": 0.8571428571428571,
+        "exact_match": false
+      },
+      "greedy": {
+        "prediction": "wprost uwielbiał słuchać o wartościach własnych macierzy",
+        "log_probability": -65.0024344921112,
+        "correct_words": 6,
+        "total_words": 7,
+        "word_accuracy": 0.8571428571428571,
+        "exact_match": false
+      }
+    }
+  ],
+  "note_pl": "Domyślne dane: jeden przykład z PDF. Kolejność wariantów nie jest używana. Wiązka i wybór zachłanny biorą zdanie o wyższym prawdopodobieństwie. W tym zdaniu nie ma wskazówki rodzaju, więc «uwielbiał» wygrywa z «uwielbiała»."
+}

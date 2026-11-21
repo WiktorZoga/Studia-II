@@ -1,0 +1,44 @@
+{
+  "task": 4,
+  "model": {
+    "name": "flax-community/papuGaPT2",
+    "device": "cpu"
+  },
+  "input_path": "data/variants_demo.txt",
+  "beam_width": 8,
+  "summary": {
+    "beam": {
+      "correct_words": 6,
+      "total_words": 7,
+      "word_accuracy": 0.8571428571428571
+    },
+    "greedy": {
+      "correct_words": 6,
+      "total_words": 7,
+      "word_accuracy": 0.8571428571428571
+    }
+  },
+  "samples": [
+    {
+      "input": "wprost|wyprosty|wyprostu|wyprost uwielbiała|wielbił|wielbiła|uwielbił|wielbiło|uwielbiał|uwielbiało|uwielbiały słuchać|osłuchać|słychać|usłuchać o|i|e|a|ó|ę|y|ą|u wartościach własnych|owłosionych macierzy|mocarz|macierzą|macierze|mocarza|mocarze|mocarzy|macierz",
+      "reference": "wprost uwielbiała słuchać o wartościach własnych macierzy",
+      "beam": {
+        "prediction": "wprost uwielbiał słuchać o wartościach własnych macierzy",
+        "log_probability": -65.00231432914734,
+        "correct_words": 6,
+        "total_words": 7,
+        "word_accuracy": 0.8571428571428571,
+        "exact_match": false
+      },
+      "greedy": {
+        "prediction": "wprost uwielbiał słuchać o wartościach własnych macierzy",
+        "log_probability": -65.00231432914734,
+        "correct_words": 6,
+        "total_words": 7,
+        "word_accuracy": 0.8571428571428571,
+        "exact_match": false
+      }
+    }
+  ],
+  "note_pl": "Domyślne dane to pojedynczy przykład z PDF, a nie zbiór testowy. Beam search nie gwarantuje optimum."
+}

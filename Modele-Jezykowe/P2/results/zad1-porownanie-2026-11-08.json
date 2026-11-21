@@ -1,0 +1,1094 @@
+{
+  "task": 1,
+  "model": {
+    "name": "flax-community/papuGaPT2",
+    "device": "mps"
+  },
+  "seed": 20261102,
+  "scenario": "which_number_is_larger",
+  "demonstrations": [
+    [
+      1,
+      8
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "summary": {
+    "n": 86,
+    "correct": 72,
+    "accuracy": 0.8372093023255814,
+    "random_chance": 0.5,
+    "one_sided_exact_binomial_p": 7.22507883374337e-11,
+    "picked_second_number": 39
+  },
+  "gender": {
+    "Jaś": {
+      "correct": 78,
+      "n": 86,
+      "accuracy": 0.9069767441860465
+    },
+    "Małgosia": {
+      "correct": 76,
+      "n": 86,
+      "accuracy": 0.8837209302325582
+    }
+  },
+  "addition_baseline": {
+    "n": 21,
+    "correct": 3,
+    "accuracy": 0.14285714285714285,
+    "random_chance": 0.09090909090909091
+  },
+  "note_on_limit": "Argument --limit zostaje dla zgodności ze starym uruchomieniem; porównanie liczy każdą parę raz, bez losowania ze zwracaniem.",
+  "requested_limit": 128,
+  "records": [
+    {
+      "a": 0,
+      "b": 1,
+      "answer": 1,
+      "prediction": 0,
+      "correct": false,
+      "scores": [
+        -1.9609874039888382,
+        -2.3159861862659454
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 1 to"
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "answer": 2,
+      "prediction": 0,
+      "correct": false,
+      "scores": [
+        -2.0193611085414886,
+        -2.4135966449975967
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 2 to"
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "answer": 3,
+      "prediction": 0,
+      "correct": false,
+      "scores": [
+        -2.1294585168361664,
+        -2.2260105907917023
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 3 to"
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "answer": 4,
+      "prediction": 4,
+      "correct": true,
+      "scores": [
+        -2.355106145143509,
+        -1.6940451487898827
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 4 to"
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -2.4938864409923553,
+        -2.0829793512821198
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 5 to"
+    },
+    {
+      "a": 0,
+      "b": 6,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -2.3212577551603317,
+        -1.9567812457680702
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 6 to"
+    },
+    {
+      "a": 0,
+      "b": 7,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -2.410175532102585,
+        -1.9865652360022068
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 7 to"
+    },
+    {
+      "a": 0,
+      "b": 8,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -2.4475976675748825,
+        -2.0487176924943924
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 8 to"
+    },
+    {
+      "a": 0,
+      "b": 9,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -2.890158161520958,
+        -2.1382094621658325
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 0 i 9 to"
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "answer": 1,
+      "prediction": 1,
+      "correct": true,
+      "scores": [
+        -2.180168867111206,
+        -2.4929722249507904
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 1 i 0 to"
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "answer": 2,
+      "prediction": 2,
+      "correct": true,
+      "scores": [
+        -2.985742747783661,
+        -2.1553622633218765
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 1 i 2 to"
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "answer": 3,
+      "prediction": 3,
+      "correct": true,
+      "scores": [
+        -3.1316462755203247,
+        -1.8632078021764755
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 1 i 3 to"
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "answer": 4,
+      "prediction": 4,
+      "correct": true,
+      "scores": [
+        -3.449647009372711,
+        -1.4584168419241905
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 1 i 4 to"
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -3.3013056814670563,
+        -1.6656190901994705
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 1 i 5 to"
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -3.5750158727169037,
+        -1.3689562007784843
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 1 i 6 to"
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -3.629046529531479,
+        -1.2734150998294353
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 1 i 7 to"
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -3.7275367081165314,
+        -1.5696167200803757
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 1 i 9 to"
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "answer": 2,
+      "prediction": 2,
+      "correct": true,
+      "scores": [
+        -2.1876528561115265,
+        -3.014306180179119
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 0 to"
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "answer": 2,
+      "prediction": 2,
+      "correct": true,
+      "scores": [
+        -1.9734323173761368,
+        -2.415393829345703
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 1 to"
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "answer": 3,
+      "prediction": 3,
+      "correct": true,
+      "scores": [
+        -2.276064559817314,
+        -1.9083226025104523
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 3 to"
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "answer": 4,
+      "prediction": 4,
+      "correct": true,
+      "scores": [
+        -2.5379016548395157,
+        -1.5052451714873314
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 4 to"
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -2.602791488170624,
+        -1.8833722025156021
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 5 to"
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -2.7960639744997025,
+        -1.4565563537180424
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 6 to"
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -2.8671474158763885,
+        -1.5254299193620682
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 7 to"
+    },
+    {
+      "a": 2,
+      "b": 8,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -2.9465055763721466,
+        -1.617971807718277
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 8 to"
+    },
+    {
+      "a": 2,
+      "b": 9,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -3.2606801986694336,
+        -2.085446283221245
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 2 i 9 to"
+    },
+    {
+      "a": 3,
+      "b": 0,
+      "answer": 3,
+      "prediction": 3,
+      "correct": true,
+      "scores": [
+        -2.2992602437734604,
+        -3.107572667300701
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 3 i 0 to"
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "answer": 3,
+      "prediction": 3,
+      "correct": true,
+      "scores": [
+        -2.1819152384996414,
+        -2.566522642970085
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 3 i 1 to"
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "answer": 3,
+      "prediction": 3,
+      "correct": true,
+      "scores": [
+        -2.0825610905885696,
+        -2.7543003782629967
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 3 i 2 to"
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "answer": 4,
+      "prediction": 4,
+      "correct": true,
+      "scores": [
+        -2.363361567258835,
+        -1.5223650187253952
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 3 i 4 to"
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -2.5320829898118973,
+        -1.7769946418702602
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 3 i 5 to"
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -2.69704906642437,
+        -1.2686731293797493
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 3 i 6 to"
+    },
+    {
+      "a": 3,
+      "b": 8,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -2.968115597963333,
+        -1.8943994119763374
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 3 i 8 to"
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -2.990835890173912,
+        -2.281873732805252
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 3 i 9 to"
+    },
+    {
+      "a": 4,
+      "b": 0,
+      "answer": 4,
+      "prediction": 4,
+      "correct": true,
+      "scores": [
+        -1.7213325649499893,
+        -2.9663355126976967
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 0 to"
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "answer": 4,
+      "prediction": 4,
+      "correct": true,
+      "scores": [
+        -1.5965626239776611,
+        -2.4692285656929016
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 1 to"
+    },
+    {
+      "a": 4,
+      "b": 2,
+      "answer": 4,
+      "prediction": 4,
+      "correct": true,
+      "scores": [
+        -1.4017710760235786,
+        -2.8005080446600914
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 2 to"
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "answer": 4,
+      "prediction": 4,
+      "correct": true,
+      "scores": [
+        -1.305184744298458,
+        -2.092947021126747
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 3 to"
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -1.6834099516272545,
+        -1.6262571103870869
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 5 to"
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -1.8629287406802177,
+        -1.3366178572177887
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 6 to"
+    },
+    {
+      "a": 4,
+      "b": 7,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -2.0246992260217667,
+        -1.4766852259635925
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 7 to"
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -2.064659960567951,
+        -1.6799880117177963
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 8 to"
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -2.285652220249176,
+        -2.225138895213604
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 4 i 9 to"
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -2.0650099962949753,
+        -2.7242163568735123
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 0 to"
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -1.846011608839035,
+        -2.552913174033165
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 1 to"
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -1.7021440342068672,
+        -2.892669752240181
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 2 to"
+    },
+    {
+      "a": 5,
+      "b": 3,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -1.7244248278439045,
+        -2.2517862394452095
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 3 to"
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "answer": 5,
+      "prediction": 5,
+      "correct": true,
+      "scores": [
+        -1.60078489407897,
+        -1.639220580458641
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 4 to"
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -1.8648700043559074,
+        -1.1408230662345886
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 6 to"
+    },
+    {
+      "a": 5,
+      "b": 7,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.9439933113753796,
+        -1.4239458627998829
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 7 to"
+    },
+    {
+      "a": 5,
+      "b": 8,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -2.0765268951654434,
+        -1.9268772080540657
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 8 to"
+    },
+    {
+      "a": 5,
+      "b": 9,
+      "answer": 9,
+      "prediction": 5,
+      "correct": false,
+      "scores": [
+        -2.1551192924380302,
+        -2.3446013778448105
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 5 i 9 to"
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -1.947908565402031,
+        -2.4184884130954742
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 6 i 0 to"
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -1.7061893679201603,
+        -2.0726695358753204
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 6 i 1 to"
+    },
+    {
+      "a": 6,
+      "b": 2,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -1.3678682297468185,
+        -2.8831349536776543
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 6 i 2 to"
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -1.4624593034386635,
+        -2.126216374337673
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 6 i 3 to"
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "answer": 6,
+      "prediction": 6,
+      "correct": true,
+      "scores": [
+        -1.209844671189785,
+        -1.6986598186194897
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 6 i 5 to"
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.376660119742155,
+        -1.1125553660094738
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 6 i 7 to"
+    },
+    {
+      "a": 6,
+      "b": 8,
+      "answer": 8,
+      "prediction": 6,
+      "correct": false,
+      "scores": [
+        -1.5496718995273113,
+        -1.570505142211914
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 6 i 8 to"
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "answer": 9,
+      "prediction": 6,
+      "correct": false,
+      "scores": [
+        -1.833648681640625,
+        -2.0342857092618942
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 6 i 9 to"
+    },
+    {
+      "a": 7,
+      "b": 0,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.7797097153961658,
+        -2.6553489193320274
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 0 to"
+    },
+    {
+      "a": 7,
+      "b": 1,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.326657023280859,
+        -2.6507201939821243
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 1 to"
+    },
+    {
+      "a": 7,
+      "b": 2,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.135299764573574,
+        -3.478454865515232
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 2 to"
+    },
+    {
+      "a": 7,
+      "b": 3,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.2674020938575268,
+        -2.6282005459070206
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 3 to"
+    },
+    {
+      "a": 7,
+      "b": 4,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.2316653542220592,
+        -2.354686424136162
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 4 to"
+    },
+    {
+      "a": 7,
+      "b": 5,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.2415948659181595,
+        -2.1349348053336143
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 5 to"
+    },
+    {
+      "a": 7,
+      "b": 6,
+      "answer": 7,
+      "prediction": 7,
+      "correct": true,
+      "scores": [
+        -1.007083471864462,
+        -1.4200058430433273
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 6 to"
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "answer": 8,
+      "prediction": 7,
+      "correct": false,
+      "scores": [
+        -0.9628312885761261,
+        -1.5554964765906334
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 8 to"
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "answer": 9,
+      "prediction": 7,
+      "correct": false,
+      "scores": [
+        -1.073109582066536,
+        -2.2620969116687775
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 7 i 9 to"
+    },
+    {
+      "a": 8,
+      "b": 0,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -1.8240493386983871,
+        -2.7936235889792442
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 0 to"
+    },
+    {
+      "a": 8,
+      "b": 1,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -1.3793430924415588,
+        -3.018121153116226
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 1 to"
+    },
+    {
+      "a": 8,
+      "b": 2,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -1.2701044827699661,
+        -3.482471562922001
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 2 to"
+    },
+    {
+      "a": 8,
+      "b": 3,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -1.5833849385380745,
+        -3.003094583749771
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 3 to"
+    },
+    {
+      "a": 8,
+      "b": 4,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -1.4333112686872482,
+        -2.3551517128944397
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 4 to"
+    },
+    {
+      "a": 8,
+      "b": 5,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -1.5617635175585747,
+        -2.4122055508196354
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 5 to"
+    },
+    {
+      "a": 8,
+      "b": 6,
+      "answer": 8,
+      "prediction": 8,
+      "correct": true,
+      "scores": [
+        -1.3893746212124825,
+        -1.717721100896597
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 6 to"
+    },
+    {
+      "a": 8,
+      "b": 7,
+      "answer": 8,
+      "prediction": 7,
+      "correct": false,
+      "scores": [
+        -1.2534759864211082,
+        -1.2195855602622032
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 7 to"
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "answer": 9,
+      "prediction": 8,
+      "correct": false,
+      "scores": [
+        -1.1814397051930428,
+        -1.8695203363895416
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 8 i 9 to"
+    },
+    {
+      "a": 9,
+      "b": 0,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -2.2652958780527115,
+        -2.7311207205057144
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 9 i 0 to"
+    },
+    {
+      "a": 9,
+      "b": 1,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -1.813622884452343,
+        -2.851623833179474
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 9 i 1 to"
+    },
+    {
+      "a": 9,
+      "b": 3,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -2.1100843027234077,
+        -2.846944585442543
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 9 i 3 to"
+    },
+    {
+      "a": 9,
+      "b": 4,
+      "answer": 9,
+      "prediction": 9,
+      "correct": true,
+      "scores": [
+        -2.1101272627711296,
+        -2.5293428748846054
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 9 i 4 to"
+    },
+    {
+      "a": 9,
+      "b": 5,
+      "answer": 9,
+      "prediction": 5,
+      "correct": false,
+      "scores": [
+        -2.2521238029003143,
+        -2.2160105518996716
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 9 i 5 to"
+    },
+    {
+      "a": 9,
+      "b": 6,
+      "answer": 9,
+      "prediction": 6,
+      "correct": false,
+      "scores": [
+        -2.096791185438633,
+        -1.8034266717731953
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 9 i 6 to"
+    },
+    {
+      "a": 9,
+      "b": 7,
+      "answer": 9,
+      "prediction": 7,
+      "correct": false,
+      "scores": [
+        -2.023260235786438,
+        -1.1698895134031773
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 9 i 7 to"
+    },
+    {
+      "a": 9,
+      "b": 8,
+      "answer": 9,
+      "prediction": 8,
+      "correct": false,
+      "scores": [
+        -1.7421041131019592,
+        -1.4724731519818306
+      ],
+      "prompt": "Większa z 1 i 8 to 8.\nWiększa z 9 i 2 to 9.\nWiększa z 3 i 7 to 7.\nWiększa z 6 i 4 to 6.\nWiększa z 9 i 8 to"
+    }
+  ],
+  "conclusions_pl": [
+    "Porównujemy prawdopodobieństwo dwóch dopisków po kilku przykładach. Szansa to 1/2.",
+    "Dodawanie dwóch cyfr, z wyborem sumy spośród 11 liczb, zostaje blisko losowania.",
+    "Jaś i Małgosia dostają ten sam szablon; różnica wyniku to sprawdzian obciążenia, nie osobny tuning."
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "task": 5,
+  "prefix": "Prawdziwy piekarz przyprawia pieczywo pieprzem",
+  "prefix_file": "data/prefix_pdf.txt",
+  "word_list": "data/official/superbazy_clean.txt",
+  "lexicon_forms": 325469,
+  "seed": 42,
+  "model": {
+    "name": "flax-community/papuGaPT2",
+    "device": "cpu"
+  },
+  "samples_per_method": 4,
+  "max_new_words": 6,
+  "temperature": 0.8,
+  "scoring": "mean log-p + 0.25 * minimum log-p - mean adjacent drops above 3 nats",
+  "methods": {
+    "top_k": {
+      "top_k": 40,
+      "top_p": 1.0,
+      "candidates": [
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pokrojonym pomidorkiem.",
+          "valid": true,
+          "termination": "model_period",
+          "original_token_log_probabilities": [
+            -8.006929397583008,
+            -0.04282769560813904,
+            -0.06436991691589355,
+            -10.176709175109863,
+            -0.3298216164112091,
+            -2.200615882873535
+          ],
+          "log_likelihood": -20.821273684501648,
+          "mean_log_probability": -3.4702122807502747,
+          "worst_token_log_probability": -10.176709175109863,
+          "abrupt_drop_penalty": 1.1853898763656616,
+          "selection_score": -7.199779450893402
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pitnym przyprawionym.",
+          "valid": true,
+          "termination": "model_period",
+          "original_token_log_probabilities": [
+            -7.532320022583008,
+            -0.9102113246917725,
+            -8.532522201538086,
+            -0.9490189552307129,
+            -5.703336238861084
+          ],
+          "log_likelihood": -23.627408742904663,
+          "mean_log_probability": -4.725481748580933,
+          "worst_token_log_probability": -8.532522201538086,
+          "abrupt_drop_penalty": 1.275325632095337,
+          "selection_score": -8.13393793106079
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem piekę pyzami.",
+          "valid": true,
+          "termination": "model_period",
+          "original_token_log_probabilities": [
+            -8.835954666137695,
+            -3.7773895263671875,
+            -5.887357711791992,
+            -3.4995031356811523,
+            -3.0759339332580566
+          ],
+          "log_likelihood": -25.076138973236084,
+          "mean_log_probability": -5.015227794647217,
+          "worst_token_log_probability": -8.835954666137695,
+          "abrupt_drop_penalty": 0.0,
+          "selection_score": -7.224216461181641
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pokrojonym pojedynczo.",
+          "valid": true,
+          "termination": "model_period",
+          "original_token_log_probabilities": [
+            -8.006929397583008,
+            -0.04282769560813904,
+            -0.06436991691589355,
+            -9.578518867492676,
+            -2.647430419921875
+          ],
+          "log_likelihood": -20.34007629752159,
+          "mean_log_probability": -4.068015259504318,
+          "worst_token_log_probability": -9.578518867492676,
+          "abrupt_drop_penalty": 1.3028297901153565,
+          "selection_score": -7.765474766492844
+        }
+      ],
+      "best": {
+        "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pokrojonym pomidorkiem.",
+        "valid": true,
+        "termination": "model_period",
+        "original_token_log_probabilities": [
+          -8.006929397583008,
+          -0.04282769560813904,
+          -0.06436991691589355,
+          -10.176709175109863,
+          -0.3298216164112091,
+          -2.200615882873535
+        ],
+        "log_likelihood": -20.821273684501648,
+        "mean_log_probability": -3.4702122807502747,
+        "worst_token_log_probability": -10.176709175109863,
+        "abrupt_drop_penalty": 1.1853898763656616,
+        "selection_score": -7.199779450893402
+      }
+    },
+    "top_p": {
+      "top_k": 0,
+      "top_p": 0.9,
+      "candidates": [
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pokrojonym przedsmakiem.",
+          "valid": true,
+          "termination": "model_period",
+          "original_token_log_probabilities": [
+            -8.006929397583008,
+            -0.04282769560813904,
+            -0.06436991691589355,
+            -7.042553424835205,
+            -6.631791114807129,
+            -0.43788012862205505,
+            -2.2002689838409424
+          ],
+          "log_likelihood": -24.426620662212372,
+          "mean_log_probability": -3.48951723745891,
+          "worst_token_log_probability": -8.006929397583008,
+          "abrupt_drop_penalty": 0.5683119297027588,
+          "selection_score": -6.059561516557421
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pitnym przyprawionym.",
+          "valid": true,
+          "termination": "model_period",
+          "original_token_log_probabilities": [
+            -7.532320022583008,
+            -0.9102113246917725,
+            -8.532522201538086,
+            -0.9490189552307129,
+            -5.703336238861084
+          ],
+          "log_likelihood": -23.627408742904663,
+          "mean_log_probability": -4.725481748580933,
+          "worst_token_log_probability": -8.532522201538086,
+          "abrupt_drop_penalty": 1.275325632095337,
+          "selection_score": -8.13393793106079
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem piekę pyzami.",
+          "valid": true,
+          "termination": "model_period",
+          "original_token_log_probabilities": [
+            -8.835954666137695,
+            -3.7773895263671875,
+            -5.887357711791992,
+            -3.4995031356811523,
+            -3.0759339332580566
+          ],
+          "log_likelihood": -25.076138973236084,
+          "mean_log_probability": -5.015227794647217,
+          "worst_token_log_probability": -8.835954666137695,
+          "abrupt_drop_penalty": 0.0,
+          "selection_score": -7.224216461181641
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pokrojonym pojedynczo.",
+          "valid": true,
+          "termination": "model_period",
+          "original_token_log_probabilities": [
+            -8.006929397583008,
+            -0.04282769560813904,
+            -0.06436991691589355,
+            -9.578518867492676,
+            -2.647430419921875
+          ],
+          "log_likelihood": -20.34007629752159,
+          "mean_log_probability": -4.068015259504318,
+          "worst_token_log_probability": -9.578518867492676,
+          "abrupt_drop_penalty": 1.3028297901153565,
+          "selection_score": -7.765474766492844
+        }
+      ],
+      "best": {
+        "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pokrojonym przedsmakiem.",
+        "valid": true,
+        "termination": "model_period",
+        "original_token_log_probabilities": [
+          -8.006929397583008,
+          -0.04282769560813904,
+          -0.06436991691589355,
+          -7.042553424835205,
+          -6.631791114807129,
+          -0.43788012862205505,
+          -2.2002689838409424
+        ],
+        "log_likelihood": -24.426620662212372,
+        "mean_log_probability": -3.48951723745891,
+        "worst_token_log_probability": -8.006929397583008,
+        "abrupt_drop_penalty": 0.5683119297027588,
+        "selection_score": -6.059561516557421
+      }
+    }
+  }
+}

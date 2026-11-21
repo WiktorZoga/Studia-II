@@ -1,0 +1,515 @@
+{
+  "task": 5,
+  "prefix_file": "data/prefix_pdf.txt",
+  "prefix": "Prawdziwy piekarz przyprawia pieczywo pieprzem",
+  "dataset_kind": "user_input",
+  "seed": 42,
+  "model": {
+    "model": "flax-community/papuGaPT2",
+    "revision": null,
+    "parameters": 124439808,
+    "device": "cpu",
+    "versions": {
+      "torch": "2.14.1",
+      "transformers": "5.18.0",
+      "python": "3.12.13"
+    },
+    "context_length": 1024,
+    "load_seconds": 0.292470249987673
+  },
+  "temperature": 0.8,
+  "max_new_tokens": 32,
+  "samples_per_method": 8,
+  "min_new_words": 2,
+  "word_list": "data/official/superbazy_clean.txt",
+  "lexicon_forms": 325469,
+  "scoring": "mean original LM log-p + 0.25 * worst token log-p minus mean positive adjacent log-p drops exceeding 3 nats",
+  "methods": {
+    "top_k": {
+      "top_k": 40,
+      "top_p": 1.0,
+      "candidates": [
+        {
+          "text": null,
+          "valid": false,
+          "failure": "Brak dozwolonych tokenów.",
+          "lexical_valid": true,
+          "token_ids": [
+            9555,
+            2051,
+            452,
+            291,
+            1308
+          ],
+          "original_token_log_probabilities": [
+            -8.006896018981934,
+            -0.04282723739743233,
+            -0.0643741637468338,
+            -6.479065418243408,
+            -6.436553955078125
+          ],
+          "log_likelihood": -21.029716793447733,
+          "mean_log_probability": -4.205943358689547,
+          "abrupt_drop_penalty": 0.6829382508993149,
+          "worst_token_log_probability": -8.006896018981934,
+          "bottleneck_penalty": 2.0017240047454834,
+          "selection_score": -6.890605614334345
+        },
+        {
+          "text": null,
+          "valid": false,
+          "failure": "Brak dozwolonych tokenów.",
+          "lexical_valid": true,
+          "token_ids": [
+            20463,
+            38283
+          ],
+          "original_token_log_probabilities": [
+            -7.538863658905029,
+            -14.525739669799805
+          ],
+          "log_likelihood": -22.064603328704834,
+          "mean_log_probability": -11.032301664352417,
+          "abrupt_drop_penalty": 1.9934380054473877,
+          "worst_token_log_probability": -14.525739669799805,
+          "bottleneck_penalty": 3.631434917449951,
+          "selection_score": -16.657174587249756
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem przez płomienie.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            500,
+            5830,
+            4133,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -6.969298839569092,
+            -8.234209060668945,
+            -0.9496520161628723,
+            -1.8580478429794312
+          ],
+          "log_likelihood": -18.01120775938034,
+          "mean_log_probability": -4.502801939845085,
+          "abrupt_drop_penalty": 0.0,
+          "worst_token_log_probability": -8.234209060668945,
+          "bottleneck_penalty": 2.0585522651672363,
+          "selection_score": -6.5613542050123215
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem przez papier.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            500,
+            6603,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -6.969298839569092,
+            -6.48210334777832,
+            -2.146209239959717
+          ],
+          "log_likelihood": -15.597611427307129,
+          "mean_log_probability": -5.199203809102376,
+          "abrupt_drop_penalty": 0.0,
+          "worst_token_log_probability": -6.969298839569092,
+          "bottleneck_penalty": 1.742324709892273,
+          "selection_score": -6.941528518994649
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem przez półtorej patelni.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            500,
+            1826,
+            347,
+            4864,
+            17643,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -6.969298839569092,
+            -4.934083938598633,
+            -2.4115447998046875,
+            -0.00019226610311307013,
+            -10.92524242401123,
+            -1.2091219425201416
+          ],
+          "log_likelihood": -26.449484210606897,
+          "mean_log_probability": -4.408247368434483,
+          "abrupt_drop_penalty": 1.3208416929846862,
+          "worst_token_log_probability": -10.92524242401123,
+          "bottleneck_penalty": 2.7313106060028076,
+          "selection_score": -8.460399667421978
+        },
+        {
+          "text": null,
+          "valid": false,
+          "failure": "Brak dozwolonych tokenów.",
+          "lexical_valid": true,
+          "token_ids": [
+            719,
+            3452,
+            20463,
+            2556,
+            103
+          ],
+          "original_token_log_probabilities": [
+            -7.532332897186279,
+            -0.910191535949707,
+            -7.842452526092529,
+            -12.282926559448242,
+            -1.8598169088363647
+          ],
+          "log_likelihood": -30.427720427513123,
+          "mean_log_probability": -6.085544085502624,
+          "abrupt_drop_penalty": 1.074547004699707,
+          "worst_token_log_probability": -12.282926559448242,
+          "bottleneck_penalty": 3.0707316398620605,
+          "selection_score": -10.230822730064393
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pienistym przez prawie półtorej półgodziny.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            42659,
+            4246,
+            500,
+            2797,
+            1826,
+            347,
+            4864,
+            1826,
+            8390,
+            294,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -9.974608421325684,
+            -1.7814923524856567,
+            -7.277951240539551,
+            -5.57654333114624,
+            -2.63557505607605,
+            -3.3476200103759766,
+            -0.0005520250415429473,
+            -7.981133937835693,
+            -2.4130640029907227,
+            -0.014237727038562298,
+            -0.7994524240493774
+          ],
+          "log_likelihood": -41.802230528905056,
+          "mean_log_probability": -3.800202775355005,
+          "abrupt_drop_penalty": 0.6797309818952768,
+          "worst_token_log_probability": -9.974608421325684,
+          "bottleneck_penalty": 2.493652105331421,
+          "selection_score": -6.973585862581703
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem pitnym prosto po pokrojeniu.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            719,
+            3452,
+            5085,
+            291,
+            9555,
+            37685,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -7.532332897186279,
+            -0.910191535949707,
+            -7.662124156951904,
+            -7.529017448425293,
+            -5.655649185180664,
+            -0.008432024158537388,
+            -1.1248540878295898
+          ],
+          "log_likelihood": -30.422601335681975,
+          "mean_log_probability": -4.346085905097425,
+          "abrupt_drop_penalty": 0.5359903744288853,
+          "worst_token_log_probability": -7.662124156951904,
+          "bottleneck_penalty": 1.915531039237976,
+          "selection_score": -6.797607318764286
+        }
+      ],
+      "best": {
+        "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem przez płomienie.",
+        "valid": true,
+        "failure": null,
+        "lexical_valid": true,
+        "token_ids": [
+          500,
+          5830,
+          4133,
+          18
+        ],
+        "original_token_log_probabilities": [
+          -6.969298839569092,
+          -8.234209060668945,
+          -0.9496520161628723,
+          -1.8580478429794312
+        ],
+        "log_likelihood": -18.01120775938034,
+        "mean_log_probability": -4.502801939845085,
+        "abrupt_drop_penalty": 0.0,
+        "worst_token_log_probability": -8.234209060668945,
+        "bottleneck_penalty": 2.0585522651672363,
+        "selection_score": -6.5613542050123215
+      }
+    },
+    "top_p": {
+      "top_k": 0,
+      "top_p": 0.9,
+      "candidates": [
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem przykrytym paskami.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            9483,
+            2258,
+            463,
+            9259,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -8.355406761169434,
+            -1.4835610389709473,
+            -4.711643218994141,
+            -1.5662667751312256,
+            -2.3479015827178955
+          ],
+          "log_likelihood": -18.464779376983643,
+          "mean_log_probability": -3.6929558753967284,
+          "abrupt_drop_penalty": 0.045616436004638675,
+          "worst_token_log_probability": -8.355406761169434,
+          "bottleneck_penalty": 2.0888516902923584,
+          "selection_score": -5.827424001693725
+        },
+        {
+          "text": null,
+          "valid": false,
+          "failure": "Brak dozwolonych tokenów.",
+          "lexical_valid": true,
+          "token_ids": [
+            291,
+            2116,
+            2556,
+            244
+          ],
+          "original_token_log_probabilities": [
+            -7.078002452850342,
+            -3.7978901863098145,
+            -11.079486846923828,
+            -1.746612310409546
+          ],
+          "log_likelihood": -23.70199179649353,
+          "mean_log_probability": -5.925497949123383,
+          "abrupt_drop_penalty": 1.0703991651535034,
+          "worst_token_log_probability": -11.079486846923828,
+          "bottleneck_penalty": 2.769871711730957,
+          "selection_score": -9.765768826007843
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem prowansalskimi po pęczku.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            1047,
+            33762,
+            6261,
+            333,
+            291,
+            3835,
+            9562,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -9.969206809997559,
+            -1.9233789443969727,
+            -0.0673714429140091,
+            -1.3463773727416992,
+            -6.618734359741211,
+            -7.547443866729736,
+            -2.328920364379883,
+            -1.3509571552276611
+          ],
+          "log_likelihood": -31.15239031612873,
+          "mean_log_probability": -3.8940487895160913,
+          "abrupt_drop_penalty": 0.28404462337493896,
+          "worst_token_log_probability": -9.969206809997559,
+          "bottleneck_penalty": 2.4923017024993896,
+          "selection_score": -6.67039511539042
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem przez porcelanową pokrywkę.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            500,
+            47434,
+            780,
+            3694,
+            7868,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -6.969298839569092,
+            -8.652254104614258,
+            -0.9451612830162048,
+            -4.335070610046387,
+            -0.28141817450523376,
+            -1.061432957649231
+          ],
+          "log_likelihood": -22.244635969400406,
+          "mean_log_probability": -3.707439328233401,
+          "abrupt_drop_penalty": 0.06498488783836365,
+          "worst_token_log_probability": -8.652254104614258,
+          "bottleneck_penalty": 2.1630635261535645,
+          "selection_score": -5.9354877422253285
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem prażonym pod przykryciem.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            448,
+            8214,
+            422,
+            41152,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -6.746917247772217,
+            -0.6085048317909241,
+            -6.606515407562256,
+            -2.2836108207702637,
+            -1.2150616645812988
+          ],
+          "log_likelihood": -17.46060997247696,
+          "mean_log_probability": -3.492121994495392,
+          "abrupt_drop_penalty": 0.5996021151542663,
+          "worst_token_log_probability": -6.746917247772217,
+          "bottleneck_penalty": 1.6867293119430542,
+          "selection_score": -5.778453421592713
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem papryką prostolinijną.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            15712,
+            634,
+            5085,
+            298,
+            2970,
+            430,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -6.925002574920654,
+            -0.6453537940979004,
+            -9.922890663146973,
+            -8.942920684814453,
+            -0.1369960755109787,
+            -0.12727931141853333,
+            -1.5497653484344482
+          ],
+          "log_likelihood": -28.25020845234394,
+          "mean_log_probability": -4.035744064620563,
+          "abrupt_drop_penalty": 0.8967909812927246,
+          "worst_token_log_probability": -9.922890663146973,
+          "bottleneck_penalty": 2.480722665786743,
+          "selection_score": -7.413257711700031
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem przed podaniem.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            585,
+            25501,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -8.009444236755371,
+            -2.1814403533935547,
+            -0.8672754168510437
+          ],
+          "log_likelihood": -11.05816000699997,
+          "mean_log_probability": -3.6860533356666565,
+          "abrupt_drop_penalty": 0.0,
+          "worst_token_log_probability": -8.009444236755371,
+          "bottleneck_penalty": 2.0023610591888428,
+          "selection_score": -5.688414394855499
+        },
+        {
+          "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem palonym przez piec.",
+          "valid": true,
+          "failure": null,
+          "lexical_valid": true,
+          "token_ids": [
+            463,
+            10416,
+            500,
+            17637,
+            18
+          ],
+          "original_token_log_probabilities": [
+            -7.942931652069092,
+            -0.7770803570747375,
+            -6.442923545837402,
+            -5.188872814178467,
+            -2.0530502796173096
+          ],
+          "log_likelihood": -22.404858648777008,
+          "mean_log_probability": -4.480971729755401,
+          "abrupt_drop_penalty": 0.533168637752533,
+          "worst_token_log_probability": -7.942931652069092,
+          "bottleneck_penalty": 1.985732913017273,
+          "selection_score": -6.9998732805252075
+        }
+      ],
+      "best": {
+        "text": "Prawdziwy piekarz przyprawia pieczywo pieprzem przed podaniem.",
+        "valid": true,
+        "failure": null,
+        "lexical_valid": true,
+        "token_ids": [
+          585,
+          25501,
+          18
+        ],
+        "original_token_log_probabilities": [
+          -8.009444236755371,
+          -2.1814403533935547,
+          -0.8672754168510437
+        ],
+        "log_likelihood": -11.05816000699997,
+        "mean_log_probability": -3.6860533356666565,
+        "abrupt_drop_penalty": 0.0,
+        "worst_token_log_probability": -8.009444236755371,
+        "bottleneck_penalty": 2.0023610591888428,
+        "selection_score": -5.688414394855499
+      }
+    }
+  }
+}

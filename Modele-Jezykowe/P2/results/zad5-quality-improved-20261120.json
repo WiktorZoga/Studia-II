@@ -1,0 +1,375 @@
+{
+  "model": {
+    "name": "eryk-mazus/polka-1.1b",
+    "device": "cpu"
+  },
+  "samples": 2,
+  "new_words": 4,
+  "results": [
+    {
+      "prefix": "Śmiały śpiewak",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Śmiały śpiewak śpiewa.",
+            "mean_logp": -3.2333857218424478,
+            "min_logp": -7.40625,
+            "worst_quarter_logp": -6.28125,
+            "max_drop": 5.835968017578125,
+            "related_pairs": 1,
+            "old_score": -8.124801127115886,
+            "selection_score": -7.750968424479166
+          },
+          "candidates": [
+            {
+              "text": "Śmiały śpiewak śpiewał.",
+              "mean_logp": -3.3788935343424478,
+              "min_logp": -7.40625,
+              "worst_quarter_logp": -6.28125,
+              "max_drop": 5.835968017578125,
+              "related_pairs": 1,
+              "old_score": -8.270308939615886,
+              "selection_score": -7.896476236979166
+            },
+            {
+              "text": "Śmiały śpiewak śpiewa.",
+              "mean_logp": -3.2333857218424478,
+              "min_logp": -7.40625,
+              "worst_quarter_logp": -6.28125,
+              "max_drop": 5.835968017578125,
+              "related_pairs": 1,
+              "old_score": -8.124801127115886,
+              "selection_score": -7.750968424479166
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Śmiały śpiewak śpiewa.",
+            "mean_logp": -3.2333857218424478,
+            "min_logp": -7.40625,
+            "worst_quarter_logp": -6.28125,
+            "max_drop": 5.835968017578125,
+            "related_pairs": 1,
+            "old_score": -8.124801127115886,
+            "selection_score": -7.750968424479166
+          },
+          "candidates": [
+            {
+              "text": "Śmiały śpiewak śpiewał.",
+              "mean_logp": -3.3788935343424478,
+              "min_logp": -7.40625,
+              "worst_quarter_logp": -6.28125,
+              "max_drop": 5.835968017578125,
+              "related_pairs": 1,
+              "old_score": -8.270308939615886,
+              "selection_score": -7.896476236979166
+            },
+            {
+              "text": "Śmiały śpiewak śpiewa.",
+              "mean_logp": -3.2333857218424478,
+              "min_logp": -7.40625,
+              "worst_quarter_logp": -6.28125,
+              "max_drop": 5.835968017578125,
+              "related_pairs": 1,
+              "old_score": -8.124801127115886,
+              "selection_score": -7.750968424479166
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Życzliwy żeglarz",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Życzliwy żeglarz żegna.",
+            "mean_logp": -3.4007568359375,
+            "min_logp": -6.59375,
+            "worst_quarter_logp": -6.302083333333333,
+            "max_drop": 6.4970703125,
+            "related_pairs": 0,
+            "old_score": -8.500919596354166,
+            "selection_score": -6.2331298828124995
+          },
+          "candidates": [
+            {
+              "text": "Życzliwy żeglarz żegna.",
+              "mean_logp": -3.4007568359375,
+              "min_logp": -6.59375,
+              "worst_quarter_logp": -6.302083333333333,
+              "max_drop": 6.4970703125,
+              "related_pairs": 0,
+              "old_score": -8.500919596354166,
+              "selection_score": -6.2331298828124995
+            },
+            {
+              "text": "Życzliwy żeglarz żeglarzem żegluje.",
+              "mean_logp": -2.5814568014705883,
+              "min_logp": -6.59375,
+              "worst_quarter_logp": -5.55625,
+              "max_drop": 6.4970703125,
+              "related_pairs": 1,
+              "old_score": -7.308702895220588,
+              "selection_score": -6.913829848345587
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Życzliwy żeglarz żegna.",
+            "mean_logp": -3.4007568359375,
+            "min_logp": -6.59375,
+            "worst_quarter_logp": -6.302083333333333,
+            "max_drop": 6.4970703125,
+            "related_pairs": 0,
+            "old_score": -8.500919596354166,
+            "selection_score": -6.2331298828124995
+          },
+          "candidates": [
+            {
+              "text": "Życzliwy żeglarz żegna.",
+              "mean_logp": -3.4007568359375,
+              "min_logp": -6.59375,
+              "worst_quarter_logp": -6.302083333333333,
+              "max_drop": 6.4970703125,
+              "related_pairs": 0,
+              "old_score": -8.500919596354166,
+              "selection_score": -6.2331298828124995
+            },
+            {
+              "text": "Życzliwy żeglarz żeglarzem żegluje.",
+              "mean_logp": -2.5814568014705883,
+              "min_logp": -6.59375,
+              "worst_quarter_logp": -5.55625,
+              "max_drop": 6.4970703125,
+              "related_pairs": 1,
+              "old_score": -7.308702895220588,
+              "selection_score": -6.913829848345587
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Mała mama",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Mała mama ma mały mózg.",
+            "mean_logp": -2.9300750732421874,
+            "min_logp": -4.9375,
+            "worst_quarter_logp": -4.677083333333333,
+            "max_drop": 3.72265625,
+            "related_pairs": 0,
+            "old_score": -6.385413614908854,
+            "selection_score": -4.766598510742187
+          },
+          "candidates": [
+            {
+              "text": "Mała mama ma miesiączka.",
+              "mean_logp": -3.26875,
+              "min_logp": -4.9375,
+              "worst_quarter_logp": -4.677083333333333,
+              "max_drop": 3.72265625,
+              "related_pairs": 0,
+              "old_score": -6.724088541666667,
+              "selection_score": -5.105273437499999
+            },
+            {
+              "text": "Mała mama ma mały mózg.",
+              "mean_logp": -2.9300750732421874,
+              "min_logp": -4.9375,
+              "worst_quarter_logp": -4.677083333333333,
+              "max_drop": 3.72265625,
+              "related_pairs": 0,
+              "old_score": -6.385413614908854,
+              "selection_score": -4.766598510742187
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Mała mama ma mały mózg.",
+            "mean_logp": -2.9300750732421874,
+            "min_logp": -4.9375,
+            "worst_quarter_logp": -4.677083333333333,
+            "max_drop": 3.72265625,
+            "related_pairs": 0,
+            "old_score": -6.385413614908854,
+            "selection_score": -4.766598510742187
+          },
+          "candidates": [
+            {
+              "text": "Mała mama ma miesiączkę.",
+              "mean_logp": -2.998046875,
+              "min_logp": -4.9375,
+              "worst_quarter_logp": -4.677083333333333,
+              "max_drop": 3.72265625,
+              "related_pairs": 0,
+              "old_score": -6.453385416666666,
+              "selection_score": -4.8345703125
+            },
+            {
+              "text": "Mała mama ma mały mózg.",
+              "mean_logp": -2.9300750732421874,
+              "min_logp": -4.9375,
+              "worst_quarter_logp": -4.677083333333333,
+              "max_drop": 3.72265625,
+              "related_pairs": 0,
+              "old_score": -6.385413614908854,
+              "selection_score": -4.766598510742187
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Wesoły wędrowiec",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Wesoły wędrowiec w wersji wielokrotnego wydania.",
+            "mean_logp": -2.5520163143382355,
+            "min_logp": -6.5,
+            "worst_quarter_logp": -4.996875,
+            "max_drop": 5.37548828125,
+            "related_pairs": 0,
+            "old_score": -6.6631002987132355,
+            "selection_score": -5.183339556525736
+          },
+          "candidates": [
+            {
+              "text": "Wesoły wędrowiec w wersji wielokrotnego wydania.",
+              "mean_logp": -2.5520163143382355,
+              "min_logp": -6.5,
+              "worst_quarter_logp": -4.996875,
+              "max_drop": 5.37548828125,
+              "related_pairs": 0,
+              "old_score": -6.6631002987132355,
+              "selection_score": -5.183339556525736
+            },
+            {
+              "text": "Wesoły wędrowiec w wersji wodoodpornej.",
+              "mean_logp": -2.5290908813476562,
+              "min_logp": -7.25,
+              "worst_quarter_logp": -5.66015625,
+              "max_drop": 7.21923828125,
+              "related_pairs": 0,
+              "old_score": -7.524940490722656,
+              "selection_score": -5.699476623535156
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Wesoły wędrowiec w wersji wielokrotnego wydania.",
+            "mean_logp": -2.5520163143382355,
+            "min_logp": -6.5,
+            "worst_quarter_logp": -4.996875,
+            "max_drop": 5.37548828125,
+            "related_pairs": 0,
+            "old_score": -6.6631002987132355,
+            "selection_score": -5.183339556525736
+          },
+          "candidates": [
+            {
+              "text": "Wesoły wędrowiec w wersji wielokrotnego wydania.",
+              "mean_logp": -2.5520163143382355,
+              "min_logp": -6.5,
+              "worst_quarter_logp": -4.996875,
+              "max_drop": 5.37548828125,
+              "related_pairs": 0,
+              "old_score": -6.6631002987132355,
+              "selection_score": -5.183339556525736
+            },
+            {
+              "text": "Wesoły wędrowiec w wersji wodnej.",
+              "mean_logp": -2.7140066964285716,
+              "min_logp": -7.25,
+              "worst_quarter_logp": -5.66015625,
+              "max_drop": 7.21923828125,
+              "related_pairs": 0,
+              "old_score": -7.709856305803571,
+              "selection_score": -5.884392438616071
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Pewien polski polityk",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Pewien polski polityk potwierdził plotki.",
+            "mean_logp": -3.0095113118489585,
+            "min_logp": -7.0,
+            "worst_quarter_logp": -5.760416666666667,
+            "max_drop": 6.9844970703125,
+            "related_pairs": 0,
+            "old_score": -7.985068766276042,
+            "selection_score": -6.057185872395833
+          },
+          "candidates": [
+            {
+              "text": "Pewien polski polityk potwierdził plotki.",
+              "mean_logp": -3.0095113118489585,
+              "min_logp": -7.0,
+              "worst_quarter_logp": -5.760416666666667,
+              "max_drop": 6.9844970703125,
+              "related_pairs": 0,
+              "old_score": -7.985068766276042,
+              "selection_score": -6.057185872395833
+            },
+            {
+              "text": "Pewien polski polityk przemawiając.",
+              "mean_logp": -3.5491434733072915,
+              "min_logp": -9.6875,
+              "worst_quarter_logp": -6.65625,
+              "max_drop": 7.21875,
+              "related_pairs": 0,
+              "old_score": -9.042893473307291,
+              "selection_score": -7.572580973307291
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Pewien polski polityk przemawia przeciw pandemii.",
+            "mean_logp": -2.901031494140625,
+            "min_logp": -6.8125,
+            "worst_quarter_logp": -5.4765625,
+            "max_drop": 4.7969970703125,
+            "related_pairs": 0,
+            "old_score": -7.078411865234375,
+            "selection_score": -5.5549560546875005
+          },
+          "candidates": [
+            {
+              "text": "Pewien polski polityk potwierdził plotki.",
+              "mean_logp": -3.0095113118489585,
+              "min_logp": -7.0,
+              "worst_quarter_logp": -5.760416666666667,
+              "max_drop": 6.9844970703125,
+              "related_pairs": 0,
+              "old_score": -7.985068766276042,
+              "selection_score": -6.057185872395833
+            },
+            {
+              "text": "Pewien polski polityk przemawia przeciw pandemii.",
+              "mean_logp": -2.901031494140625,
+              "min_logp": -6.8125,
+              "worst_quarter_logp": -5.4765625,
+              "max_drop": 4.7969970703125,
+              "related_pairs": 0,
+              "old_score": -7.078411865234375,
+              "selection_score": -5.5549560546875005
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+category,shots,n,correct,accuracy,p_value,significant_bonferroni
+Dodawanie cyfr,0,6,3,0.5,0.16943359375,False
+Dodawanie cyfr,4,6,2,0.3333333333333333,0.466064453125,False
+Bez przeniesienia,0,20,5,0.25,0.5851584974698198,False
+Bez przeniesienia,4,20,7,0.35,0.21421805239879177,False
+Z przeniesieniem,0,20,7,0.35,0.21421805239879177,False
+Z przeniesieniem,4,20,2,0.1,0.9756873751348394,False
+Mnożenie cyfr,0,10,3,0.3,0.4744071960449219,False
+Mnożenie cyfr,4,10,5,0.5,0.07812690734863281,False
