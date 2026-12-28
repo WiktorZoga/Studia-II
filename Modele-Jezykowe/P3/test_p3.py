@@ -8,8 +8,9 @@ from unittest.mock import patch
 import numpy as np
 import torch
 from common import load_reviews
-from zad1 import normalized
-from zad3 import SENTIMENT, compatible_tags, generate_variants, mechanical, mechanical_variants, word2vec_variants
+from zad1 import normalized, remove_shared_directions
+from zad3 import (SENTIMENT, compatible_tags, generate_variants, mechanical,
+                  mechanical_variants, sentiment_order, separate_continuation, word2vec_variants)
 
 
 class Tests(unittest.TestCase):
@@ -32,6 +33,10 @@ class Tests(unittest.TestCase):
 
     def test_normalization(self):
         self.assertAlmostEqual(np.linalg.norm(normalized(np.array([3., 4.]))), 1.)
+
+    def test_shared_direction_is_removed(self):
+        rows = remove_shared_directions([[1., 0.], [2., 0.], [3., 0.]], 1)
+        self.assertAlmostEqual(np.linalg.norm(np.vstack(rows)), 0.)
 
     def test_generated_variants_preserve_original_and_retry_duplicates(self):
         class Batch(dict):
@@ -57,6 +62,18 @@ class Tests(unittest.TestCase):
                 variants = generate_variants(['Nie polecam.'], [0], 2, Tokenizer(), Generator())
         self.assertEqual(variants, ['Nie polecam. to samo', 'Nie polecam. coś innego'])
 
+    def test_sentiment_ranking_uses_the_original_label(self):
+        class Classifier:
+            def decision_function(self, features):
+                return np.asarray(features)
+
+        order, margins = sentiment_order(Classifier(), [-1, 1, 1, -1], [0, 1], 2)
+        self.assertEqual(order.tolist(), [[0, 1], [0, 1]])
+        self.assertEqual(margins.tolist(), [[1, -1], [1, -1]])
+
+    def test_generated_suffix_does_not_extend_the_last_original_word(self):
+        self.assertEqual(separate_continuation('Hotel OK', 'Hotel OKPolecam.'), 'Hotel OK Polecam.')
+
     def test_morphological_features_allow_overlapping_values(self):
         self.assertTrue(compatible_tags('subst:sg:gen:m3', 'subst:sg:gen.loc:m3'))
         self.assertFalse(compatible_tags('subst:sg:gen:m3', 'subst:sg:inst:m3'))
@@ -71,8 +88,11 @@ class Tests(unittest.TestCase):
             self.skipTest('Morfeusz nie jest zainstalowany')
         class Vectors:
             def __contains__(self, key):
-                return False
-        variants, eligible = word2vec_variants(['Nie polecam.'], [0], Vectors(), 1, random.Random(42))
+                return True
+            def most_similar(self, key, topn):
+                raise AssertionError(f'Ochroniony lemat trafił do Word2Vec: {key}')
+        variants, eligible = word2vec_variants(['Nie polecam.', 'Niczego.'], [0, 0],
+                                                Vectors(), 1, random.Random(42))
         self.assertEqual((variants, eligible), ([], []))
 
     def test_ambiguous_verb_and_time_units_are_not_replaced(self):

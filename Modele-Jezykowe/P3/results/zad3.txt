@@ -1,0 +1,33 @@
+Zadanie 3. Kopie recenzji, token CLS + regresja
+Baza bez kopii: 63/80 = 0.7875
+
+a) literówki, K=2
+   walidacja: K=1 daje 0.7625, K=2 daje 0.8000
+   test 65/80 = 0.8125
+   macierz BAD/GOOD:
+   32  8
+    7 33
+   premia: test urósł wobec bazy
+
+   Ładny hotel i miła obsługa.
+   Ładny hoTel i miła obsługa.
+
+b) dopiski Papugi, 4 losowania, zostają 2
+   walidacja: K=1 daje 0.8000, K=2 daje 0.8125
+   test 61/80 = 0.7625
+   macierz BAD/GOOD:
+   32  8
+   11 29
+
+   Bardzo dobry lekarz, delikatny, miły i kompetentny.
+   Bardzo dobry lekarz, delikatny, miły i kompetentny. Lekarz godny zaufania.
+
+c) Word2Vec, próg 0.80, K=1, ruszone 59/240
+   walidacja 0.8125, tyle samo co baza
+   test 63/80 = 0.7875
+   macierz BAD/GOOD:
+   32  8
+    9 31
+
+   Butelkę mamy 3 miesiące i nic się ze smoczkiem nie stało.
+   Filiżankę mamy 3 miesiące i nic się ze smoczkiem nie stało.

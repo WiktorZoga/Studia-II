@@ -1,0 +1,24 @@
+{
+  "words": 288,
+  "problems": 0.0,
+  "trials": 500000,
+  "static": {
+    "method": "Papuga, średnia tokenów ze spacją, minus 1 wspólny kierunek",
+    "dimensions": 768,
+    "score": 0.814872,
+    "file": "word_embedings_static.txt"
+  },
+  "contextual": {
+    "method": "HerBERT hidden_states[4], średnia tokenów, minus 2 wspólne kierunki",
+    "dimensions": 768,
+    "score": 0.817748,
+    "file": "word_embedings_contextual.txt"
+  },
+  "combined": {
+    "method": "obie połówki o długości 1, sklejone",
+    "dimensions": 1536,
+    "score": 0.854522,
+    "file": "word_embedings_file.txt",
+    "bonus": 1.527132
+  }
+}

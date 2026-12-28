@@ -1,0 +1,988 @@
+{
+  "threshold": 0.8,
+  "seed": 42,
+  "coverage": 59,
+  "total_training_reviews": 240,
+  "examples": [
+    {
+      "original": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+      "variant": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z intencją chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+      "source": "chęcią",
+      "replacement": "intencją",
+      "lemma": "chęć",
+      "neighbour": "intencja",
+      "similarity": 0.6808475852012634,
+      "synonym": true
+    },
+    {
+      "original": "Bardzo dobry lekarz, delikatny, miły i kompetentny.",
+      "variant": "Bardzo dobry chirurg, delikatny, miły i kompetentny.",
+      "source": "lekarz",
+      "replacement": "chirurg",
+      "lemma": "lekarz",
+      "neighbour": "chirurg",
+      "similarity": 0.8310725092887878,
+      "synonym": false
+    },
+    {
+      "original": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu wątroby i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+      "variant": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu nerki i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+      "source": "wątroby",
+      "replacement": "nerki",
+      "lemma": "wątroba",
+      "neighbour": "nerka",
+      "similarity": 0.8544620871543884,
+      "synonym": false
+    },
+    {
+      "original": "Ten lekarz czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+      "variant": "Ten chirurg czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+      "source": "lekarz",
+      "replacement": "chirurg",
+      "lemma": "lekarz",
+      "neighbour": "chirurg",
+      "similarity": 0.8310725092887878,
+      "synonym": false
+    },
+    {
+      "original": "Nawet jeżdżące pod oknem tramwaje nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+      "variant": "Nawet jeżdżące pod oknem wagony nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+      "source": "tramwaje",
+      "replacement": "wagony",
+      "lemma": "tramwaj",
+      "neighbour": "wagon",
+      "similarity": 0.8130928874015808,
+      "synonym": false
+    },
+    {
+      "original": "Butelkę mamy 3 miesiące i nic się ze smoczkiem nie stało.",
+      "variant": "Filiżankę mamy 3 miesiące i nic się ze smoczkiem nie stało.",
+      "source": "Butelkę",
+      "replacement": "Filiżankę",
+      "lemma": "butelka",
+      "neighbour": "filiżanka",
+      "similarity": 0.8360849618911743,
+      "synonym": false
+    },
+    {
+      "original": "Pani Doktor zleciła szereg badań, nie koncentrując się tylko na tych związanych z tarczycą ( leczyłam się u innego lekarza na niedoczynność, a mimo to byłam wiecznie zmęczona, ospała ), wzięła pod uwagę również inne możliwości, m. in. niedobór witaminy D w organizmie.",
+      "variant": "Pani Doktor zleciła szereg badań, nie koncentrując się tylko na tych związanych z trzustką ( leczyłam się u innego lekarza na niedoczynność, a mimo to byłam wiecznie zmęczona, ospała ), wzięła pod uwagę również inne możliwości, m. in. niedobór witaminy D w organizmie.",
+      "source": "tarczycą",
+      "replacement": "trzustką",
+      "lemma": "tarczyca",
+      "neighbour": "trzustka",
+      "similarity": 0.8577890396118164,
+      "synonym": false
+    },
+    {
+      "original": "Zrezygnowałam z wizyt w klinice Polis i szukając pomocy udałam się do Lublina, gdzie zdiagnozowano u mnie wulwodynię.",
+      "variant": "Zrezygnowałam z wizyt w poliklinice Polis i szukając pomocy udałam się do Lublina, gdzie zdiagnozowano u mnie wulwodynię.",
+      "source": "klinice",
+      "replacement": "poliklinice",
+      "lemma": "klinika",
+      "neighbour": "poliklinika",
+      "similarity": 0.8091691732406616,
+      "synonym": false
+    },
+    {
+      "original": "Montaz tej kamerki na monitorze graniczy z cudem bo uchwyt który posiada jest tak zaprojektowany że nie nadaje sie do niczego, Aby ją stabilnie zamontowac zamówiłem rzepy do podklejenia bo inaczej jest nie stabilna i co chwila trzeba ja poprawiac bo się sama obraca razem z mocowaniem.",
+      "variant": "Montaz tej kamerki na monitorze graniczy z cudem bo trzpień który posiada jest tak zaprojektowany że nie nadaje sie do niczego, Aby ją stabilnie zamontowac zamówiłem rzepy do podklejenia bo inaczej jest nie stabilna i co chwila trzeba ja poprawiac bo się sama obraca razem z mocowaniem.",
+      "source": "uchwyt",
+      "replacement": "trzpień",
+      "lemma": "uchwyt",
+      "neighbour": "trzpień",
+      "similarity": 0.8258017897605896,
+      "synonym": false
+    },
+    {
+      "original": "jestem zadowolona z wizyt u Pani Ewy, jest to już moja kolejna wizyta, jest osobą miłą, kuracja dot. mojego problemu przynosi efekty, wcześniej leczyłam się u pięciu innych lekarzy, ale problem po zaleczeniu szybko się powtarzał, na razie minął rok po pierwszej wizycie i nie zapeszając : ) jest lepiej...",
+      "variant": "jestem zadowolona z wizyt u Pani Ewy, jest to już moja kolejna wizyta, jest osobą miłą, kuracja dot. mojego problemu przynosi efekty, wcześniej leczyłam się u pięciu innych chirurgów, ale problem po zaleczeniu szybko się powtarzał, na razie minął rok po pierwszej wizycie i nie zapeszając : ) jest lepiej...",
+      "source": "lekarzy",
+      "replacement": "chirurgów",
+      "lemma": "lekarz",
+      "neighbour": "chirurg",
+      "similarity": 0.8310725092887878,
+      "synonym": false
+    },
+    {
+      "original": "Piekne miejsce, delikatne dekoracje slubne dodatkowo podkreslily urok sali.",
+      "variant": "Piekne miejsce, delikatne ornamentyki slubne dodatkowo podkreslily urok sali.",
+      "source": "dekoracje",
+      "replacement": "ornamentyki",
+      "lemma": "dekoracja",
+      "neighbour": "ornamentyka",
+      "similarity": 0.8231919407844543,
+      "synonym": false
+    },
+    {
+      "original": "Jestem tu drugi raz, i ostatni raz na dworze w nocy ok 4 stopni Celsjusza i nie ma ogrzewania, mimo prośby o jakiś grzejnik elektryczny, to niestety otrzymaliśmy odpowiedź od Pani że mamy koce i taki luksus w tym hotelu za 180 zł",
+      "variant": "Jestem tu drugi raz, i ostatni raz na dworze w nocy ok 4 stopni Celsjusza i nie ma ogrzewania, mimo prośby o jakiś radiator elektryczny, to niestety otrzymaliśmy odpowiedź od Pani że mamy koce i taki luksus w tym hotelu za 180 zł",
+      "source": "grzejnik",
+      "replacement": "radiator",
+      "lemma": "grzejnik",
+      "neighbour": "radiator",
+      "similarity": 0.8460977077484131,
+      "synonym": false
+    },
+    {
+      "original": "Na razie w sumie konkretnych badań nie robiłam bo jeszcze nie staram się o dziecko, ale jak już się zdecyduje to muszę chyba zmienić lekarza.",
+      "variant": "Na razie w sumie konkretnych badań nie robiłam bo jeszcze nie staram się o dziecko, ale jak już się zdecyduje to muszę chyba zmienić chirurga.",
+      "source": "lekarza",
+      "replacement": "chirurga",
+      "lemma": "lekarz",
+      "neighbour": "chirurg",
+      "similarity": 0.8310725092887878,
+      "synonym": false
+    },
+    {
+      "original": "Łazienki na terenie SPA wygladaja dosyć nieświeżo.",
+      "variant": "Łazienki na obszarze SPA wygladaja dosyć nieświeżo.",
+      "source": "terenie",
+      "replacement": "obszarze",
+      "lemma": "teren",
+      "neighbour": "obszar",
+      "similarity": 0.8631415367126465,
+      "synonym": true
+    },
+    {
+      "original": "Gdy się chce czegoś u niej nauczyć - nie ma problemu ( ale trzeba faktycznie samemu wykazać chęci, bo nie ma do niczego przymusu ).",
+      "variant": "Gdy się chce tego u niej nauczyć - nie ma problemu ( ale trzeba faktycznie samemu wykazać chęci, bo nie ma do niczego przymusu ).",
+      "source": "czegoś",
+      "replacement": "tego",
+      "lemma": "co",
+      "neighbour": "to",
+      "similarity": 0.8641092777252197,
+      "synonym": false
+    }
+  ],
+  "unaugmented": [
+    {
+      "index": 359,
+      "text": "Ale do dźwięku bym się przyczepił."
+    },
+    {
+      "index": 346,
+      "text": "Nie polecam!!!!!!!!!!!!!!!!!!!"
+    },
+    {
+      "index": 324,
+      "text": "Cena nie adekwatna do komfortu jaki oferuje hotel."
+    },
+    {
+      "index": 295,
+      "text": "Moim zdaniem jak jechac na wczasy to lepiej cos dorzucic i miec swiety spokoj i good time a nie ogladac to kiche co tam sie odprawia."
+    },
+    {
+      "index": 366,
+      "text": "Niestety miałam nieprzyjemność zetknąć się z nim znów w tej przychodni, gdy zgłosiłam się w trybie pilnym, z powodu zapalenia twardówki i błony naczyniowej oka."
+    },
+    {
+      "index": 283,
+      "text": "Stara suszarka wisząca na haczyku przez zawiniety kabel, tez nie napawa optymizmem, zwłaszcza ze po włączeniu w powietrzu unosił się zapach spalenizny."
+    },
+    {
+      "index": 14,
+      "text": "Za 600 zł para, to jest adekwatna cena co do ich możliwości."
+    },
+    {
+      "index": 156,
+      "text": "Obsługa miła i życzliwa."
+    },
+    {
+      "index": 361,
+      "text": "A to w nieprzyjemny sposób \" przesłuchiwał \" na porannej wizycie śmiertelnie zmęczoną lekarkę przekazującą dyżur."
+    },
+    {
+      "index": 242,
+      "text": "Kobiety niech wam nawet do głowy nie przyjdzie iść na wizytę to tego człowieka!"
+    },
+    {
+      "index": 130,
+      "text": "Bardzo uprzejma i młoda obsługa."
+    },
+    {
+      "index": 83,
+      "text": "Diabelnie szybki, perfekcyjnie wykonany, pięknie wykończony, bardzo funkcjonalny."
+    },
+    {
+      "index": 165,
+      "text": "Dobrze szłyszalny wokal."
+    },
+    {
+      "index": 206,
+      "text": "Uwaga nie w wakacje."
+    },
+    {
+      "index": 296,
+      "text": "Właściciel nie zaproponował jakiegokolwiek alternatywnego rozwiązania i rekompensaty, nie otrzymaliśmy nawet rachunku."
+    },
+    {
+      "index": 135,
+      "text": "Nie wiem, możę pani ma jakies inne wymagania ale jak dla mnie jest super."
+    },
+    {
+      "index": 107,
+      "text": "Zaleta - duży telewizor i zestaw do kawy i herbaty."
+    },
+    {
+      "index": 309,
+      "text": "O wszystko trzeba się samemu pytać."
+    },
+    {
+      "index": 305,
+      "text": "Wino rozcieczone woda Jedzenie monotonne."
+    },
+    {
+      "index": 84,
+      "text": "Plus za to, że przyjmuje w gabinecie prywatnym zawsze, nie ważne czy święto czy nie, w nagłych przypadkach to jest bardzo wygodne."
+    },
+    {
+      "index": 20,
+      "text": "I muszę powiedzieć, że nie żałuję."
+    },
+    {
+      "index": 279,
+      "text": "Pan doktor u mnie zbagatelizował niepokojące objawy jakie wystąpiły po operacji i bez badań dodatkowych - wypisał do domu."
+    },
+    {
+      "index": 364,
+      "text": "Rozczarowała mnie również okolica."
+    },
+    {
+      "index": 208,
+      "text": "Mało bezpiecznie, ale przynajmniej nie zamarzliśmy."
+    },
+    {
+      "index": 269,
+      "text": "Inna osoba pisała tu już, że wizyta trwala 3 minuty, a Pan Doktor uznał, że to nieprawda."
+    },
+    {
+      "index": 275,
+      "text": "Nie polecił bym tego radia, oczywiście wybiera każdy według własnego przekonania."
+    },
+    {
+      "index": 273,
+      "text": "Nie polecam innych pokoi - widoki niekoniecznie ucieszą..."
+    },
+    {
+      "index": 178,
+      "text": "Wszystko pracuje gładko i płynnie."
+    },
+    {
+      "index": 229,
+      "text": "I do tego zmiana cennika w trakcie trwanie umowy!!!!"
+    },
+    {
+      "index": 30,
+      "text": "Polecamy wycieczki z przewodniczką Bożenką jest wspaniale."
+    },
+    {
+      "index": 31,
+      "text": "Pani Doktor jest bardzo uważna i wnikliwa."
+    },
+    {
+      "index": 380,
+      "text": "Ale jak juz sa komplikacje to chyba nie jest najlepszy."
+    },
+    {
+      "index": 48,
+      "text": "Używam go do panasonica lumix lx7, aparat niestety 3 razy mi spadł na szczęście zawsze zapakowany był w dany pokrowiec, ktory idealnie go osłonił."
+    },
+    {
+      "index": 215,
+      "text": "Niestety ale trąbi tu chór rozanielonych użytkowników a prawda jest taka że zawiodłem się okrutnie."
+    },
+    {
+      "index": 108,
+      "text": "Okolice hotelu, plaża Antoniego Quina, Faliraki, miasto Lindos za zatoką świętego Pawła oraz zamek Monolitów są cudowne."
+    },
+    {
+      "index": 390,
+      "text": "ZaleceniaKupując wczasy z biura Rainbow dobrze się zastanów czy umowa gwarantuje komfort jakiego oczekujesz sugerując się standardem pokoju w hotelu."
+    },
+    {
+      "index": 65,
+      "text": "Jedzenie doskonale."
+    },
+    {
+      "index": 53,
+      "text": "hotel bardzo przyjemny, położony w dogodnym miejscu, bardzo fajny ogródek z wyjściem na deptak położony na tyłach hotelu, pokoje ładne, bardzo czyste, medialne."
+    },
+    {
+      "index": 154,
+      "text": "Uspokoił nas."
+    },
+    {
+      "index": 297,
+      "text": "Z wad jeszcze wymienił bym zacinanie się Youtuba."
+    },
+    {
+      "index": 136,
+      "text": "Niezwykłe miejsce, hotel usytuowany na górze, wykuty w skale, prowadzi kręta droga wjazdowa, hotel wpisany w skały, z przepięknym widokiem na miasto w dole i na góry, skały!!"
+    },
+    {
+      "index": 45,
+      "text": "Co dziennie zmieniane ręczniki, pościel co dwa dni."
+    },
+    {
+      "index": 26,
+      "text": "Do plaży 5 minut spacerkiem, uroczą uliczką wśród palm."
+    },
+    {
+      "index": 57,
+      "text": "Ten hotel jest położony w doskonałej lokalizacji."
+    },
+    {
+      "index": 36,
+      "text": "To człowiek bardzo wysokiej klasy."
+    },
+    {
+      "index": 137,
+      "text": "Ja daję 5 gwiazdek, ponieważ moim zdaniem to świetny kosmetyk."
+    },
+    {
+      "index": 16,
+      "text": "Poleciłam już ten gabinet kilku naszym znajomym i jakoś wszyscy są zadowoleni."
+    },
+    {
+      "index": 11,
+      "text": "Droga do szczęścia jest trudna, ale dzięki takim ludziom, łatwiej ją pokonać."
+    },
+    {
+      "index": 40,
+      "text": "Doktor Ufnalewski prowadzi moją już drugą zagrożoną ciąże."
+    },
+    {
+      "index": 190,
+      "text": "Pomijając obsługa sali bardzo miła i pomocna."
+    },
+    {
+      "index": 186,
+      "text": "Jak na trzy gwiazdki po prostu świetnie."
+    },
+    {
+      "index": 304,
+      "text": "Prócz skibusów brak komunikacji."
+    },
+    {
+      "index": 120,
+      "text": "Mają także kilka rowerów do wypożyczenia także nie trzeba nigdzie daleko szukać."
+    },
+    {
+      "index": 327,
+      "text": "Sale prelekcyjne porażka, były prowadzone równocześnie dwa szkolenia poproszono o wyłączenie mikrofonów bo wzajemnie się zagłuszaliśmy."
+    },
+    {
+      "index": 99,
+      "text": "Śniadanie bardzo poprawne - duży wybór, miła obsługa - nie ma się do czego przyczepić."
+    },
+    {
+      "index": 394,
+      "text": "Otrzymałem stanowczą odpowiedź, że mogę tylko otrzymać badania zgodne z dokumentacją pacjenta."
+    },
+    {
+      "index": 322,
+      "text": "Mam taki bidon i jestem rozczarowana."
+    },
+    {
+      "index": 167,
+      "text": "Wstęp do Algebry i Geometrii Ciocia Dorotka - bo taki pseudonim dostała od naszej grupy, to chyba najlepszy prowadzący z C - 11."
+    },
+    {
+      "index": 1,
+      "text": "Hotel jest położony prawie nad samym jeziorem, u jego początku."
+    },
+    {
+      "index": 385,
+      "text": "Jak na specjalistę w dziedzinie medycyny estetycznej, trochę slabe podejście do problemu."
+    },
+    {
+      "index": 262,
+      "text": "Osobiście nie skorzystamy już z oferty tego hotelu."
+    },
+    {
+      "index": 384,
+      "text": "Kolejny raz i kolejne WIELKIE rozczarowanie, jeśli chodzi zarówno o czystość, obsługę, jedzenie i ogólne wrażenie."
+    },
+    {
+      "index": 381,
+      "text": "Oszczędzają ( a raczej dziadują ) na wszystkim, co się da."
+    },
+    {
+      "index": 397,
+      "text": "Oczywiście nie obwiniam Doktora Hodery o to co się stało, bo to było \" dziełem \" natury, ale bardzo nie spodobało mi się Jego podejście do utracenia ciąży."
+    },
+    {
+      "index": 343,
+      "text": "Pani doktor w trakcie usg stwierdziła że faktycznie jestem w ciąży a gdy obydwoje z mężem popłakaliśmy się ze szczęscia zapytała z oburzeniem \" czego pani ryczy ? \"."
+    },
+    {
+      "index": 19,
+      "text": "Trzydniowy pobyt w Pensjonacie pod Kotelnicą był bardzo udany!"
+    },
+    {
+      "index": 245,
+      "text": "Utrudnieniem może być bardzo słaba sień internetowa bezprzewodowa."
+    },
+    {
+      "index": 198,
+      "text": "Mocna bateria jak na smart."
+    },
+    {
+      "index": 142,
+      "text": "Obsługa hotelu bardzo miła i pomocna, organizacja imprezy bardzo dobra."
+    },
+    {
+      "index": 169,
+      "text": "A warto ten czas znaleźć."
+    },
+    {
+      "index": 168,
+      "text": "Ogólnie BwE to pikuś 8 )"
+    },
+    {
+      "index": 236,
+      "text": "Fatalne łazienki z kamieniem, grzybem, smrodem."
+    },
+    {
+      "index": 6,
+      "text": "Pozytywni ludzie i pozytywne wspomnienia pozostaną w naszej pamięci na zawsze."
+    },
+    {
+      "index": 395,
+      "text": "Mała po tym dostała jeszcze większych kolek."
+    },
+    {
+      "index": 365,
+      "text": "Nieprofesjonalna obsługa w barze ( pozdrowienia dla Dawida ), słaby DJ ( puszcza tytuły, a nie rytmy do tańczenia, nie rozumie co się do niego mówi ) nic dziwnego, że klub świeci pustkami, a jedyną sensowną atrakcją jest bowling w przesadnej cenie 80 zł / h ( jak rozumiem za dużo chętnych z powodów wymienionych wcześniej ) Kolejną sprawą jest sposób płatności na pokój, żeby nie nosić karty kredytowej lub gotówki np do basenu."
+    },
+    {
+      "index": 311,
+      "text": "Hotel nie ma parkingu i autokar musiał stać bardzo daleko."
+    },
+    {
+      "index": 105,
+      "text": "Ocene podwyższa za referat lub wystąpienie w przypadku seminarki."
+    },
+    {
+      "index": 153,
+      "text": "Tak Podstawa oceny w indeksie : egzamin Niespodziewajki : brak ( zadania powtarzają się co roku ) Poczucie humorupane pokłady Ogólne podejście do studenta : pozytywne Zerowy termin jest najprostszy ( 3 zadania ) - warunkiem przystąpienia jest jednak zaliczenie projektu u dr."
+    },
+    {
+      "index": 341,
+      "text": "Male pokoje w ktorych widac ząb czasu."
+    },
+    {
+      "index": 124,
+      "text": "No i będzie dobrze."
+    },
+    {
+      "index": 355,
+      "text": "to sa te trafne zaściankowe diagnozy."
+    },
+    {
+      "index": 56,
+      "text": "Do tego szybki i darmowy internet ( wifi )."
+    },
+    {
+      "index": 261,
+      "text": "W łazience pojemniki na mydło z płynem na samym dnie, starczyło na jeden prysznic."
+    },
+    {
+      "index": 282,
+      "text": "Wydałem 150zl plus dojazd."
+    },
+    {
+      "index": 233,
+      "text": "Przepisanie dawki leku i koniec wizyty."
+    },
+    {
+      "index": 132,
+      "text": "ale mimo wszystko polecam tą grę bo według mnie powinien ją posiadać każdy posiadacz konsoli PlayStation 3."
+    },
+    {
+      "index": 98,
+      "text": "Bardzo polecam dla rodzin z dziećmi.... . duży plac zabaw blisko Park atrakcji, do miasta miły spacerek przez lasek... obsługa bardzo miła i pomocna Pokoje czyste, śniadania i kolacje na wysokim poziomie każdy znajdzie coś dla siebie Bardzo polecam strefę SPA, na basenie dodatkowo są ręczniki co nie zawsze się spotyka. ."
+    },
+    {
+      "index": 15,
+      "text": "Dobra lokalizacja w Centrum miasta,"
+    },
+    {
+      "index": 54,
+      "text": "Posiłki są super!"
+    },
+    {
+      "index": 71,
+      "text": "Wielokrotnie pomagał moim dzieciom Oldze i Justynie Pawlak, zawsze był żywo zainteresowny ich zdrowotnymi problemami, co jest obecnie rzadkością."
+    },
+    {
+      "index": 172,
+      "text": "Spring, Reverse i dwa Pitch Shiftery w pełni ustawialne - fajnie."
+    },
+    {
+      "index": 77,
+      "text": "Pani Doktor Iwona jest wyrozumiała i delikatna, bardzo miła, cierpliwie wyjaśnia każdy zaistniały problem a co najbardziej mi się podoba to fakt, że w swoim działaniu jest bardzo stanowcza i konkretna."
+    },
+    {
+      "index": 18,
+      "text": "Polecam ten hotel - świetny widok, super dojazd."
+    },
+    {
+      "index": 318,
+      "text": "Szkoda jedynie że jest na ciepło, przez co nie działa po stuknięciu paznokciem, długopisem czy rysikiem."
+    },
+    {
+      "index": 78,
+      "text": "Podejście Pani doktor do pacjenta to pełen profesjonalizm."
+    },
+    {
+      "index": 246,
+      "text": "Nie zmienia to jednak faktu, że mnie zbył niczym."
+    },
+    {
+      "index": 134,
+      "text": "Oczywiście nic nie dzieje się bez udziału pacjenta i trzeba samemu się zaangażować w terapię, ale dużą zaletą Pani Moniki jest to że tak umiejętnie potrafi zadać odpowiednie pytania że skłania do refleksji, pomaga spojrzeć na własne problemy i przyjrzeć się swoim odczuciom z różnych stron, co mi bardzo pomogło."
+    },
+    {
+      "index": 180,
+      "text": "Mimo długiego weekendu i zawodów hippicznych ścisku nie ma."
+    },
+    {
+      "index": 232,
+      "text": "Okolica bardzo brudna i zasmiecona, pełna bezdomnych psów."
+    },
+    {
+      "index": 398,
+      "text": "Mało przyjemne."
+    },
+    {
+      "index": 162,
+      "text": "Nowoczesne, czyste, zadbane zamknięte osiedle."
+    },
+    {
+      "index": 382,
+      "text": "Po drugie : jedzenie było PASKUDNE!"
+    },
+    {
+      "index": 62,
+      "text": "Smaczne, różnorodne, obfite."
+    },
+    {
+      "index": 337,
+      "text": "Zdecydowanie jednak nie chciała bym znaleźć się na miejscu tych ludzi."
+    },
+    {
+      "index": 170,
+      "text": "Śniadania obfite i urozmaicone."
+    },
+    {
+      "index": 391,
+      "text": "nie warto wydawać pieniądze na niepotrzebne leki i tracic czas."
+    },
+    {
+      "index": 251,
+      "text": "Tak jak w opinii powyżej zgodzę się, że wykonanie pozostawia wiele do jakości."
+    },
+    {
+      "index": 133,
+      "text": "A moc przy blendowaniu zmrożonych produktów i twardych rzeczy jest naprawdę duużym plusem tego robotu."
+    },
+    {
+      "index": 314,
+      "text": "Pani doktor niestety kompletnie nie potrafiła mnie znieczulić, przez co w sumie nietrudne leczenie przerodziło się w koszmar dla mnie i orkę na ugorze dla niej."
+    },
+    {
+      "index": 192,
+      "text": "Wszystkim, którzy mają schorzenia urologiczne polecam Pana dr Bartosza Małkiewicza."
+    },
+    {
+      "index": 253,
+      "text": "Sorry ale jak na hotel 4 * to slabo."
+    },
+    {
+      "index": 60,
+      "text": "Pokoje przestronne i wygodne."
+    },
+    {
+      "index": 12,
+      "text": "Są domki, pokoje i apartamenty."
+    },
+    {
+      "index": 64,
+      "text": "Przeprowadza dokładny wywiad, kieruje na wszystkie badania ( z czym inni lekarze często mają problemy ), nie spieszy się na wizytach tylko bardzo dokładnie i wyczerpująco wszystko tłumaczy i odpowiada na wątpliwości."
+    },
+    {
+      "index": 76,
+      "text": "Zdecydowanie polecam ten hotel."
+    },
+    {
+      "index": 66,
+      "text": "Ładnie położony na wzgórzu, częściowy ( przed hotelem jest inny hotel ) widok na morze i Złote Piaski ( trochę schodów do plaży w dół i w górę, ale to dobre dla zdrowia w opcji ALL ), ładne i czyste pokoje."
+    },
+    {
+      "index": 39,
+      "text": "Jestem przekonana, że jeszcze tam wrócimy, na dłużej."
+    },
+    {
+      "index": 238,
+      "text": "Absurdalne było też to, że nie można było często usiąść do konkretnego stolika poniewaz obsluga sobie przygotowała ten stolik na kolejny posiłek, na śniadaniu już sobie przygotowywali na lunch, na lunchu na kolację itd."
+    },
+    {
+      "index": 35,
+      "text": "Działał mi bardzo ładnie, nie krzaczył się jak na moje wymagania - igła."
+    },
+    {
+      "index": 27,
+      "text": "Na szczęście trafiłam do Pana Doktora, zostałam przyjęta o czasie ( jeszcze nigdy, nigdzie mi się to nie zdarzyło ), Pan Doktor przepisał mi leki które mnie wyleczyły w dwa dni (! )."
+    },
+    {
+      "index": 284,
+      "text": "NIE PENSJONAT, WIĘC GDZIE JEST SALA ŚNIADANIOWA JAK W MARIOCIE W WARSZAWIE ?!"
+    },
+    {
+      "index": 213,
+      "text": "Jeśli nie masz dzieci wykończysz się tutaj zamiast wypocząć po prostu nie przyjeżdżaj tu."
+    },
+    {
+      "index": 188,
+      "text": "Codziennie ryby lub owoce morza, mięso i potawy wegetraiańskie, kącik dla dzieci."
+    },
+    {
+      "index": 348,
+      "text": "Znajomi zaproponowali, żebym zostawił bagaże i przeszedł sie do hotelu obok na co Jakiś buc ( domniemam że właściciel ) siedzący w holu powiedział, że w żadnym wypadku nie mogę zostawić bagaży - mam je zabierać i wyjść... co z największą przyjemnością uczyniliśmy."
+    },
+    {
+      "index": 276,
+      "text": "Już o 22. 50 nic nie można zamówić z baru ( chyba, że za opłatą )."
+    },
+    {
+      "index": 151,
+      "text": "Raptem kilkaset metrów od dworca a także stacji metra Florenc."
+    },
+    {
+      "index": 352,
+      "text": "W pokoju przy łóżku nie ma żadnego gniazdka, żeby móc przez noc podładować telefon."
+    },
+    {
+      "index": 266,
+      "text": "Doktora Łazęckiego nie polecam."
+    },
+    {
+      "index": 50,
+      "text": "Pokoje te są zlokalizowane na piętrze pensjonatu, co jest zaletą."
+    },
+    {
+      "index": 161,
+      "text": "polecam, chodzę do Niej już 10 lat - jestem bardzo zadowolona, prowadziła mi kilka lat temu ciążę - zlecała wszystkie potrzebne badania, USG - idealnie \" wymierzyła \" termin porodu."
+    },
+    {
+      "index": 328,
+      "text": "Nie odbiera telefonów, mimo, że wcześniej każe siebie informować o stanie zdrowia dziecka."
+    },
+    {
+      "index": 155,
+      "text": "Szczerze polecam hotel dla osób które jadą do Rzymu z myślą o zwiedzaniu"
+    },
+    {
+      "index": 298,
+      "text": "U mnie zaczęło się od tego że przesyłka szła do serwisu 13 dni bo takiego sobie przewoźnika wybrali... ale to był dopiero początek!"
+    },
+    {
+      "index": 8,
+      "text": "Przedstawił mi wszystkie możliwe opcje w związku z moim leczeniem."
+    },
+    {
+      "index": 203,
+      "text": "Zaskakujące jest, że takie miejsce w ogóle istnieje."
+    },
+    {
+      "index": 112,
+      "text": "Jestem 2 dni po zabiegu i naprawde widac poprawe owalu twarzy."
+    },
+    {
+      "index": 5,
+      "text": "Do dziś są wdzięczne mnie za polecenie doktora, a doktorowi za to są szczęśliwymi matkami."
+    },
+    {
+      "index": 187,
+      "text": "Miejsca jest dla wszystkich."
+    },
+    {
+      "index": 55,
+      "text": "Położenie super, wyjście z hotelu bezpośrednio na promenadę nad Wisłą."
+    },
+    {
+      "index": 185,
+      "text": "Polecam gorąco!"
+    },
+    {
+      "index": 207,
+      "text": "Na nic nie zdają się, żadne smary czy oleje specjalistyczne do tłoków itp."
+    },
+    {
+      "index": 179,
+      "text": "Jest to roczny ( oddany do użytku 06 / 2017r. ) pensjonat więc wszystko jest nowe, czyste, zadbane."
+    },
+    {
+      "index": 211,
+      "text": "Ja osobiście z takimi maluchami nie wybrał bym się tam... bo trzeba naprawdę sporo się nachodzić."
+    },
+    {
+      "index": 13,
+      "text": "Serdeczne pozdrowienia dla Pani Dr Dominiki Tuchendler oraz Dr Szymczaka, który zaraża swoim spokojem i opanowaniem pacjentów."
+    },
+    {
+      "index": 32,
+      "text": "Pani Dotkor bardzo uprzejma, miła i sympatyczna."
+    },
+    {
+      "index": 354,
+      "text": "Po wejściu do gabinetu Pani Janiszewska nie pozwolił zamknąć drzwi wejściowych z tego powodu cała rozmowa była słyszana przez pacjentów na korytarzu."
+    },
+    {
+      "index": 24,
+      "text": "Mini disco dla dzieci pierwsza klasa!"
+    },
+    {
+      "index": 200,
+      "text": "Potrafi przyczepic sie do wszystkie - osie symetri za grubym olowkiem rysowane, wkrecajac srube w drewniany otwor z gwintem nalezy narysowac wybrzuszenie drewna po drugiej stronie ( w ksiazce nic o tym nie ma ) i wlasnie na tej podstawie cie obleje..."
+    },
+    {
+      "index": 260,
+      "text": "Omijajcie szerokim łukiem to dziwne miejsce."
+    },
+    {
+      "index": 308,
+      "text": "Pokoje niezbyt ładne."
+    },
+    {
+      "index": 58,
+      "text": "Pytał o opis usg, o opinię kierującego."
+    },
+    {
+      "index": 368,
+      "text": "Zimna woda ( jak sie odkreci prysznic na pol godziny, to leci ciepla ), lazienka na 2 pokoje ( w cenniku nazywaja to \" studio \" ), w pokoju zimno ( dostalem farelke, zeby sie dogrzac ), sniadanie kiepskie ( a calosc dopelnia kawa rozpuszczalna z automatu jak na dworcu ), Internet woooolny ( o ile akurat jest, bo rwie sie co chwile )."
+    },
+    {
+      "index": 42,
+      "text": "Bardzo, bardzo miły hostel i przede wszystkim wspaniali ludzie, młodzi, życzliwi i tacy gościnni!!!"
+    },
+    {
+      "index": 189,
+      "text": "Herbata, kawa i siłownia zawsze pod ręką, co bardzo umila nawet dłuższy pobyt."
+    },
+    {
+      "index": 88,
+      "text": "Syn urodził się zdrowy za co jesteśmy dozgonnie wdzięczni!"
+    },
+    {
+      "index": 374,
+      "text": "Niestety dzisiaj przyjechałam z mężem na wyczekiwanyw weekendw hotelu Diament i niestety już na samym początku okropne rozczarowanie - otrzymaliśmy pokój z widokiem na betonowy mur..."
+    },
+    {
+      "index": 140,
+      "text": "Bajkoterapia działa!"
+    },
+    {
+      "index": 49,
+      "text": "Bardzo przyjazny personel, szczególne podziękowania dla pana Giuseppe który wyjaśnił sprawę transferu."
+    },
+    {
+      "index": 347,
+      "text": "Jest to jawna niesprawiedliwość."
+    },
+    {
+      "index": 145,
+      "text": "Bardzo ciche miejsce, znajdujące się na uboczu."
+    },
+    {
+      "index": 0,
+      "text": "Lokalizacja w centrum - przy głównym deptaku, po sąsiedzku Biedronka : ) MINUSYDługie schody do pokonania ( od wejścia głównego hotelu do recepcji )."
+    },
+    {
+      "index": 255,
+      "text": "TEż z ARO."
+    },
+    {
+      "index": 372,
+      "text": "Szkoda czasu i nerwów to rada dla wybierających się do profesora."
+    },
+    {
+      "index": 228,
+      "text": "Sauna sucha - tak designerska, ze nie ma gdzie usiąść."
+    },
+    {
+      "index": 286,
+      "text": "Brak lobby i miejsc do wypoczynku."
+    },
+    {
+      "index": 223,
+      "text": "Szczerze nie polecam!!!"
+    },
+    {
+      "index": 345,
+      "text": "Ocena ogólna : UNIKAC : x : x"
+    },
+    {
+      "index": 117,
+      "text": "Polecam i mam nadzieję, że taki poziom już pozostanie."
+    },
+    {
+      "index": 131,
+      "text": "Szczerze polecam Marcina."
+    },
+    {
+      "index": 158,
+      "text": "Najlepsze bylo na koncu."
+    },
+    {
+      "index": 293,
+      "text": "We wszystkich informatorach widnieje godzina 22. 00."
+    },
+    {
+      "index": 240,
+      "text": "Później było już tylko gorzej …"
+    },
+    {
+      "index": 317,
+      "text": "Mi zupełnie nie przypadł do gustu."
+    },
+    {
+      "index": 289,
+      "text": "Byliśmy szczesciarzami, widziałem ludzi którzy oczekiwali po 8 godzin snując sie w upale po hotelu."
+    },
+    {
+      "index": 104,
+      "text": "Wizyty przebiegały w atmosferze bezpieczeństwa."
+    },
+    {
+      "index": 70,
+      "text": "A plusy : 1."
+    },
+    {
+      "index": 210,
+      "text": "Jedynym minusem jest brak akceptacji kart Diners oraz gotówki innej niż lokalna."
+    },
+    {
+      "index": 225,
+      "text": "Na plaży notorycznie wałęsały się psy i człowiek musiał uważać czy jakiś go nie ugryzie."
+    },
+    {
+      "index": 370,
+      "text": "Pokój z widokiem na północ 0 gór."
+    },
+    {
+      "index": 340,
+      "text": "Szatnie na dole kolo basenu co może być kłopotliwe dla niektórych."
+    },
+    {
+      "index": 114,
+      "text": "Nocowaliśmy w starszej części hotelu - spore, czyste pokoje."
+    }
+  ],
+  "neighbours": {
+    "chęć": [
+      [
+        "konieczność",
+        0.7624965906143188
+      ],
+      [
+        "chcieć",
+        0.7555036544799805
+      ],
+      [
+        "niemożność",
+        0.7481004595756531
+      ],
+      [
+        "zamiar",
+        0.7423627972602844
+      ],
+      [
+        "możliwość",
+        0.7172217965126038
+      ],
+      [
+        "pragnienie",
+        0.7045580744743347
+      ],
+      [
+        "obawa",
+        0.7027305960655212
+      ],
+      [
+        "nadzieja",
+        0.7001700401306152
+      ]
+    ],
+    "lekarz": [
+      [
+        "chirurg",
+        0.8310725092887878
+      ],
+      [
+        "weterynarz",
+        0.8008053302764893
+      ],
+      [
+        "farmaceuta",
+        0.7988092303276062
+      ],
+      [
+        "internista",
+        0.7969464063644409
+      ],
+      [
+        "okulista",
+        0.7927244901657104
+      ],
+      [
+        "ginekolog",
+        0.7918780446052551
+      ],
+      [
+        "pediatra",
+        0.7861443758010864
+      ],
+      [
+        "neurochirurg",
+        0.7459942102432251
+      ]
+    ],
+    "wątroba": [
+      [
+        "nerka",
+        0.8544620871543884
+      ],
+      [
+        "tarczyca",
+        0.8246560096740723
+      ],
+      [
+        "nerki",
+        0.7914324402809143
+      ],
+      [
+        "trzustka",
+        0.7837510704994202
+      ],
+      [
+        "marskość",
+        0.782648503780365
+      ],
+      [
+        "wsierdzie",
+        0.7616430521011353
+      ],
+      [
+        "żółtaczka",
+        0.7599294185638428
+      ],
+      [
+        "śledziona",
+        0.759915292263031
+      ]
+    ]
+  }
+}

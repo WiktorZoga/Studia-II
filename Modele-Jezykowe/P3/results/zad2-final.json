@@ -1,0 +1,66 @@
+{
+  "device": "mps",
+  "split_sizes": [
+    240,
+    80,
+    80
+  ],
+  "herbert": "mean, max and CLS-attention pool of hidden_states[-3]",
+  "parts": {
+    "herbert": {
+      "C": 10.0,
+      "validation_accuracy": 0.8625,
+      "accuracy": 0.925,
+      "correct": 74,
+      "n": 80,
+      "f1": 0.9230769230769231,
+      "confusion_matrix": [
+        [
+          38,
+          2
+        ],
+        [
+          4,
+          36
+        ]
+      ]
+    },
+    "lm": {
+      "C": 10.0,
+      "validation_accuracy": 0.7,
+      "accuracy": 0.675,
+      "correct": 54,
+      "n": 80,
+      "f1": 0.6578947368421053,
+      "confusion_matrix": [
+        [
+          29,
+          11
+        ],
+        [
+          15,
+          25
+        ]
+      ]
+    }
+  },
+  "selected": {
+    "C": 10.0,
+    "correct": 74,
+    "n": 80,
+    "accuracy": 0.925,
+    "f1": 0.9230769230769231,
+    "confusion_matrix": [
+      [
+        38,
+        2
+      ],
+      [
+        4,
+        36
+      ]
+    ],
+    "bonus": 1.5,
+    "validation_accuracy": 0.8625
+  }
+}

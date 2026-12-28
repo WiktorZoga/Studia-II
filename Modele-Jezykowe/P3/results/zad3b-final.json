@@ -1,0 +1,90 @@
+{
+  "method": "generative",
+  "validation_by_k": {
+    "1": 0.8,
+    "2": 0.8125
+  },
+  "selected_k": 2,
+  "C": 0.1,
+  "test": {
+    "accuracy": 0.7625,
+    "f1": 0.7532467532467533,
+    "confusion_matrix": [
+      [
+        32,
+        8
+      ],
+      [
+        11,
+        29
+      ]
+    ]
+  },
+  "seed": 42,
+  "pool_per_review": 4,
+  "train_reviews": 240,
+  "label_agreement_first_two": 0.9604166666666667,
+  "label_agreement_selected_two": 0.99375,
+  "examples": [
+    {
+      "original": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+      "variant": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy. Dziękuję za wspaniale spędzony czas.",
+      "label": 1
+    },
+    {
+      "original": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+      "variant": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy. Dziękujemy!",
+      "label": 1
+    },
+    {
+      "original": "Bardzo dobry lekarz, delikatny, miły i kompetentny.",
+      "variant": "Bardzo dobry lekarz, delikatny, miły i kompetentny. Lekarz godny zaufania. Do tego jest bardzo miłą osobą i bardzo dobrze traktuje pacjenta.",
+      "label": 1
+    },
+    {
+      "original": "Bardzo dobry lekarz, delikatny, miły i kompetentny.",
+      "variant": "Bardzo dobry lekarz, delikatny, miły i kompetentny. Wizyta u niego to sama przyjemność i mogę polecić z czystym sumieniem.",
+      "label": 1
+    },
+    {
+      "original": "Ale do dźwięku bym się przyczepił.",
+      "variant": "Ale do dźwięku bym się przyczepił. Niestety, to nie mój styl. Nie bardzo widzę, jak coś takiego się może",
+      "label": 0
+    },
+    {
+      "original": "Ale do dźwięku bym się przyczepił.",
+      "variant": "Ale do dźwięku bym się przyczepił. W porównaniu z pierwszym wydaniem \"Spirit of the Dragon\", który został wydany",
+      "label": 0
+    },
+    {
+      "original": "Nie polecam!!!!!!!!!!!!!!!!!!!",
+      "variant": "Nie polecam!!!!!!!!!!!!!!!!!!! (bo w Polsce można dostać w sklepach od 5zł)",
+      "label": 0
+    },
+    {
+      "original": "Nie polecam!!!!!!!!!!!!!!!!!!!",
+      "variant": "Nie polecam!!!!!!!!!!!!!!!!!!! Mam tylko jedną uwagę. Jeśli film ma dobre pierwsze 10, 20, 30,",
+      "label": 0
+    },
+    {
+      "original": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu wątroby i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+      "variant": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu wątroby i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K likając na poniższy link dowiesz się więcej na temat naszych ofert, w których z",
+      "label": 0
+    },
+    {
+      "original": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu wątroby i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+      "variant": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu wątroby i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K ciuk w górę.",
+      "label": 0
+    },
+    {
+      "original": "Cena nie adekwatna do komfortu jaki oferuje hotel.",
+      "variant": "Cena nie adekwatna do komfortu jaki oferuje hotel. Mimo, że cena adekwatna do standardu to uważam, że to jednak dobra lokalizacja",
+      "label": 0
+    },
+    {
+      "original": "Cena nie adekwatna do komfortu jaki oferuje hotel.",
+      "variant": "Cena nie adekwatna do komfortu jaki oferuje hotel. Zameldowanie opóźnione, spóźniona o pół godziny. Pokoje przestronne i czyste",
+      "label": 0
+    }
+  ]
+}

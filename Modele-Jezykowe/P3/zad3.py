@@ -1,4 +1,4 @@
-"""Augmentacja mechaniczna i generatywna oraz klasyfikacja HerBERT + regresja."""
+"""Trzy sposoby dorobienia recenzji. Omówienie jest w zad3.md."""
 import argparse
 import hashlib
 from collections import defaultdict
@@ -8,11 +8,20 @@ import random
 import re
 import numpy as np
 import torch
+from functools import lru_cache
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
+from sklearn.metrics import confusion_matrix
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from common import ROOT, DEVICE, cached_features, load_herbert, load_papuga, load_reviews
+
+POLISH = str.maketrans('ąćęłńóśźżĄĆĘŁŃÓŚŹŻ', 'acelnoszzACELNOSZZ')
+WORD = re.compile(r'[^\W\d_]+')
+# Słowa, z których łatwo zrobić przeciwną ocenę. Zostają w tekście.
+SENTIMENT = set('dobry zły ładny piękny brzydki miły niemiły polecać odradzać świetny '
+                'fatalny super okropny pyszny czysty brudny tani drogi drogo zadowolony '
+                'kiepski doskonały lepszy gorszy porażka nie brak nigdy nic nikt żaden '
+                'początek koniec czas minuta sekunda godzina ręka luksus rytm'.split())
 
 
 def mechanical(text, rng):
@@ -20,11 +29,10 @@ def mechanical(text, rng):
     letters = [i for i, char in enumerate(chars) if char.isalpha()]
     if not letters:
         return text
-    for i in rng.sample(letters, min(len(letters), max(1, len(letters)//20))):
+    for i in rng.sample(letters, min(len(letters), max(1, len(letters) // 20))):
         char = chars[i]
-        replacement = str.maketrans('ąćęłńóśźżĄĆĘŁŃÓŚŹŻ', 'acelnoszzACELNOSZZ')
-        if rng.random() < .5 and char.translate(replacement) != char:
-            chars[i] = char.translate(replacement)
+        if rng.random() < .5 and char.translate(POLISH) != char:
+            chars[i] = char.translate(POLISH)
         else:
             chars[i] = char.swapcase()
     return ''.join(chars)
@@ -46,9 +54,13 @@ def mechanical_variants(texts, k, rng):
     return variants
 
 
+def separate_continuation(original, variant):
+    suffix = variant[len(original):]
+    return original + ' ' + suffix if suffix and suffix[0].isalnum() else variant
+
+
 def generate_variants(texts, labels, k, tokenizer, model, seed=42):
-    """Dopisz kontynuację do całej recenzji, zachowując jej oryginalną treść."""
-    key = hashlib.sha256(('v3\0' + '\0'.join(texts) + str(list(labels)) + str(k) + str(seed)).encode()).hexdigest()[:16]
+    key = hashlib.sha256(('v4\0' + '\0'.join(texts) + str(list(labels)) + str(k) + str(seed)).encode()).hexdigest()[:16]
     path = ROOT / '.cache' / f'generated-{key}.json'
     if path.exists():
         return json.loads(path.read_text(encoding='utf-8'))
@@ -57,37 +69,32 @@ def generate_variants(texts, labels, k, tokenizer, model, seed=42):
     tokenizer.truncation_side = 'left'
     prompts, prefixes = [], []
     for text, label in zip(texts, labels):
-        prefix = text
+        mood = 'Pozytywna' if label else 'Negatywna'
         for _ in range(k):
-            prefixes.append(prefix)
-            prompts.append(('Pozytywna' if label else 'Negatywna') + ' recenzja: ' + prefix)
+            prefixes.append(text)
+            prompts.append(f'{mood} recenzja: {text}')
     variants = []
-    for i in range(0, len(prompts), 8):
-        inputs = tokenizer(prompts[i:i+8], padding=True, truncation=True,
+    for start in range(0, len(prompts), 8):
+        inputs = tokenizer(prompts[start:start + 8], padding=True, truncation=True,
                            max_length=128, return_tensors='pt').to(DEVICE)
         with torch.inference_mode():
             generated = model.generate(**inputs, do_sample=True, top_p=.9, top_k=40,
                                        max_new_tokens=16, pad_token_id=tokenizer.eos_token_id)
-        continuations = tokenizer.batch_decode(generated[:, inputs['input_ids'].shape[1]:],
-                                                skip_special_tokens=True)
-        for prefix, continuation in zip(prefixes[i:i+8], continuations):
-            continuation = continuation.split('\n')[0]
-            variants.append(prefix + continuation)
+        tail = tokenizer.batch_decode(generated[:, inputs['input_ids'].shape[1]:], skip_special_tokens=True)
+        variants += [prefix + piece.split('\n')[0] for prefix, piece in zip(prefixes[start:start + 8], tail)]
     for i, text in enumerate(texts):
         seen = {text}
         for j in range(i * k, (i + 1) * k):
             for _ in range(50):
-                if variants[j] not in seen:
-                    seen.add(variants[j])
+                if separate_continuation(text, variants[j]).strip() not in seen:
+                    seen.add(separate_continuation(text, variants[j]).strip())
                     break
-                inputs = tokenizer(prompts[j], truncation=True, max_length=128,
-                                   return_tensors='pt').to(DEVICE)
+                inputs = tokenizer(prompts[j], truncation=True, max_length=128, return_tensors='pt').to(DEVICE)
                 with torch.inference_mode():
                     generated = model.generate(**inputs, do_sample=True, top_p=.9, top_k=40,
                                                max_new_tokens=16, pad_token_id=tokenizer.eos_token_id)
-                continuation = tokenizer.decode(generated[0, inputs['input_ids'].shape[1]:],
-                                                skip_special_tokens=True).split('\n')[0]
-                variants[j] = prefixes[j] + continuation
+                piece = tokenizer.decode(generated[0, inputs['input_ids'].shape[1]:], skip_special_tokens=True)
+                variants[j] = prefixes[j] + piece.split('\n')[0]
             else:
                 raise ValueError(f'Nie udało się wygenerować {k} różnych wariantów: {text!r}')
     path.parent.mkdir(exist_ok=True)
@@ -95,217 +102,165 @@ def generate_variants(texts, labels, k, tokenizer, model, seed=42):
     return variants
 
 
-# Word2Vec zbliża także antonimy. Chronimy negację i częste wyrazy oceniające.
-SENTIMENT = set('dobry zły ładny piękny brzydki miły niemiły polecać odradzać świetny fatalny super okropny pyszny czysty brudny tani drogi drogo zadowolony kiepski doskonały nie brak nigdy początek koniec lepszy gorszy porażka czas minuta sekunda godzina ręka luksus rytm'.split())
-
-
 def compatible_tags(a, b):
-    """Forma docelowa obejmuje wszystkie możliwe wartości cech źródła."""
     left, right = a.split(':'), b.split(':')
     return (len(left) == len(right) and left[0] == right[0]
             and all(set(x.split('.')) <= set(y.split('.')) for x, y in zip(left[1:], right[1:])))
 
 
-def word2vec_variants(texts, labels, vectors, k, rng, threshold=.75, topn=40, details=False):
-    """Losuj bliskie lemata; odmieniaj je z Morfeuszem, bez zastępowania braków."""
+def word2vec_variants(texts, labels, vectors, k, rng, threshold=.80, topn=40):
+    """Zamień jedno słowo na bliskie, w tej samej formie."""
     import morfeusz2
     morph = morfeusz2.Morfeusz()
+    inflect = lru_cache(maxsize=None)(morph.generate)
     synsets = defaultdict(set)
     with (ROOT / '.models' / 'wn-data-pol.tab').open(encoding='utf-8') as stream:
         for line in stream:
             fields = line.rstrip('\n').split('\t')
             if len(fields) >= 3 and fields[1] == 'pol:lemma' and fields[2].isalpha():
                 synsets[fields[2].casefold()].add(fields[0])
+
     analyses = {}
     for text in texts:
-        for match in re.finditer(r"[^\W\d_]+", text):
+        for match in WORD.finditer(text):
             word = match.group().casefold()
             if word in analyses:
                 continue
             entries = [item[2] for item in morph.analyse(word) if item[0] == 0 and item[1] == 1]
-            if any(e[2].split(':')[0] not in ('subst', 'adj') for e in entries):
-                analyses[word] = None
-                continue
-            lemmas = {e[1].split(':')[0] for e in entries}
-            parts = {e[2].split(':')[0] for e in entries}
-            if len(word) < 4 or len(lemmas) != 1 or len(parts) != 1 or any(
-                    any(name != 'nazwa_pospolita' for name in e[3]) for e in entries):
-                analyses[word] = None
+            kinds = {entry[2].split(':')[0] for entry in entries}
+            lemmas = {entry[1].split(':')[0] for entry in entries}
+            named = any(name != 'nazwa_pospolita' for entry in entries for name in entry[3])
+            if kinds <= {'subst', 'adj'} and len(word) >= 4 and len(lemmas) == 1 and len(kinds) == 1 and not named:
+                analyses[word] = (next(iter(lemmas)), [entry[2] for entry in entries])
             else:
-                analyses[word] = (next(iter(lemmas)), [e[2] for e in entries])
+                analyses[word] = None
+
     counts = defaultdict(lambda: [0, 0])
     for text, label in zip(texts, labels):
-        present = {analyses[w.casefold()][0] for w in re.findall(r"[^\W\d_]+", text)
-                   if analyses.get(w.casefold()) is not None}
+        present = {analyses[word.casefold()][0] for word in WORD.findall(text)
+                   if analyses.get(word.casefold())}
         for lemma in present:
             counts[lemma][int(label)] += 1
-    def risky(lemma):
+
+    def blocked(lemma):
         neg, pos = counts[lemma]
-        return lemma in SENTIMENT or (neg + pos >= 2 and not .4 <= (pos+1)/(neg+1) <= 2.5)
+        uneven = neg + pos >= 2 and not .4 <= (pos + 1) / (neg + 1) <= 2.5
+        return lemma in SENTIMENT or uneven
+
     choices, neighbours = {}, {}
     for word, analysis in analyses.items():
-        if analysis is None:
+        if not analysis or blocked(analysis[0]) or analysis[0] not in vectors:
             continue
         lemma, tags = analysis
-        if risky(lemma) or lemma not in vectors:
-            continue
-        if lemma not in neighbours:
-            neighbours[lemma] = vectors.most_similar(lemma, topn=topn)
-        candidates = {}
+        neighbours.setdefault(lemma, vectors.most_similar(lemma, topn=topn))
+        noun = tags[0].startswith('subst:')
+        found = {}
         for neighbour, similarity in neighbours[lemma]:
-            if similarity < threshold or risky(neighbour) or not neighbour.isalpha():
+            folded = re.sub(r'(.)\1+', r'\1', neighbour)
+            if similarity < .65 or blocked(neighbour) or not neighbour.isalpha():
                 continue
-            # Różnice typu chilli/chili nie są zamianą znaczeniową.
-            if re.sub(r'(.)\1+', r'\1', lemma) == re.sub(r'(.)\1+', r'\1', neighbour):
+            if folded == re.sub(r'(.)\1+', r'\1', lemma):
                 continue
-            expected_pos = ('-n',) if tags[0].startswith('subst:') else ('-a', '-s')
-            if not any(synset.endswith(expected_pos) for synset in synsets[lemma] & synsets[neighbour]):
+            same_group = synsets[lemma] & synsets[neighbour]
+            suffix = ('-n',) if noun else ('-a', '-s')
+            synonym = any(item.endswith(suffix) for item in same_group)
+            if not synonym and (not noun or similarity < threshold):
                 continue
-            # Neznane wartości polaryzacji przymiotników są zbyt ryzykowne.
-            if tags[0].startswith('adj:') and sum(counts[neighbour]) < 2:
+            if not noun and sum(counts[neighbour]) < 2:
                 continue
             forms = defaultdict(list)
-            for form, _, tag, names, _ in morph.generate(neighbour):
-                if (form.isalpha() and form.casefold() != word and
-                        not any(name != 'nazwa_pospolita' for name in names)):
+            for form, _, tag, names, _ in inflect(neighbour):
+                if form.isalpha() and form.casefold() != word and all(name == 'nazwa_pospolita' for name in names):
                     forms[form.casefold()].append(tag)
             for form, form_tags in forms.items():
-                if all(any(compatible_tags(t, target) for target in form_tags) for t in tags):
-                    candidates[form] = (neighbour, float(similarity))
-        if candidates:
-            choices[word] = sorted((form, lemma, target, score)
-                                   for form, (target, score) in candidates.items())
-    variants, eligible, records = [], [], []
+                if all(any(compatible_tags(tag, target) for target in form_tags) for tag in tags):
+                    found[form] = (neighbour, float(similarity), synonym)
+        if found:
+            choices[word] = sorted((form, lemma, other, score, synonym)
+                                   for form, (other, score, synonym) in found.items())
+
+    variants, eligible = [], []
     for i, text in enumerate(texts):
         options = {}
-        for match in re.finditer(r"[^\W\d_]+", text):
+        for match in WORD.finditer(text):
             original = match.group()
-            # Wewnętrzne wielkie litery często oznaczają nazwę własną.
-            if original.isupper() or (original.istitle() and match.start() and
-                                      text[:match.start()].rstrip()[-1:] not in '.!?'):
+            inside_name = original.isupper() or (
+                original.istitle() and match.start() and text[:match.start()].rstrip()[-1:] not in '.!?')
+            if inside_name:
                 continue
-            for replacement, source_lemma, target_lemma, similarity in choices.get(original.casefold(), []):
-                if original.istitle():
-                    replacement = replacement.capitalize()
+            for form, source, other, similarity, synonym in choices.get(original.casefold(), []):
+                replacement = form.capitalize() if original.istitle() else form
                 variant = text[:match.start()] + replacement + text[match.end():]
                 if variant != text:
-                    options[variant] = {'source': original, 'replacement': replacement,
-                                        'lemma': source_lemma, 'neighbour': target_lemma,
-                                        'similarity': similarity}
+                    options[variant] = synonym
         if len(options) >= k:
             eligible.append(i)
-            for variant in rng.sample(sorted(options), k):
-                variants.append(variant)
-                records.append(options[variant])
-    return (variants, eligible, records) if details else (variants, eligible)
+            for _ in range(k):
+                pool = sorted(options)
+                drawn = rng.choices(pool, weights=[3 if options[item] else 1 for item in pool])[0]
+                variants.append(drawn)
+                options.pop(drawn)
+    return variants, eligible
 
 
-def fit_augmented(base, aug, labels, train, val, owners):
-    best = None
-    X = np.concatenate([base[train], aug])
-    y = np.concatenate([labels[train], labels[owners]])
-    for c in (.01, .1, 1., 10.):
-        model = make_pipeline(StandardScaler(), LogisticRegression(C=c, max_iter=2000, random_state=42))
-        model.fit(X, y)
-        score = accuracy_score(labels[val], model.predict(base[val]))
-        if best is None or score > best[0]:
-            best = score, c
-    return best
+def sentiment_order(classifier, features, labels, pool_size):
+    margins = classifier.decision_function(features).reshape(-1, pool_size)
+    signed = margins * (2 * np.asarray(labels)[:, None] - 1)
+    return np.argsort(-signed, axis=1, kind='stable'), signed
 
 
-def final_score(base, aug, labels, train, val, test, owners, c):
-    X = np.concatenate([base[train], base[val], aug])
-    y = np.concatenate([labels[train], labels[val], labels[owners]])
-    model = make_pipeline(StandardScaler(), LogisticRegression(C=c, max_iter=2000, random_state=42))
-    model.fit(X, y)
+def score(base, aug, labels, train, val, test, owners):
+    model = make_pipeline(StandardScaler(), LogisticRegression(C=.1, max_iter=2000, random_state=42))
+    model.fit(np.concatenate([base[train], base[val], aug]),
+              np.concatenate([labels[train], labels[val], labels[owners]]))
     pred = model.predict(base[test])
-    return {'accuracy': accuracy_score(labels[test], pred), 'f1': f1_score(labels[test], pred),
-            'confusion_matrix': confusion_matrix(labels[test], pred, labels=[0, 1]).tolist()}
+    matrix = confusion_matrix(labels[test], pred, labels=[0, 1])
+    print(f'{(pred == labels[test]).sum()}/80')
+    print(f'{matrix[0, 0]:2d} {matrix[0, 1]:2d}')
+    print(f'{matrix[1, 0]:2d} {matrix[1, 1]:2d}')
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--method', choices=['mechanical', 'generative', 'word2vec'], required=True)
-    parser.add_argument('--vectors', type=Path, help='Plik Word2Vec w formacie tekstowym (.txt lub .txt.gz)')
-    parser.add_argument('--audit', action='store_true', help='Pokaż przykłady Word2Vec bez trenowania klasyfikatora')
+    parser.add_argument('--vectors', type=Path)
+    parser.add_argument('--seed', type=int, default=42)
     args = parser.parse_args()
     if args.method == 'word2vec' and (not args.vectors or not args.vectors.exists()):
-        parser.error('Word2Vec wymaga --vectors ze ścieżką do pobranych wektorów')
+        parser.error('Word2Vec wymaga --vectors')
     texts, labels, train, val, test = load_reviews()
     tokenizer, model = load_herbert()
     base = cached_features(texts, tokenizer, model, 'reviews')
-    training_texts = [texts[i] for i in train]
+    training = [texts[i] for i in train]
+
+    # K i C=0.1 wygrały na walidacji. Porównanie jest w results/zad3.txt.
     if args.method == 'mechanical':
-        rng = random.Random(42)
-        variants = mechanical_variants(training_texts, 2, rng)
-    elif args.method == 'word2vec':
-        try:
-            from gensim.models import KeyedVectors
-        except ImportError as error:
-            raise RuntimeError('Word2Vec wymaga pakietu gensim') from error
-        vectors = KeyedVectors.load_word2vec_format(str(args.vectors), binary=False, limit=50000)
-        if args.audit:
-            examples, seen, first_eligible = [], set(), []
-            for seed in (42, 43):
-                variants, eligible, records = word2vec_variants(training_texts, labels[train], vectors, 1,
-                                                                 random.Random(seed), threshold=.65, details=True)
-                if seed == 42:
-                    first_eligible = eligible
-                for variant, i, record in zip(variants, eligible, records):
-                    if variant not in seen and len(examples) < 15:
-                        seen.add(variant)
-                        examples.append({'original': training_texts[i], 'variant': variant, **record})
-            neighbours = {lemma: [(word, float(score)) for word, score in vectors.most_similar(lemma, topn=8)]
-                          for lemma in list(dict.fromkeys(row['lemma'] for row in examples))[:3]}
-            print(json.dumps({'threshold': .65, 'seed_42_coverage': len(first_eligible),
-                              'total_training_reviews': len(train), 'examples': examples,
-                              'unaugmented': [{'index': int(train[i]), 'text': training_texts[i]}
-                                              for i in range(len(train)) if i not in set(first_eligible)],
-                              'neighbours': neighbours}, ensure_ascii=False, indent=2))
-            return
+        variants = mechanical_variants(training, 2, random.Random(args.seed))
+        aug = cached_features(variants, tokenizer, model, 'mechanical')
+        print('a) literówki')
+        score(base, aug, labels, train, val, test, np.repeat(train, 2))
+    elif args.method == 'generative':
         from zad2 import fit_select
-        baseline, c, _ = fit_select(base, labels, train, val)
-        comparisons = []
-        for threshold in (.75, .65):
-            variants, eligible = word2vec_variants(training_texts, labels[train], vectors, 1,
-                                                   random.Random(42), threshold=threshold)
-            if not eligible:
-                continue
-            aug = cached_features(variants, tokenizer, model, 'word2vec')
-            owners = train[eligible]
-            score, c = fit_augmented(base, aug, labels, train, val, owners)
-            comparisons.append({'threshold': threshold, 'k': 1, 'validation_accuracy': score,
-                                'C': c, 'eligible_reviews': len(eligible),
-                                'unaugmented_indices': [int(train[i]) for i in range(len(train)) if i not in set(eligible)]})
-        if not comparisons:
-            raise ValueError('Brak recenzji z dopuszczalnymi zamianami')
-        best = max(comparisons, key=lambda result: result['validation_accuracy'])
-        print(json.dumps({'baseline_validation_accuracy': baseline, 'total_training_reviews': len(train),
-                          'comparisons': comparisons, 'selected': best}, ensure_ascii=False, indent=2))
-        return
-    else:
         del model, tokenizer
-        gen_tokenizer, gen_model = load_papuga()
-        variants = generate_variants(training_texts, labels[train], 2, gen_tokenizer, gen_model)
-        del gen_model, gen_tokenizer
+        gen_tok, gen_model = load_papuga()
+        raw = generate_variants(training, labels[train], 4, gen_tok, gen_model, args.seed)
+        del gen_model, gen_tok
         tokenizer, model = load_herbert()
-    aug_all = cached_features(variants, tokenizer, model, args.method)
-    # Variants are ordered by source, so K=1 takes the first of each pair.
-    experiments = []
-    for k in (1, 2):
-        sources = train[eligible] if args.method == 'word2vec' else train
-        chosen = np.array([i*2+j for i in range(len(sources)) for j in range(k)])
-        owners = np.repeat(sources, k)
-        aug = aug_all[chosen]
-        score, c = fit_augmented(base, aug, labels, train, val, owners)
-        experiments.append((score, k, c, aug, owners))
-    score, k, c, aug, owners = max(experiments, key=lambda item: item[0])
-    result = {'method': args.method, 'validation_by_k': {str(x[1]): x[0] for x in experiments},
-              'selected_k': k, 'C': c, 'test': final_score(base, aug, labels, train, val, test, owners, c)}
-    if args.method == 'word2vec':
-        result['eligible_reviews'] = len(eligible)
-        result['total_training_reviews'] = len(train)
-    print(json.dumps(result, ensure_ascii=False, indent=2))
+        features = cached_features(
+            [separate_continuation(training[i // 4], item) for i, item in enumerate(raw)],
+            tokenizer, model, 'generative')
+        _, _, classifier = fit_select(base, labels, train, val)
+        order, _ = sentiment_order(classifier, features, labels[train], 4)
+        keep = (np.arange(len(train))[:, None] * 4 + order[:, :2]).ravel()
+        print('b) dopiski Papugi')
+        score(base, features[keep], labels, train, val, test, np.repeat(train, 2))
+    else:
+        from gensim.models import KeyedVectors
+        vectors = KeyedVectors.load_word2vec_format(str(args.vectors), binary=False, limit=50000)
+        variants, eligible = word2vec_variants(training, labels[train], vectors, 1, random.Random(args.seed))
+        aug = cached_features(variants, tokenizer, model, 'word2vec')
+        print('c) Word2Vec')
+        score(base, aug, labels, train, val, test, train[np.array(eligible)])
 
 
 if __name__ == '__main__':

@@ -3,3 +3,5 @@
 __pycache__/
 *.pyc
 .deps/
+!results/
+!results/*-final.json

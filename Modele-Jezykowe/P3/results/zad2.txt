@@ -1,0 +1,13 @@
+Zadanie 2. Klasyfikacja recenzji
+Podział: 240 train / 80 walidacja / 80 test
+
+                  walidacja       test
+Papuga                56/80      54/80
+HerBERT               69/80      74/80
+HerBERT+Papuga        69/80      74/80
+
+Macierz testu. Wiersze: prawdziwe BAD, GOOD. Kolumny: decyzja BAD, GOOD.
+38  2
+ 4 36
+
+Premia: 20 * (74/80 - 0.85) = 1.5

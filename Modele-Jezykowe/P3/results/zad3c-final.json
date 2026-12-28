@@ -1,0 +1,384 @@
+{
+  "baseline_validation_accuracy": 0.8125,
+  "seed": 42,
+  "comparisons": [
+    {
+      "threshold": 0.8,
+      "k": 1,
+      "validation_accuracy": 0.8125,
+      "C": 0.1,
+      "eligible_reviews": 59,
+      "distinct_variants": 59,
+      "shared_synset": 11,
+      "examples": [
+        {
+          "original": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+          "variant": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z intencją chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+          "source": "chęcią",
+          "replacement": "intencją",
+          "lemma": "chęć",
+          "neighbour": "intencja",
+          "similarity": 0.6808475852012634,
+          "synonym": true
+        },
+        {
+          "original": "Bardzo dobry lekarz, delikatny, miły i kompetentny.",
+          "variant": "Bardzo dobry chirurg, delikatny, miły i kompetentny.",
+          "source": "lekarz",
+          "replacement": "chirurg",
+          "lemma": "lekarz",
+          "neighbour": "chirurg",
+          "similarity": 0.8310725092887878,
+          "synonym": false
+        },
+        {
+          "original": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu wątroby i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+          "variant": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu nerki i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+          "source": "wątroby",
+          "replacement": "nerki",
+          "lemma": "wątroba",
+          "neighbour": "nerka",
+          "similarity": 0.8544620871543884,
+          "synonym": false
+        },
+        {
+          "original": "Ten lekarz czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+          "variant": "Ten chirurg czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+          "source": "lekarz",
+          "replacement": "chirurg",
+          "lemma": "lekarz",
+          "neighbour": "chirurg",
+          "similarity": 0.8310725092887878,
+          "synonym": false
+        },
+        {
+          "original": "Nawet jeżdżące pod oknem tramwaje nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+          "variant": "Nawet jeżdżące pod oknem wagony nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+          "source": "tramwaje",
+          "replacement": "wagony",
+          "lemma": "tramwaj",
+          "neighbour": "wagon",
+          "similarity": 0.8130928874015808,
+          "synonym": false
+        },
+        {
+          "original": "Butelkę mamy 3 miesiące i nic się ze smoczkiem nie stało.",
+          "variant": "Filiżankę mamy 3 miesiące i nic się ze smoczkiem nie stało.",
+          "source": "Butelkę",
+          "replacement": "Filiżankę",
+          "lemma": "butelka",
+          "neighbour": "filiżanka",
+          "similarity": 0.8360849618911743,
+          "synonym": false
+        },
+        {
+          "original": "Pani Doktor zleciła szereg badań, nie koncentrując się tylko na tych związanych z tarczycą ( leczyłam się u innego lekarza na niedoczynność, a mimo to byłam wiecznie zmęczona, ospała ), wzięła pod uwagę również inne możliwości, m. in. niedobór witaminy D w organizmie.",
+          "variant": "Pani Doktor zleciła szereg badań, nie koncentrując się tylko na tych związanych z trzustką ( leczyłam się u innego lekarza na niedoczynność, a mimo to byłam wiecznie zmęczona, ospała ), wzięła pod uwagę również inne możliwości, m. in. niedobór witaminy D w organizmie.",
+          "source": "tarczycą",
+          "replacement": "trzustką",
+          "lemma": "tarczyca",
+          "neighbour": "trzustka",
+          "similarity": 0.8577890396118164,
+          "synonym": false
+        },
+        {
+          "original": "Zrezygnowałam z wizyt w klinice Polis i szukając pomocy udałam się do Lublina, gdzie zdiagnozowano u mnie wulwodynię.",
+          "variant": "Zrezygnowałam z wizyt w poliklinice Polis i szukając pomocy udałam się do Lublina, gdzie zdiagnozowano u mnie wulwodynię.",
+          "source": "klinice",
+          "replacement": "poliklinice",
+          "lemma": "klinika",
+          "neighbour": "poliklinika",
+          "similarity": 0.8091691732406616,
+          "synonym": false
+        }
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "k": 1,
+      "validation_accuracy": 0.8125,
+      "C": 0.1,
+      "eligible_reviews": 30,
+      "distinct_variants": 30,
+      "shared_synset": 14,
+      "examples": [
+        {
+          "original": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+          "variant": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z intencją chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+          "source": "chęcią",
+          "replacement": "intencją",
+          "lemma": "chęć",
+          "neighbour": "intencja",
+          "similarity": 0.6808475852012634,
+          "synonym": true
+        },
+        {
+          "original": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu wątroby i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+          "variant": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu nerki i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+          "source": "wątroby",
+          "replacement": "nerki",
+          "lemma": "wątroba",
+          "neighbour": "nerka",
+          "similarity": 0.8544620871543884,
+          "synonym": false
+        },
+        {
+          "original": "Nawet jeżdżące pod oknem tramwaje nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+          "variant": "Nawet jeżdżące pod oknem trolejbusy nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+          "source": "tramwaje",
+          "replacement": "trolejbusy",
+          "lemma": "tramwaj",
+          "neighbour": "trolejbus",
+          "similarity": 0.8590103387832642,
+          "synonym": false
+        },
+        {
+          "original": "Butelkę mamy 3 miesiące i nic się ze smoczkiem nie stało.",
+          "variant": "Butelkę mamy 3 tygodnie i nic się ze smoczkiem nie stało.",
+          "source": "miesiące",
+          "replacement": "tygodnie",
+          "lemma": "miesiąc",
+          "neighbour": "tydzień",
+          "similarity": 0.8866649866104126,
+          "synonym": false
+        },
+        {
+          "original": "Pani Doktor zleciła szereg badań, nie koncentrując się tylko na tych związanych z tarczycą ( leczyłam się u innego lekarza na niedoczynność, a mimo to byłam wiecznie zmęczona, ospała ), wzięła pod uwagę również inne możliwości, m. in. niedobór witaminy D w organizmie.",
+          "variant": "Pani Doktor zleciła szereg badań, nie koncentrując się tylko na tych związanych z tarczycą ( leczyłam się u innego lekarza na niedoczynność, a mimo to byłam wiecznie zmęczona, ospała ), wzięła pod uwagę również inne możliwości, m. in. deficyt witaminy D w organizmie.",
+          "source": "niedobór",
+          "replacement": "deficyt",
+          "lemma": "niedobór",
+          "neighbour": "deficyt",
+          "similarity": 0.7627465724945068,
+          "synonym": true
+        },
+        {
+          "original": "Montaz tej kamerki na monitorze graniczy z cudem bo uchwyt który posiada jest tak zaprojektowany że nie nadaje sie do niczego, Aby ją stabilnie zamontowac zamówiłem rzepy do podklejenia bo inaczej jest nie stabilna i co chwila trzeba ja poprawiac bo się sama obraca razem z mocowaniem.",
+          "variant": "Montaz tej kamerki na monitorze graniczy z cudem bo stelaż który posiada jest tak zaprojektowany że nie nadaje sie do niczego, Aby ją stabilnie zamontowac zamówiłem rzepy do podklejenia bo inaczej jest nie stabilna i co chwila trzeba ja poprawiac bo się sama obraca razem z mocowaniem.",
+          "source": "uchwyt",
+          "replacement": "stelaż",
+          "lemma": "uchwyt",
+          "neighbour": "stelaż",
+          "similarity": 0.8640424013137817,
+          "synonym": false
+        },
+        {
+          "original": "jestem zadowolona z wizyt u Pani Ewy, jest to już moja kolejna wizyta, jest osobą miłą, kuracja dot. mojego problemu przynosi efekty, wcześniej leczyłam się u pięciu innych lekarzy, ale problem po zaleczeniu szybko się powtarzał, na razie minął rok po pierwszej wizycie i nie zapeszając : ) jest lepiej...",
+          "variant": "jestem zadowolona z wizyt u Pani Ewy, jest to już moja kolejna wizyta, jest osobą miłą, kuracja dot. mojego problemu przynosi rezultaty, wcześniej leczyłam się u pięciu innych lekarzy, ale problem po zaleczeniu szybko się powtarzał, na razie minął rok po pierwszej wizycie i nie zapeszając : ) jest lepiej...",
+          "source": "efekty",
+          "replacement": "rezultaty",
+          "lemma": "efekt",
+          "neighbour": "rezultat",
+          "similarity": 0.6800666451454163,
+          "synonym": true
+        },
+        {
+          "original": "Łazienki na terenie SPA wygladaja dosyć nieświeżo.",
+          "variant": "Łazienki na obszarze SPA wygladaja dosyć nieświeżo.",
+          "source": "terenie",
+          "replacement": "obszarze",
+          "lemma": "teren",
+          "neighbour": "obszar",
+          "similarity": 0.8631415367126465,
+          "synonym": true
+        }
+      ]
+    },
+    {
+      "threshold": 0.8,
+      "k": 2,
+      "validation_accuracy": 0.8,
+      "C": 0.1,
+      "eligible_reviews": 30,
+      "distinct_variants": 60,
+      "shared_synset": 8,
+      "examples": [
+        {
+          "original": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+          "variant": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z intencją chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+          "source": "chęcią",
+          "replacement": "intencją",
+          "lemma": "chęć",
+          "neighbour": "intencja",
+          "similarity": 0.6808475852012634,
+          "synonym": true
+        },
+        {
+          "original": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+          "variant": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać rezultaty \" naszej \" pracy.",
+          "source": "efekty",
+          "replacement": "rezultaty",
+          "lemma": "efekt",
+          "neighbour": "rezultat",
+          "similarity": 0.6800666451454163,
+          "synonym": true
+        },
+        {
+          "original": "Bardzo dobry lekarz, delikatny, miły i kompetentny.",
+          "variant": "Bardzo dobry chirurg, delikatny, miły i kompetentny.",
+          "source": "lekarz",
+          "replacement": "chirurg",
+          "lemma": "lekarz",
+          "neighbour": "chirurg",
+          "similarity": 0.8310725092887878,
+          "synonym": false
+        },
+        {
+          "original": "Bardzo dobry lekarz, delikatny, miły i kompetentny.",
+          "variant": "Bardzo dobry weterynarz, delikatny, miły i kompetentny.",
+          "source": "lekarz",
+          "replacement": "weterynarz",
+          "lemma": "lekarz",
+          "neighbour": "weterynarz",
+          "similarity": 0.8008053302764893,
+          "synonym": false
+        },
+        {
+          "original": "Ten lekarz czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+          "variant": "Ten weterynarz czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+          "source": "lekarz",
+          "replacement": "weterynarz",
+          "lemma": "lekarz",
+          "neighbour": "weterynarz",
+          "similarity": 0.8008053302764893,
+          "synonym": false
+        },
+        {
+          "original": "Ten lekarz czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+          "variant": "Ten chirurg czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+          "source": "lekarz",
+          "replacement": "chirurg",
+          "lemma": "lekarz",
+          "neighbour": "chirurg",
+          "similarity": 0.8310725092887878,
+          "synonym": false
+        },
+        {
+          "original": "Nawet jeżdżące pod oknem tramwaje nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+          "variant": "Nawet jeżdżące pod oknem wagony nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+          "source": "tramwaje",
+          "replacement": "wagony",
+          "lemma": "tramwaj",
+          "neighbour": "wagon",
+          "similarity": 0.8130928874015808,
+          "synonym": false
+        },
+        {
+          "original": "Nawet jeżdżące pod oknem tramwaje nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+          "variant": "Nawet jeżdżące pod oknem trolejbusy nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+          "source": "tramwaje",
+          "replacement": "trolejbusy",
+          "lemma": "tramwaj",
+          "neighbour": "trolejbus",
+          "similarity": 0.8590103387832642,
+          "synonym": false
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "threshold": 0.8,
+    "k": 1,
+    "validation_accuracy": 0.8125,
+    "C": 0.1,
+    "eligible_reviews": 59,
+    "distinct_variants": 59,
+    "shared_synset": 11,
+    "examples": [
+      {
+        "original": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z chęcią chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+        "variant": "Po rocznej terapii udało nam się nadrobić wszystkie zaległości, corka z intencją chodziła na zajęcia ale najważniejsze było dla mnie to, że z wizyty na wizytę było widać efekty \" naszej \" pracy.",
+        "source": "chęcią",
+        "replacement": "intencją",
+        "lemma": "chęć",
+        "neighbour": "intencja",
+        "similarity": 0.6808475852012634,
+        "synonym": true
+      },
+      {
+        "original": "Bardzo dobry lekarz, delikatny, miły i kompetentny.",
+        "variant": "Bardzo dobry chirurg, delikatny, miły i kompetentny.",
+        "source": "lekarz",
+        "replacement": "chirurg",
+        "lemma": "lekarz",
+        "neighbour": "chirurg",
+        "similarity": 0.8310725092887878,
+        "synonym": false
+      },
+      {
+        "original": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu wątroby i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+        "variant": "Po 20 minutowej miłej rozmowie w gabinecie, wypisaniu recepty manualnym zbadaniu nerki i zapłaceniu 150 złotych jestem lekko zawiedziony aby nie napisać rozczarowany Pozdrawiam Rafał. K",
+        "source": "wątroby",
+        "replacement": "nerki",
+        "lemma": "wątroba",
+        "neighbour": "nerka",
+        "similarity": 0.8544620871543884,
+        "synonym": false
+      },
+      {
+        "original": "Ten lekarz czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+        "variant": "Ten chirurg czyni cuda! ~ 10lat nie bylam u dentysty bo sie panicznie balam, a Pani doktor sprawila ze leczenie zebow jest przyjemne.",
+        "source": "lekarz",
+        "replacement": "chirurg",
+        "lemma": "lekarz",
+        "neighbour": "chirurg",
+        "similarity": 0.8310725092887878,
+        "synonym": false
+      },
+      {
+        "original": "Nawet jeżdżące pod oknem tramwaje nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+        "variant": "Nawet jeżdżące pod oknem wagony nie zepsuły przyjemności nocowania w tym miejscu : ) Zdecydowanie polecam!",
+        "source": "tramwaje",
+        "replacement": "wagony",
+        "lemma": "tramwaj",
+        "neighbour": "wagon",
+        "similarity": 0.8130928874015808,
+        "synonym": false
+      },
+      {
+        "original": "Butelkę mamy 3 miesiące i nic się ze smoczkiem nie stało.",
+        "variant": "Filiżankę mamy 3 miesiące i nic się ze smoczkiem nie stało.",
+        "source": "Butelkę",
+        "replacement": "Filiżankę",
+        "lemma": "butelka",
+        "neighbour": "filiżanka",
+        "similarity": 0.8360849618911743,
+        "synonym": false
+      },
+      {
+        "original": "Pani Doktor zleciła szereg badań, nie koncentrując się tylko na tych związanych z tarczycą ( leczyłam się u innego lekarza na niedoczynność, a mimo to byłam wiecznie zmęczona, ospała ), wzięła pod uwagę również inne możliwości, m. in. niedobór witaminy D w organizmie.",
+        "variant": "Pani Doktor zleciła szereg badań, nie koncentrując się tylko na tych związanych z trzustką ( leczyłam się u innego lekarza na niedoczynność, a mimo to byłam wiecznie zmęczona, ospała ), wzięła pod uwagę również inne możliwości, m. in. niedobór witaminy D w organizmie.",
+        "source": "tarczycą",
+        "replacement": "trzustką",
+        "lemma": "tarczyca",
+        "neighbour": "trzustka",
+        "similarity": 0.8577890396118164,
+        "synonym": false
+      },
+      {
+        "original": "Zrezygnowałam z wizyt w klinice Polis i szukając pomocy udałam się do Lublina, gdzie zdiagnozowano u mnie wulwodynię.",
+        "variant": "Zrezygnowałam z wizyt w poliklinice Polis i szukając pomocy udałam się do Lublina, gdzie zdiagnozowano u mnie wulwodynię.",
+        "source": "klinice",
+        "replacement": "poliklinice",
+        "lemma": "klinika",
+        "neighbour": "poliklinika",
+        "similarity": 0.8091691732406616,
+        "synonym": false
+      }
+    ],
+    "test": {
+      "accuracy": 0.7875,
+      "f1": 0.7848101265822784,
+      "confusion_matrix": [
+        [
+          32,
+          8
+        ],
+        [
+          9,
+          31
+        ]
+      ]
+    }
+  }
+}

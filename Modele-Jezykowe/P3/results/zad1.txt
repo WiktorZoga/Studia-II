@@ -1,0 +1,10 @@
+Zadanie 1. Test ABX
+500000 losowań, 288 słów, braki: 0
+
+Papuga                         0.814872
+HerBERT, warstwa 4             0.817748
+Papuga i HerBERT sklejone      0.854522
+
+Premia: (0.854522 - 0.6) * 6 = 1.527132
+
+Plik oceniany przez word_emb_evaluation.py: word_embedings_file.txt

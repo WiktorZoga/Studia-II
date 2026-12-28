@@ -1,4 +1,4 @@
-"""Wspólne dane i ekstrakcja cech dla pracowni 3."""
+"""Wspólne wczytywanie recenzji i modeli."""
 from pathlib import Path
 import hashlib
 import numpy as np
@@ -40,23 +40,32 @@ def load_papuga():
     return tokenizer, model
 
 
-def herbert_features(texts, tokenizer, model, batch_size=16):
+def herbert_features(texts, tokenizer, model, batch_size=16, layer=-1, pool='cls'):
     rows = []
     for i in range(0, len(texts), batch_size):
         inputs = tokenizer(texts[i:i+batch_size], padding=True, truncation=True,
                            max_length=256, return_tensors='pt').to(DEVICE)
         with torch.inference_mode():
-            result = model(**inputs).last_hidden_state[:, 0, :]
+            if pool == 'cls' and layer == -1:
+                result = model(**inputs).last_hidden_state[:, 0, :]
+            else:
+                hidden = model(**inputs, output_hidden_states=True).hidden_states[layer]
+                if pool == 'cls':
+                    result = hidden[:, 0, :]
+                else:
+                    mask = inputs['attention_mask'].unsqueeze(-1)
+                    result = (hidden * mask).sum(1) / mask.sum(1)
         rows.append(result.cpu().numpy())
     return np.concatenate(rows)
 
 
-def cached_features(texts, tokenizer, model, name):
-    key = hashlib.sha256(('\0'.join(texts)).encode()).hexdigest()[:16]
+def cached_features(texts, tokenizer, model, name, **options):
+    extra = '' if not options else repr(sorted(options.items()))
+    key = hashlib.sha256(('\0'.join(texts) + extra).encode()).hexdigest()[:16]
     path = ROOT / '.cache' / f'{name}-{key}.npy'
     if path.exists():
         return np.load(path)
     path.parent.mkdir(exist_ok=True)
-    features = herbert_features(texts, tokenizer, model)
+    features = herbert_features(texts, tokenizer, model, **options)
     np.save(path, features)
     return features
