@@ -1,0 +1,490 @@
+{
+  "model": {
+    "name": "eryk-mazus/polka-1.1b",
+    "device": "mps"
+  },
+  "beam_width": 8,
+  "score": "mean_token_logp",
+  "samples": [
+    {
+      "input": "wprost|wyprosty|wyprostu|wyprost uwielbiała|wielbił|wielbiła|uwielbił|wielbiło|uwielbiał|uwielbiało|uwielbiały słuchać|osłuchać|słychać|usłuchać o|i|e|a|ó|ę|y|ą|u wartościach własnych|owłosionych macierzy|mocarz|macierzą|macierze|mocarza|mocarze|mocarzy|macierz",
+      "reference": "wprost uwielbiała słuchać o wartościach własnych macierzy",
+      "greedy": {
+        "prediction": "wyprostu uwielbiała słuchać o wartościach własnych macierzy",
+        "correct_positions": 5,
+        "n": 6,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "wprost uwielbiała słuchać o wartościach własnych macierzy",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Wczoraj|Wczesny|Wieczór kupiłam|kupiłem|kupiłyśmy sukienkę|sukienka|sukienką na|do|od wesele|wesela|weselu mojej|moją|moje siostry|siostrę|siostrą",
+      "reference": "Wczoraj kupiłam sukienkę na wesele mojej siostry",
+      "greedy": {
+        "prediction": "Wczoraj kupiłem sukienkę na wesele mojej siostry",
+        "correct_positions": 6,
+        "n": 7,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Wczoraj kupiłam sukienkę na wesele mojej siostry",
+        "correct_positions": 7,
+        "n": 7,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Na|Nad|Pod stole|stołu|stołem leżała|leżał|leżały otwarta|otwarty|otwarte książka|książkę|książki",
+      "reference": "Na stole leżała otwarta książka",
+      "greedy": {
+        "prediction": "Pod stole leżała otwarta książka",
+        "correct_positions": 4,
+        "n": 5,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Na stole leżała otwarta książka",
+        "correct_positions": 5,
+        "n": 5,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Dzieci|Dziecka|Dziecku bawiły|bawił|bawiła się w|na|do ogrodzie|ogrodu|ogrodem mimo|przez|od deszczu|deszcz|deszczem",
+      "reference": "Dzieci bawiły się w ogrodzie mimo deszczu",
+      "greedy": {
+        "prediction": "Dzieci bawiły się na ogrodzie mimo deszczu",
+        "correct_positions": 6,
+        "n": 7,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Dzieci bawiły się w ogrodzie mimo deszczu",
+        "correct_positions": 7,
+        "n": 7,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Przed|Przez|Przy wyjściem|wyjście|wyjściu z|do|na domu|dom|domem zamknąłem|zamknął|zamknęli drzwi|drzwiach|drzwiami na klucz|klucza|kluczem",
+      "reference": "Przed wyjściem z domu zamknąłem drzwi na klucz",
+      "greedy": {
+        "prediction": "Przy wyjściu na dom zamknął drzwi na klucz",
+        "correct_positions": 3,
+        "n": 8,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Przed wyjściem z domu zamknął drzwi na klucz",
+        "correct_positions": 7,
+        "n": 8,
+        "exact_match": false
+      }
+    },
+    {
+      "input": "Lekarz|Lekarza|Lekarzem przepisał|przepisała|przepisały pacjentowi|pacjentem|pacjenta lek|leku|lekiem na|do|pod ból|bólu|bólem gardła|gardło|gardłem",
+      "reference": "Lekarz przepisał pacjentowi lek na ból gardła",
+      "greedy": {
+        "prediction": "Lekarz przepisał pacjentowi lek na ból gardła",
+        "correct_positions": 7,
+        "n": 7,
+        "exact_match": true
+      },
+      "beam": {
+        "prediction": "Lekarz przepisał pacjentowi lek na ból gardła",
+        "correct_positions": 7,
+        "n": 7,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Nie|Niem|Nim mogę|mogą|może znaleźć|znalazł|znajdę kluczy|klucze|kluczami do|od|na mieszkania|mieszkanie|mieszkaniu",
+      "reference": "Nie mogę znaleźć kluczy do mieszkania",
+      "greedy": {
+        "prediction": "Nie mogę znaleźć kluczy do mieszkania",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      },
+      "beam": {
+        "prediction": "Nie mogę znaleźć kluczy do mieszkania",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "W|Na|Do bibliotece|biblioteki|biblioteką obowiązuje|obowiązują|obowiązywać całkowita|całkowity|całkowite cisza|ciszę|ciszy",
+      "reference": "W bibliotece obowiązuje całkowita cisza",
+      "greedy": {
+        "prediction": "W bibliotece obowiązuje całkowity cisza",
+        "correct_positions": 4,
+        "n": 5,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "W bibliotece obowiązuje całkowita cisza",
+        "correct_positions": 5,
+        "n": 5,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Po|Pod|Przed zakończeniu|zakończenia|zakończeniem wykładu|wykład|wykładem studenci|studentem|studentów zadawali|zadawała|zadawał pytania|pytaniu|pytaniem",
+      "reference": "Po zakończeniu wykładu studenci zadawali pytania",
+      "greedy": {
+        "prediction": "Przed zakończeniem wykładu studenci zadawali pytania",
+        "correct_positions": 4,
+        "n": 6,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Po zakończeniu wykładu studenci zadawali pytania",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Pociąg|Pociągu|Pociągiem odjeżdża|odjeżdżają|odjechać z|na|do trzeciego|trzecią|trzecim peronu|peron|peronie",
+      "reference": "Pociąg odjeżdża z trzeciego peronu",
+      "greedy": {
+        "prediction": "Pociągiem odjeżdża na trzecią peron",
+        "correct_positions": 1,
+        "n": 5,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Pociąg odjeżdża na trzecim peronie",
+        "correct_positions": 2,
+        "n": 5,
+        "exact_match": false
+      }
+    },
+    {
+      "input": "Mimo|Przez|Pod silnego|silny|silnym wiatru|wiatr|wiatrem rybacy|rybaka|rybakiem wypłynęli|wypłynęła|wypłynął w|do|od morze|morza|morzem",
+      "reference": "Mimo silnego wiatru rybacy wypłynęli w morze",
+      "greedy": {
+        "prediction": "Przez silny wiatr rybacy wypłynęli w morze",
+        "correct_positions": 4,
+        "n": 7,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Mimo silnego wiatru rybacy wypłynęli w morze",
+        "correct_positions": 7,
+        "n": 7,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Kiedy|Kędy|Kiedyś zapadł|zapadła|zapadły zmrok,|zmroku,|zmrokiem, zapaliliśmy|zapalili|zapaliła światło|światłem|światła w pokoju|pokój|pokojem",
+      "reference": "Kiedy zapadł zmrok, zapaliliśmy światło w pokoju",
+      "greedy": {
+        "prediction": "Kiedyś zapadła zmrokiem, zapaliliśmy światło w pokoju",
+        "correct_positions": 4,
+        "n": 7,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Kiedy zapadł zmrok, zapaliliśmy światło w pokoju",
+        "correct_positions": 7,
+        "n": 7,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Ten|Ta|Te zamek|zamach|zamęt w|na|do kurtce|kurtki|kurtką nie chce|chcą|chcieć się zapiąć|zapiać|zapach",
+      "reference": "Ten zamek w kurtce nie chce się zapiąć",
+      "greedy": {
+        "prediction": "Te zamek w kurtce nie chce się zapiąć",
+        "correct_positions": 7,
+        "n": 8,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Ten zamek w kurtce nie chce się zapiąć",
+        "correct_positions": 8,
+        "n": 8,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Wędkarz|Wędkarza|Wędkarzem zarzucił|zarzuciła|zarzucili wędkę|wędka|wędki do|na|nad jeziora|jezioro|jeziorem",
+      "reference": "Wędkarz zarzucił wędkę do jeziora",
+      "greedy": {
+        "prediction": "Wędkarz zarzucił wędkę na jezioro",
+        "correct_positions": 3,
+        "n": 5,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Wędkarz zarzucił wędkę nad jeziorem",
+        "correct_positions": 3,
+        "n": 5,
+        "exact_match": false
+      }
+    },
+    {
+      "input": "Kucharz|Kucharza|Kucharzem pokroił|pokroiła|pokroili cebulę|cebula|cebulą ostrym|ostry|ostrego nożem|noża|nóż",
+      "reference": "Kucharz pokroił cebulę ostrym nożem",
+      "greedy": {
+        "prediction": "Kucharz pokroił cebulę ostrym nożem",
+        "correct_positions": 5,
+        "n": 5,
+        "exact_match": true
+      },
+      "beam": {
+        "prediction": "Kucharz pokroił cebulę ostrym nożem",
+        "correct_positions": 5,
+        "n": 5,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Słońce|Słonie|Słomce zachodziło|zachodziła|zachodziły za|ze|od horyzontem|horyzont|horyzontu",
+      "reference": "Słońce zachodziło za horyzontem",
+      "greedy": {
+        "prediction": "Słońce zachodziło za horyzontem",
+        "correct_positions": 4,
+        "n": 4,
+        "exact_match": true
+      },
+      "beam": {
+        "prediction": "Słońce zachodziło za horyzontem",
+        "correct_positions": 4,
+        "n": 4,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Klucz|Kluski|Kluczem wiolinowy|wiolinowego|wiolinowym zapisano|zapisana|zapisany na|nad|do pięciolinii|pięciolinia|pięciolinią",
+      "reference": "Klucz wiolinowy zapisano na pięciolinii",
+      "greedy": {
+        "prediction": "Kluski wiolinowy zapisany na pięciolinii",
+        "correct_positions": 3,
+        "n": 5,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Klucz wiolinowy zapisany na pięciolinii",
+        "correct_positions": 4,
+        "n": 5,
+        "exact_match": false
+      }
+    },
+    {
+      "input": "Na|Nad|Do rozprawie|rozprawę|rozprawą sąd|sad|sądów wysłuchał|wysłuchała|wysłuchały zeznań|zeznania|zeznaniami świadka|świadek|świadkiem",
+      "reference": "Na rozprawie sąd wysłuchał zeznań świadka",
+      "greedy": {
+        "prediction": "Na rozprawę sąd wysłuchał zeznań świadka",
+        "correct_positions": 5,
+        "n": 6,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Na rozprawie sąd wysłuchał zeznań świadka",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Prąd|Pręt|Przed elektryczny|elektrycznego|elektrycznym płynie|płyną|płynąć przez|przed|przy metalowy|metalowego|metalowym przewodnik|przewodnika|przewodnikiem",
+      "reference": "Prąd elektryczny płynie przez metalowy przewodnik",
+      "greedy": {
+        "prediction": "Przed elektrycznym płynąć przez metalowy przewodnik",
+        "correct_positions": 3,
+        "n": 6,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Prąd elektryczny płynie przez metalowy przewodnik",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Aktor|Autora|Aktorem nauczył|nauczyła|nauczyli się swojej|swoją|swoim roli|rolę|rolą na|do|od pamięć|pamięci|pamięcią",
+      "reference": "Aktor nauczył się swojej roli na pamięć",
+      "greedy": {
+        "prediction": "Aktor nauczył się swoim rolą od pamięci",
+        "correct_positions": 3,
+        "n": 7,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Aktor nauczył się swojej roli na pamięć",
+        "correct_positions": 7,
+        "n": 7,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Malarz|Malarza|Malarzem zanurzył|zanurzyła|zanurzyli pędzel|pętlę|pędzlem w|na|do niebieskiej|niebieską|niebieskim farbie|farby|farbą",
+      "reference": "Malarz zanurzył pędzel w niebieskiej farbie",
+      "greedy": {
+        "prediction": "Malarza zanurzyli pędzel w niebieskim farbie",
+        "correct_positions": 3,
+        "n": 6,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Malarz zanurzył pędzel w niebieskiej farbie",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "W|Na|Do lesie|lasu|lasem znaleźliśmy|znalazły|znaleźć ślady|śladów|śladem dzikiego|dziki|dzikim zwierzęcia|zwierzę|zwierzęciem",
+      "reference": "W lesie znaleźliśmy ślady dzikiego zwierzęcia",
+      "greedy": {
+        "prediction": "W lesie znaleźliśmy ślady dzikiego zwierzęcia",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      },
+      "beam": {
+        "prediction": "W lesie znaleźliśmy ślady dzikiego zwierzęcia",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Komputer|Komputera|Komputerem przestał|przestała|przestali działać|działał|działka po|pod|przed aktualizacji|aktualizację|aktualizacją systemu|system|systemem",
+      "reference": "Komputer przestał działać po aktualizacji systemu",
+      "greedy": {
+        "prediction": "Komputer przestał działać po aktualizacji systemu",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      },
+      "beam": {
+        "prediction": "Komputer przestał działać po aktualizacji systemu",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Ze|Za|Z względu|wzgląd|względem na|nad|do awarię|awaria|awarią odwołano|odwołana|odwołany wszystkie|wszystkich|wszystkim loty|lata|lotem",
+      "reference": "Ze względu na awarię odwołano wszystkie loty",
+      "greedy": {
+        "prediction": "Z względu na awarię odwołano wszystkie loty",
+        "correct_positions": 6,
+        "n": 7,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Ze względu na awarię odwołano wszystkie loty",
+        "correct_positions": 7,
+        "n": 7,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Nauczycielka|Nauczycielki|Nauczycielką wyjaśniła|wyjaśnił|wyjaśnili uczniom|uczniów|uczniami zasady|zasadą|zasadzie mnożenia|mnożenie|mnożeniem ułamków|ułamki|ułamkami",
+      "reference": "Nauczycielka wyjaśniła uczniom zasady mnożenia ułamków",
+      "greedy": {
+        "prediction": "Nauczycielka wyjaśniła uczniom zasady mnożenia ułamków",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      },
+      "beam": {
+        "prediction": "Nauczycielka wyjaśniła uczniom zasady mnożenia ułamków",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "W|Na|Do próżni|próżnię|próżnią wszystkie|wszystkim|wszystkich ciała|ciałem|ciału spadają|spada|spadać z|do|od jednakowym|jednakowego|jednakowe przyspieszeniem|przyspieszenie|przyspieszenia",
+      "reference": "W próżni wszystkie ciała spadają z jednakowym przyspieszeniem",
+      "greedy": {
+        "prediction": "W próżni wszystkim ciału spadają z jednakowym przyspieszeniem",
+        "correct_positions": 6,
+        "n": 8,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "W próżni wszystkie ciała spadają z jednakowym przyspieszeniem",
+        "correct_positions": 8,
+        "n": 8,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Badacze|Badacza|Badaczem obliczyli|obliczyła|obliczył \"średnią arytmetyczną|średni arytmetyczny|średniej arytmetycznej\" z|do|na otrzymanych|otrzymane|otrzymanym wyników|wyniki|wynikami",
+      "reference": "Badacze obliczyli średnią arytmetyczną z otrzymanych wyników",
+      "greedy": {
+        "prediction": "Badacze obliczyli średnią arytmetyczną z otrzymanych wyników",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      },
+      "beam": {
+        "prediction": "Badacze obliczyli średnią arytmetyczną z otrzymanych wyników",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    },
+    {
+      "input": "Na|Nad|Do niebie|nieba|niebem pojawiła|pojawił|pojawiły się \"Droga Mleczna|Drogi Mlecznej|Drogi Mleczne\"",
+      "reference": "Na niebie pojawiła się Droga Mleczna",
+      "greedy": {
+        "prediction": "Na niebie pojawił się Droga Mleczna",
+        "correct_positions": 4,
+        "n": 5,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Na niebie pojawił się Droga Mleczna",
+        "correct_positions": 4,
+        "n": 5,
+        "exact_match": false
+      }
+    },
+    {
+      "input": "Po|Pod|Przed długiej|długa|długą podróży|podróż|podróżą marzyliśmy|marzyła|marzył o|a|i \"gorącej herbacie|gorącą herbatą|gorąca herbata\"",
+      "reference": "Po długiej podróży marzyliśmy o gorącej herbacie",
+      "greedy": {
+        "prediction": "Przed długą podróżą marzyliśmy o gorącej herbacie",
+        "correct_positions": 3,
+        "n": 6,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Przed długą podróżą marzyliśmy o gorącej herbacie",
+        "correct_positions": 3,
+        "n": 6,
+        "exact_match": false
+      }
+    },
+    {
+      "input": "Z|Za|Do powodu|powód|powodem gęstej|gęsta|gęstą mgły|mgłę|mgłą kierowca|kierowcę|kierowcą zmniejszył|zmniejszyła|zmniejszyli prędkość|prędkości|prędkością pojazdu|pojazd|pojazdem",
+      "reference": "Z powodu gęstej mgły kierowca zmniejszył prędkość pojazdu",
+      "greedy": {
+        "prediction": "Z powodem gęstej mgły kierowca zmniejszył prędkość pojazdu",
+        "correct_positions": 7,
+        "n": 8,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "Z powodu gęstej mgły kierowca zmniejszył prędkość pojazdu",
+        "correct_positions": 8,
+        "n": 8,
+        "exact_match": true
+      }
+    }
+  ]
+}

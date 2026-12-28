@@ -1,12 +1,18 @@
+"""Cztery przykłady i wybór jednej z czterech odpowiedzi.
+
+W zapisanym eksperymencie Polka uzyskała 235/265 (p < 0.0001 względem
+losowych 25%), a PapuGa 67/265 (p = 0.481). To wynik wyboru z listy,
+nie pomiar swobodnego generowania odpowiedzi.
+"""
+import argparse
 import gc
-import json
 import math
 import random
 from pathlib import Path
 
 import torch
 
-from common import Model
+from common import Model, save_result
 
 SEED = 42
 MODELS = ["eryk-mazus/polka-1.1b", "flax-community/papuGaPT2"]
@@ -112,6 +118,11 @@ def evaluate(model, tests):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path, default=Path(__file__).parent / "results/zad1-final.json")
+    args = parser.parse_args()
+    if args.output.exists():
+        raise FileExistsError(args.output)
     tests = create_tests()
     results = []
     print(f"{len(tests)} działań, 0-shot i 4-shot, cztery odpowiedzi (losowo 25%).\n")
@@ -137,11 +148,7 @@ def main():
         if torch.backends.mps.is_available():
             torch.mps.empty_cache()
 
-    output = Path("results/zad1_compare.json")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps({"seed": SEED, "results": results},
-                                 ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Zapisano: {output}")
+    save_result(args.output, {"seed": SEED, "results": results})
 
 
 if __name__ == "__main__":

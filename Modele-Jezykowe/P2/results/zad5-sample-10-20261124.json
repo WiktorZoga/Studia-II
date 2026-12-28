@@ -1,0 +1,943 @@
+{
+  "model": {
+    "name": "eryk-mazus/polka-1.1b",
+    "device": "cpu"
+  },
+  "samples": 3,
+  "new_words": 4,
+  "seed": 42,
+  "prefixes_file": "prefiksy.txt",
+  "prefixes_sha256": "e1caf216df2fee3a8eba53d72437536a7599c427c72f212f18e53888a6670aa6",
+  "results": [
+    {
+      "prefix": "Proszę pana posła",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Proszę pana posła po polsku.",
+            "mean_logp": -4.0880859375,
+            "min_logp": -7.34375,
+            "worst_quarter_logp": -6.739583333333333,
+            "max_drop": 6.908203125,
+            "related_pairs": 0,
+            "old_score": -9.530338541666666,
+            "selection_score": -7.24462890625
+          },
+          "candidates": [
+            {
+              "text": "Proszę pana posła po polsku.",
+              "mean_logp": -4.0880859375,
+              "min_logp": -7.34375,
+              "worst_quarter_logp": -6.739583333333333,
+              "max_drop": 6.908203125,
+              "related_pairs": 0,
+              "old_score": -9.530338541666666,
+              "selection_score": -7.24462890625
+            },
+            {
+              "text": "Proszę pana posła przedstawiać prace posłów.",
+              "mean_logp": -3.4871419270833335,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -7.0390625,
+              "max_drop": 8.376953125,
+              "related_pairs": 0,
+              "old_score": -9.519759114583334,
+              "selection_score": -7.378059895833333
+            },
+            {
+              "text": "Proszę pana posła panafrykański premier powiedział prawdę.",
+              "mean_logp": -4.3603659237132355,
+              "min_logp": -15.125,
+              "worst_quarter_logp": -8.75625,
+              "max_drop": 14.734375,
+              "related_pairs": 0,
+              "old_score": -13.158803423713236,
+              "selection_score": -11.414272173713234
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Proszę pana posła po polsku.",
+            "mean_logp": -4.0880859375,
+            "min_logp": -7.34375,
+            "worst_quarter_logp": -6.739583333333333,
+            "max_drop": 6.908203125,
+            "related_pairs": 0,
+            "old_score": -9.530338541666666,
+            "selection_score": -7.24462890625
+          },
+          "candidates": [
+            {
+              "text": "Proszę pana posła po polsku.",
+              "mean_logp": -4.0880859375,
+              "min_logp": -7.34375,
+              "worst_quarter_logp": -6.739583333333333,
+              "max_drop": 6.908203125,
+              "related_pairs": 0,
+              "old_score": -9.530338541666666,
+              "selection_score": -7.24462890625
+            },
+            {
+              "text": "Proszę pana posła przedstawić plan pracy poselskiej.",
+              "mean_logp": -3.419205729166667,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -6.9296875,
+              "max_drop": 8.376953125,
+              "related_pairs": 0,
+              "old_score": -9.397135416666666,
+              "selection_score": -7.310123697916666
+            },
+            {
+              "text": "Proszę pana posła panafrykański premier powiedział prawdę.",
+              "mean_logp": -4.3603659237132355,
+              "min_logp": -15.125,
+              "worst_quarter_logp": -8.75625,
+              "max_drop": 14.734375,
+              "related_pairs": 0,
+              "old_score": -13.158803423713236,
+              "selection_score": -11.414272173713234
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Pan poseł Piotr",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Pan poseł Piotr prawa potrafi przetrzymać.",
+            "mean_logp": -4.048046875,
+            "min_logp": -10.3125,
+            "worst_quarter_logp": -8.78125,
+            "max_drop": 7.84375,
+            "related_pairs": 0,
+            "old_score": -10.791796875000001,
+            "selection_score": -8.383984374999999
+          },
+          "candidates": [
+            {
+              "text": "Pan poseł Piotr prawa potrafi przetrzymać.",
+              "mean_logp": -4.048046875,
+              "min_logp": -10.3125,
+              "worst_quarter_logp": -8.78125,
+              "max_drop": 7.84375,
+              "related_pairs": 0,
+              "old_score": -10.791796875000001,
+              "selection_score": -8.383984374999999
+            },
+            {
+              "text": "Pan poseł Piotr pieprzy po pubie.",
+              "mean_logp": -4.637029474431818,
+              "min_logp": -10.8125,
+              "worst_quarter_logp": -9.166666666666666,
+              "max_drop": 8.34375,
+              "related_pairs": 0,
+              "old_score": -11.723487807765153,
+              "selection_score": -9.222966974431817
+            },
+            {
+              "text": "Pan poseł Piotr portal ptasia policja podaje.",
+              "mean_logp": -5.230111929086538,
+              "min_logp": -11.25,
+              "worst_quarter_logp": -8.9296875,
+              "max_drop": 8.78125,
+              "related_pairs": 0,
+              "old_score": -12.329330679086539,
+              "selection_score": -10.034799429086538
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Pan poseł Piotr prawi prawdę polityczną.",
+            "mean_logp": -4.0098876953125,
+            "min_logp": -10.3125,
+            "worst_quarter_logp": -9.0,
+            "max_drop": 7.84375,
+            "related_pairs": 0,
+            "old_score": -10.8630126953125,
+            "selection_score": -8.3458251953125
+          },
+          "candidates": [
+            {
+              "text": "Pan poseł Piotr prawi prawdę polityczną.",
+              "mean_logp": -4.0098876953125,
+              "min_logp": -10.3125,
+              "worst_quarter_logp": -9.0,
+              "max_drop": 7.84375,
+              "related_pairs": 0,
+              "old_score": -10.8630126953125,
+              "selection_score": -8.3458251953125
+            },
+            {
+              "text": "Pan poseł Piotr pieprzy po polsku.",
+              "mean_logp": -4.205211292613637,
+              "min_logp": -10.8125,
+              "worst_quarter_logp": -9.166666666666666,
+              "max_drop": 8.34375,
+              "related_pairs": 0,
+              "old_score": -11.29166962594697,
+              "selection_score": -8.791148792613637
+            },
+            {
+              "text": "Pan poseł Piotr przez przypadek przegrał proces.",
+              "mean_logp": -3.2436790466308594,
+              "min_logp": -12.9375,
+              "worst_quarter_logp": -8.421875,
+              "max_drop": 10.46875,
+              "related_pairs": 0,
+              "old_score": -10.59524154663086,
+              "selection_score": -8.89211654663086
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Postulaty potanienia polskiego",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Postulaty potanienia polskiego płacenia podatków.",
+            "mean_logp": -3.515625,
+            "min_logp": -9.8125,
+            "worst_quarter_logp": -7.4453125,
+            "max_drop": 8.89453125,
+            "related_pairs": 0,
+            "old_score": -9.906640625,
+            "selection_score": -7.834179687499999
+          },
+          "candidates": [
+            {
+              "text": "Postulaty potanienia polskiego podatku przymusowego.",
+              "mean_logp": -3.7244140625,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.875,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -10.3302734375,
+              "selection_score": -8.04296875
+            },
+            {
+              "text": "Postulaty potanienia polskiego podatku paliwowego.",
+              "mean_logp": -3.7016775948660716,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.90625,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -10.32316196986607,
+              "selection_score": -8.020232282366072
+            },
+            {
+              "text": "Postulaty potanienia polskiego płacenia podatków.",
+              "mean_logp": -3.515625,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.4453125,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -9.906640625,
+              "selection_score": -7.834179687499999
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Postulaty potanienia polskiego podatku przyniosą pożądane poprawki.",
+            "mean_logp": -3.48973388671875,
+            "min_logp": -9.8125,
+            "worst_quarter_logp": -7.775,
+            "max_drop": 8.89453125,
+            "related_pairs": 0,
+            "old_score": -10.04559326171875,
+            "selection_score": -7.80828857421875
+          },
+          "candidates": [
+            {
+              "text": "Postulaty potanienia polskiego podatku przyniosą pożądane poprawki.",
+              "mean_logp": -3.48973388671875,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.775,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -10.04559326171875,
+              "selection_score": -7.80828857421875
+            },
+            {
+              "text": "Postulaty potanienia polskiego podatku paliwowego.",
+              "mean_logp": -3.7016775948660716,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.90625,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -10.32316196986607,
+              "selection_score": -8.020232282366072
+            },
+            {
+              "text": "Postulaty potanienia polskiego płacenia podatków.",
+              "mean_logp": -3.515625,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.4453125,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -9.906640625,
+              "selection_score": -7.834179687499999
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Ponadto projekt precyzuje",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Ponadto projekt precyzuje przesłanki przystąpienia przez przedstawicieli.",
+            "mean_logp": -2.4907735188802085,
+            "min_logp": -8.8125,
+            "worst_quarter_logp": -7.114583333333333,
+            "max_drop": 7.875,
+            "related_pairs": 0,
+            "old_score": -8.410565185546876,
+            "selection_score": -6.306398518880209
+          },
+          "candidates": [
+            {
+              "text": "Ponadto projekt precyzuje przeglądy pojazdów po przestarzałym.",
+              "mean_logp": -2.966539465862772,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -6.677083333333333,
+              "max_drop": 5.61962890625,
+              "related_pairs": 0,
+              "old_score": -7.990969804404438,
+              "selection_score": -6.443858801800271
+            },
+            {
+              "text": "Ponadto projekt precyzuje przesłanki przystąpienia przez przedstawicieli.",
+              "mean_logp": -2.4907735188802085,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -7.114583333333333,
+              "max_drop": 7.875,
+              "related_pairs": 0,
+              "old_score": -8.410565185546876,
+              "selection_score": -6.306398518880209
+            },
+            {
+              "text": "Ponadto projekt precyzuje procedury postępowania przy przeniesieniu.",
+              "mean_logp": -2.931279500325521,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -7.15625,
+              "max_drop": 7.8125,
+              "related_pairs": 0,
+              "old_score": -8.853154500325521,
+              "selection_score": -6.737529500325521
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Ponadto projekt precyzuje przesłanki przystąpienia przez przedstawicieli.",
+            "mean_logp": -2.4907735188802085,
+            "min_logp": -8.8125,
+            "worst_quarter_logp": -7.114583333333333,
+            "max_drop": 7.875,
+            "related_pairs": 0,
+            "old_score": -8.410565185546876,
+            "selection_score": -6.306398518880209
+          },
+          "candidates": [
+            {
+              "text": "Ponadto projekt precyzuje przebieg pojazdu.",
+              "mean_logp": -3.343017578125,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -7.28125,
+              "max_drop": 6.2041015625,
+              "related_pairs": 0,
+              "old_score": -8.844873046875,
+              "selection_score": -6.908007812499999
+            },
+            {
+              "text": "Ponadto projekt precyzuje przesłanki przystąpienia przez przedstawicieli.",
+              "mean_logp": -2.4907735188802085,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -7.114583333333333,
+              "max_drop": 7.875,
+              "related_pairs": 0,
+              "old_score": -8.410565185546876,
+              "selection_score": -6.306398518880209
+            },
+            {
+              "text": "Ponadto projekt precyzuje procedury postępowania przy przeniesieniu.",
+              "mean_logp": -2.931279500325521,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -7.15625,
+              "max_drop": 7.8125,
+              "related_pairs": 0,
+              "old_score": -8.853154500325521,
+              "selection_score": -6.737529500325521
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Po popełnieniu przestępstwa",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Po popełnieniu przestępstwa prokuratura podejmuje postępowanie przygotowawcze.",
+            "mean_logp": -1.8638843354724703,
+            "min_logp": -7.84375,
+            "worst_quarter_logp": -5.2421875,
+            "max_drop": 5.055419921875,
+            "related_pairs": 0,
+            "old_score": -6.0016040620349695,
+            "selection_score": -4.91750982375372
+          },
+          "candidates": [
+            {
+              "text": "Po popełnieniu przestępstwa przestępca.",
+              "mean_logp": -2.430533854166667,
+              "min_logp": -9.1875,
+              "worst_quarter_logp": -7.0625,
+              "max_drop": 8.74609375,
+              "related_pairs": 1,
+              "old_score": -8.585611979166666,
+              "selection_score": -8.008072916666666
+            },
+            {
+              "text": "Po popełnieniu przestępstwa prokuratura podejmuje postępowanie przygotowawcze.",
+              "mean_logp": -1.8638843354724703,
+              "min_logp": -7.84375,
+              "worst_quarter_logp": -5.2421875,
+              "max_drop": 5.055419921875,
+              "related_pairs": 0,
+              "old_score": -6.0016040620349695,
+              "selection_score": -4.91750982375372
+            },
+            {
+              "text": "Po popełnieniu przestępstwa policjant powinien podać przebieg.",
+              "mean_logp": -2.52386474609375,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -6.48125,
+              "max_drop": 8.789306640625,
+              "related_pairs": 0,
+              "old_score": -8.401281738281249,
+              "selection_score": -6.4766357421875
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Po popełnieniu przestępstwa prokuratura podejmuje postępowanie przygotowawcze.",
+            "mean_logp": -1.8638843354724703,
+            "min_logp": -7.84375,
+            "worst_quarter_logp": -5.2421875,
+            "max_drop": 5.055419921875,
+            "related_pairs": 0,
+            "old_score": -6.0016040620349695,
+            "selection_score": -4.91750982375372
+          },
+          "candidates": [
+            {
+              "text": "Po popełnieniu przestępstwa przestępca powinien przyjąć pokutę.",
+              "mean_logp": -1.9184792258522727,
+              "min_logp": -7.84375,
+              "worst_quarter_logp": -5.354166666666667,
+              "max_drop": 4.586669921875,
+              "related_pairs": 1,
+              "old_score": -5.971563535748106,
+              "selection_score": -6.401792214133522
+            },
+            {
+              "text": "Po popełnieniu przestępstwa prokuratura podejmuje postępowanie przygotowawcze.",
+              "mean_logp": -1.8638843354724703,
+              "min_logp": -7.84375,
+              "worst_quarter_logp": -5.2421875,
+              "max_drop": 5.055419921875,
+              "related_pairs": 0,
+              "old_score": -6.0016040620349695,
+              "selection_score": -4.91750982375372
+            },
+            {
+              "text": "Po popełnieniu przestępstwa policjant powinien podać przebieg.",
+              "mean_logp": -2.52386474609375,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -6.48125,
+              "max_drop": 8.789306640625,
+              "related_pairs": 0,
+              "old_score": -8.401281738281249,
+              "selection_score": -6.4766357421875
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Panie pośle, proszę",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Panie pośle, proszę przestrzec przed pustymi przemowami.",
+            "mean_logp": -2.8746659128289473,
+            "min_logp": -6.125,
+            "worst_quarter_logp": -5.29375,
+            "max_drop": 4.4140625,
+            "related_pairs": 0,
+            "old_score": -6.845759662828947,
+            "selection_score": -5.230525287828947
+          },
+          "candidates": [
+            {
+              "text": "Panie pośle, proszę powiedzieć pani posłankom.",
+              "mean_logp": -2.8131821576286766,
+              "min_logp": -6.25,
+              "worst_quarter_logp": -5.625,
+              "max_drop": 6.189453125,
+              "related_pairs": 0,
+              "old_score": -7.482518095128676,
+              "selection_score": -5.479100126378676
+            },
+            {
+              "text": "Panie pośle, proszę powołać panu parlamentarzystów.",
+              "mean_logp": -3.070220947265625,
+              "min_logp": -6.375,
+              "worst_quarter_logp": -5.953125,
+              "max_drop": 6.03515625,
+              "related_pairs": 0,
+              "old_score": -7.857330322265625,
+              "selection_score": -5.756744384765624
+            },
+            {
+              "text": "Panie pośle, proszę przestrzec przed pustymi przemowami.",
+              "mean_logp": -2.8746659128289473,
+              "min_logp": -6.125,
+              "worst_quarter_logp": -5.29375,
+              "max_drop": 4.4140625,
+              "related_pairs": 0,
+              "old_score": -6.845759662828947,
+              "selection_score": -5.230525287828947
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Panie pośle, proszę przestrzec przed pustymi przemowami.",
+            "mean_logp": -2.8746659128289473,
+            "min_logp": -6.125,
+            "worst_quarter_logp": -5.29375,
+            "max_drop": 4.4140625,
+            "related_pairs": 0,
+            "old_score": -6.845759662828947,
+            "selection_score": -5.230525287828947
+          },
+          "candidates": [
+            {
+              "text": "Panie pośle, proszę powiedzieć pani posłankom.",
+              "mean_logp": -2.8131821576286766,
+              "min_logp": -6.25,
+              "worst_quarter_logp": -5.625,
+              "max_drop": 6.189453125,
+              "related_pairs": 0,
+              "old_score": -7.482518095128676,
+              "selection_score": -5.479100126378676
+            },
+            {
+              "text": "Panie pośle, proszę powołać panu parlamentarzystów.",
+              "mean_logp": -3.070220947265625,
+              "min_logp": -6.375,
+              "worst_quarter_logp": -5.953125,
+              "max_drop": 6.03515625,
+              "related_pairs": 0,
+              "old_score": -7.857330322265625,
+              "selection_score": -5.756744384765624
+            },
+            {
+              "text": "Panie pośle, proszę przestrzec przed pustymi przemowami.",
+              "mean_logp": -2.8746659128289473,
+              "min_logp": -6.125,
+              "worst_quarter_logp": -5.29375,
+              "max_drop": 4.4140625,
+              "related_pairs": 0,
+              "old_score": -6.845759662828947,
+              "selection_score": -5.230525287828947
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Proszę pana posła",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Proszę pana posła pozwólcie prezydentowi poprowadzić postępowanie.",
+            "mean_logp": -2.8858511788504466,
+            "min_logp": -8.125,
+            "worst_quarter_logp": -6.833333333333333,
+            "max_drop": 7.30078125,
+            "related_pairs": 0,
+            "old_score": -8.492752220517113,
+            "selection_score": -6.3747183663504465
+          },
+          "candidates": [
+            {
+              "text": "Proszę pana posła przerwę prowadzę panu poseł.",
+              "mean_logp": -3.5923919677734375,
+              "min_logp": -9.1875,
+              "worst_quarter_logp": -7.3671875,
+              "max_drop": 8.751953125,
+              "related_pairs": 0,
+              "old_score": -9.901571655273438,
+              "selection_score": -7.670809936523437
+            },
+            {
+              "text": "Proszę pana posła pozwólcie prezydentowi poprowadzić postępowanie.",
+              "mean_logp": -2.8858511788504466,
+              "min_logp": -8.125,
+              "worst_quarter_logp": -6.833333333333333,
+              "max_drop": 7.30078125,
+              "related_pairs": 0,
+              "old_score": -8.492752220517113,
+              "selection_score": -6.3747183663504465
+            },
+            {
+              "text": "Proszę pana posła przewodniczącego.",
+              "mean_logp": -3.0823974609375,
+              "min_logp": -9.4375,
+              "worst_quarter_logp": -7.40625,
+              "max_drop": 9.001953125,
+              "related_pairs": 0,
+              "old_score": -9.4861083984375,
+              "selection_score": -7.285815429687499
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Proszę pana posła pozwólcie państwo poprowadzić postępowanie.",
+            "mean_logp": -2.9291976928710937,
+            "min_logp": -7.34375,
+            "worst_quarter_logp": -6.5375,
+            "max_drop": 6.908203125,
+            "related_pairs": 0,
+            "old_score": -8.270408630371094,
+            "selection_score": -6.085740661621094
+          },
+          "candidates": [
+            {
+              "text": "Proszę pana posła przerwę prowadzę panu poseł.",
+              "mean_logp": -3.5923919677734375,
+              "min_logp": -9.1875,
+              "worst_quarter_logp": -7.3671875,
+              "max_drop": 8.751953125,
+              "related_pairs": 0,
+              "old_score": -9.901571655273438,
+              "selection_score": -7.670809936523437
+            },
+            {
+              "text": "Proszę pana posła pozwólcie państwo poprowadzić postępowanie.",
+              "mean_logp": -2.9291976928710937,
+              "min_logp": -7.34375,
+              "worst_quarter_logp": -6.5375,
+              "max_drop": 6.908203125,
+              "related_pairs": 0,
+              "old_score": -8.270408630371094,
+              "selection_score": -6.085740661621094
+            },
+            {
+              "text": "Proszę pana posła przewodniczącego.",
+              "mean_logp": -3.0823974609375,
+              "min_logp": -9.4375,
+              "worst_quarter_logp": -7.40625,
+              "max_drop": 9.001953125,
+              "related_pairs": 0,
+              "old_score": -9.4861083984375,
+              "selection_score": -7.285815429687499
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Pani poseł, proszę",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Pani poseł, proszę pamiętać przed pierwszą panią.",
+            "mean_logp": -3.5065592447916667,
+            "min_logp": -7.71875,
+            "worst_quarter_logp": -6.8359375,
+            "max_drop": 7.351806640625,
+            "related_pairs": 0,
+            "old_score": -9.130069986979167,
+            "selection_score": -6.860892740885417
+          },
+          "candidates": [
+            {
+              "text": "Pani poseł, proszę przysłuchiwań przedstawicieli posłów.",
+              "mean_logp": -2.9579322451636907,
+              "min_logp": -10.875,
+              "worst_quarter_logp": -6.723958333333333,
+              "max_drop": 10.8594970703125,
+              "related_pairs": 0,
+              "old_score": -9.577760532924108,
+              "selection_score": -7.943106805710565
+            },
+            {
+              "text": "Pani poseł, proszę pamiętać.",
+              "mean_logp": -3.6875813802083335,
+              "min_logp": -7.375,
+              "worst_quarter_logp": -6.458333333333333,
+              "max_drop": 7.351806640625,
+              "related_pairs": 0,
+              "old_score": -9.1222900390625,
+              "selection_score": -6.921602376302083
+            },
+            {
+              "text": "Pani poseł, proszę pamiętać przed pierwszą panią.",
+              "mean_logp": -3.5065592447916667,
+              "min_logp": -7.71875,
+              "worst_quarter_logp": -6.8359375,
+              "max_drop": 7.351806640625,
+              "related_pairs": 0,
+              "old_score": -9.130069986979167,
+              "selection_score": -6.860892740885417
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Pani poseł, proszę pamiętać przed pierwszą panią.",
+            "mean_logp": -3.5065592447916667,
+            "min_logp": -7.71875,
+            "worst_quarter_logp": -6.8359375,
+            "max_drop": 7.351806640625,
+            "related_pairs": 0,
+            "old_score": -9.130069986979167,
+            "selection_score": -6.860892740885417
+          },
+          "candidates": [
+            {
+              "text": "Pani poseł, proszę przysłuchiwań przedstawicieli posłów.",
+              "mean_logp": -2.9579322451636907,
+              "min_logp": -10.875,
+              "worst_quarter_logp": -6.723958333333333,
+              "max_drop": 10.8594970703125,
+              "related_pairs": 0,
+              "old_score": -9.577760532924108,
+              "selection_score": -7.943106805710565
+            },
+            {
+              "text": "Pani poseł, proszę pamiętać.",
+              "mean_logp": -3.6875813802083335,
+              "min_logp": -7.375,
+              "worst_quarter_logp": -6.458333333333333,
+              "max_drop": 7.351806640625,
+              "related_pairs": 0,
+              "old_score": -9.1222900390625,
+              "selection_score": -6.921602376302083
+            },
+            {
+              "text": "Pani poseł, proszę pamiętać przed pierwszą panią.",
+              "mean_logp": -3.5065592447916667,
+              "min_logp": -7.71875,
+              "worst_quarter_logp": -6.8359375,
+              "max_drop": 7.351806640625,
+              "related_pairs": 0,
+              "old_score": -9.130069986979167,
+              "selection_score": -6.860892740885417
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Wózek widłowy warszawa",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Wózek widłowy warszawa w.",
+            "mean_logp": -2.8039106889204546,
+            "min_logp": -7.1875,
+            "worst_quarter_logp": -6.708333333333333,
+            "max_drop": 7.1719970703125,
+            "related_pairs": 0,
+            "old_score": -8.30967647668087,
+            "selection_score": -5.94533524946733
+          },
+          "candidates": [
+            {
+              "text": "Wózek widłowy warszawa w.",
+              "mean_logp": -2.8039106889204546,
+              "min_logp": -7.1875,
+              "worst_quarter_logp": -6.708333333333333,
+              "max_drop": 7.1719970703125,
+              "related_pairs": 0,
+              "old_score": -8.30967647668087,
+              "selection_score": -5.94533524946733
+            },
+            {
+              "text": "Wózek widłowy warszawa warszawskich.",
+              "mean_logp": -2.6466064453125,
+              "min_logp": -7.1875,
+              "worst_quarter_logp": -5.9375,
+              "max_drop": 7.1719970703125,
+              "related_pairs": 1,
+              "old_score": -7.766955566406249,
+              "selection_score": -7.288031005859375
+            },
+            {
+              "text": "Wózek widłowy warszawa warszawska wózkami.",
+              "mean_logp": -2.3201904296875,
+              "min_logp": -7.1875,
+              "worst_quarter_logp": -5.28125,
+              "max_drop": 7.1719970703125,
+              "related_pairs": 1,
+              "old_score": -7.112414550781249,
+              "selection_score": -6.961614990234375
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Wózek widłowy warszawa w.",
+            "mean_logp": -2.8039106889204546,
+            "min_logp": -7.1875,
+            "worst_quarter_logp": -6.708333333333333,
+            "max_drop": 7.1719970703125,
+            "related_pairs": 0,
+            "old_score": -8.30967647668087,
+            "selection_score": -5.94533524946733
+          },
+          "candidates": [
+            {
+              "text": "Wózek widłowy warszawa w.",
+              "mean_logp": -2.8039106889204546,
+              "min_logp": -7.1875,
+              "worst_quarter_logp": -6.708333333333333,
+              "max_drop": 7.1719970703125,
+              "related_pairs": 0,
+              "old_score": -8.30967647668087,
+              "selection_score": -5.94533524946733
+            },
+            {
+              "text": "Wózek widłowy warszawa warszawski.",
+              "mean_logp": -2.3776332310267856,
+              "min_logp": -7.1875,
+              "worst_quarter_logp": -5.78125,
+              "max_drop": 7.1719970703125,
+              "related_pairs": 1,
+              "old_score": -7.419857352120536,
+              "selection_score": -7.019057791573661
+            },
+            {
+              "text": "Wózek widłowy warszawa warszawska wózkami.",
+              "mean_logp": -2.3201904296875,
+              "min_logp": -7.1875,
+              "worst_quarter_logp": -5.28125,
+              "max_drop": 7.1719970703125,
+              "related_pairs": 1,
+              "old_score": -7.112414550781249,
+              "selection_score": -6.961614990234375
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "W wyniku wykonania",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "W wyniku wykonania wstępnych wykopów wykryliśmy wypełniacze.",
+            "mean_logp": -3.376318359375,
+            "min_logp": -7.53125,
+            "worst_quarter_logp": -6.10625,
+            "max_drop": 4.78125,
+            "related_pairs": 0,
+            "old_score": -7.863818359375,
+            "selection_score": -6.279443359375
+          },
+          "candidates": [
+            {
+              "text": "W wyniku wykonania wstępnych wykopów wykryliśmy wypełniacze.",
+              "mean_logp": -3.376318359375,
+              "min_logp": -7.53125,
+              "worst_quarter_logp": -6.10625,
+              "max_drop": 4.78125,
+              "related_pairs": 0,
+              "old_score": -7.863818359375,
+              "selection_score": -6.279443359375
+            },
+            {
+              "text": "W wyniku wykonania wyjaśnień wnioskodawcy.",
+              "mean_logp": -2.8332672119140625,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -6.5390625,
+              "max_drop": 7.765625,
+              "related_pairs": 0,
+              "old_score": -8.432485961914063,
+              "selection_score": -6.632485961914062
+            },
+            {
+              "text": "W wyniku wykonania wymaganych wniosków.",
+              "mean_logp": -3.1640625,
+              "min_logp": -8.1875,
+              "worst_quarter_logp": -6.015625,
+              "max_drop": 8.0029296875,
+              "related_pairs": 0,
+              "old_score": -8.57275390625,
+              "selection_score": -6.7801269531249995
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "W wyniku wykonania wyjaśnień wnioskodawcy.",
+            "mean_logp": -2.8332672119140625,
+            "min_logp": -8.8125,
+            "worst_quarter_logp": -6.5390625,
+            "max_drop": 7.765625,
+            "related_pairs": 0,
+            "old_score": -8.432485961914063,
+            "selection_score": -6.632485961914062
+          },
+          "candidates": [
+            {
+              "text": "W wyniku wykonania wstępnych wykopów.",
+              "mean_logp": -3.3363131009615383,
+              "min_logp": -8.125,
+              "worst_quarter_logp": -6.234375,
+              "max_drop": 7.966796875,
+              "related_pairs": 0,
+              "old_score": -8.843539663461538,
+              "selection_score": -6.925082632211538
+            },
+            {
+              "text": "W wyniku wykonania wyjaśnień wnioskodawcy.",
+              "mean_logp": -2.8332672119140625,
+              "min_logp": -8.8125,
+              "worst_quarter_logp": -6.5390625,
+              "max_drop": 7.765625,
+              "related_pairs": 0,
+              "old_score": -8.432485961914063,
+              "selection_score": -6.632485961914062
+            },
+            {
+              "text": "W wyniku wykonania wymaganych wniosków.",
+              "mean_logp": -3.1640625,
+              "min_logp": -8.1875,
+              "worst_quarter_logp": -6.015625,
+              "max_drop": 8.0029296875,
+              "related_pairs": 0,
+              "old_score": -8.57275390625,
+              "selection_score": -6.7801269531249995
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

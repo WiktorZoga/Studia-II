@@ -104,6 +104,15 @@ class TaskFiveTests(unittest.TestCase):
         self.assertEqual(result[0, 2].item(), 2.)
         self.assertTrue(torch.isneginf(result[0, 3]))
 
+    def test_finished_word_keeps_valid_distribution_if_generation_continues(self):
+        processor = WordConstraint({1: {0: {}}}, 1, 0, [0, 2])
+        logits = torch.tensor([[0., 1., 2.]])
+        for tail in ([1, 0], [1, 0, 0]):
+            filtered = processor(torch.tensor([[9, *tail]]), logits)
+            probabilities = torch.softmax(filtered, dim=-1)
+            self.assertTrue(torch.isfinite(probabilities).all())
+            self.assertEqual(probabilities.tolist(), [[1.0, 0.0, 0.0]])
+
     def test_top_k_and_top_p_truncate_constrained_distribution(self):
         constrained = WordConstraint({1: {}, 2: {}, 3: {}}, 1, 0, [0])
         ids = torch.tensor([[9]])

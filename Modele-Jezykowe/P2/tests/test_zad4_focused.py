@@ -3,7 +3,7 @@ import unittest
 from types import SimpleNamespace
 
 from common import Model
-from zad4 import parse_variants, solve
+from zad4 import EXAMPLE, parse_variants, solve
 
 
 class Scorer:
@@ -11,7 +11,8 @@ class Scorer:
         self.scores = scores
         self.calls = []
 
-    def score_texts(self, texts):
+    def score_texts(self, texts, *, normalize):
+        assert normalize
         self.calls.append(texts)
         return [self.scores[text] for text in texts]
 
@@ -45,6 +46,15 @@ class TaskFourTests(unittest.TestCase):
         self.assertEqual(solve(groups, greedy, 1), ['a', 'x'])
         self.assertEqual(solve(groups, beam, 2), ['b', 'x'])
         self.assertEqual(beam.calls[1], ['a x', 'b x'])
+
+    def test_pdf_multiword_group_and_permuted_alternatives(self):
+        group = ['wartościach własnych', 'owłosionych']
+        self.assertEqual(parse_variants(EXAMPLE)[4], group)
+        self.assertEqual(len(parse_variants(EXAMPLE)), 6)
+        for text in ('wartościach własnych|owłosionych',
+                     '"owłosionych|wartościach własnych"'):
+            scores = {'wartościach własnych': -1, 'owłosionych': -2}
+            self.assertEqual(solve(parse_variants(text), Scorer(scores), 2), group[:1])
 
     def test_order_and_ties_do_not_depend_on_first_alternative(self):
         scores = {'a': -1, 'b': -1, 'a x': -3, 'b x': -2}

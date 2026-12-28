@@ -6,6 +6,7 @@ from pathlib import Path
 import urllib.request
 
 FILES = {
+    "plwiktionary_for_riddles.txt": "1YmjbU7gJSt65Unm_V-svuAaVMG2nR1uH",
     "zagadki_do_testow_clean.txt": "18wrF9VyESTvIT9Z_TqUd_2wV4lP2As3t",
     "plwiktionary_definitions_clean.txt": "1dCYKzdg6TihyckNM9Zxr1g9lWT1BzDXI",
     "superbazy_clean.txt": "1q6Ki5Y66gugM30oFcCtJj7ocMJymskSk",

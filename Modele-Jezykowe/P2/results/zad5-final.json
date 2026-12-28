@@ -1,0 +1,292 @@
+{
+  "model": {
+    "name": "eryk-mazus/polka-1.1b",
+    "device": "mps"
+  },
+  "samples": 3,
+  "new_words": 4,
+  "seed": 42,
+  "prefixes_file": "prefiksy.txt",
+  "prefixes_sha256": "e1caf216df2fee3a8eba53d72437536a7599c427c72f212f18e53888a6670aa6",
+  "results": [
+    {
+      "prefix": "Proszę pana posła",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Proszę pana posła pozwoli panu powiedzieć prościej.",
+            "mean_logp": -2.824820267526727,
+            "min_logp": -7.34375,
+            "worst_quarter_logp": -6.3375,
+            "max_drop": 6.908203125,
+            "related_pairs": 0,
+            "old_score": -8.066031205026727,
+            "selection_score": -5.981363236276727
+          },
+          "candidates": [
+            {
+              "text": "Proszę pana posła panafrykański pisarz przebiegły.",
+              "mean_logp": -4.389131433823529,
+              "min_logp": -15.1875,
+              "worst_quarter_logp": -8.46875,
+              "max_drop": 14.814453125,
+              "related_pairs": 0,
+              "old_score": -13.067842371323529,
+              "selection_score": -11.47692440257353
+            },
+            {
+              "text": "Proszę pana posła pewien problem pojawił.",
+              "mean_logp": -3.816142742450421,
+              "min_logp": -9.5,
+              "worst_quarter_logp": -7.1015625,
+              "max_drop": 9.11328125,
+              "related_pairs": 0,
+              "old_score": -10.10090836745042,
+              "selection_score": -8.05813492995042
+            },
+            {
+              "text": "Proszę pana posła pozwoli panu powiedzieć prościej.",
+              "mean_logp": -2.824820267526727,
+              "min_logp": -7.34375,
+              "worst_quarter_logp": -6.3375,
+              "max_drop": 6.908203125,
+              "related_pairs": 0,
+              "old_score": -8.066031205026727,
+              "selection_score": -5.981363236276727
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Proszę pana posła pozwoli panu powiedzieć.",
+            "mean_logp": -2.8306241035461426,
+            "min_logp": -7.34375,
+            "worst_quarter_logp": -6.546875,
+            "max_drop": 6.95703125,
+            "related_pairs": 0,
+            "old_score": -8.191170978546143,
+            "selection_score": -5.994491291046143
+          },
+          "candidates": [
+            {
+              "text": "Proszę pana posła panafrykański pisarz przebiegły.",
+              "mean_logp": -4.389131433823529,
+              "min_logp": -15.1875,
+              "worst_quarter_logp": -8.46875,
+              "max_drop": 14.814453125,
+              "related_pairs": 0,
+              "old_score": -13.067842371323529,
+              "selection_score": -11.47692440257353
+            },
+            {
+              "text": "Proszę pana posła pewien problem pojawił.",
+              "mean_logp": -3.816142742450421,
+              "min_logp": -9.5,
+              "worst_quarter_logp": -7.1015625,
+              "max_drop": 9.11328125,
+              "related_pairs": 0,
+              "old_score": -10.10090836745042,
+              "selection_score": -8.05813492995042
+            },
+            {
+              "text": "Proszę pana posła pozwoli panu powiedzieć.",
+              "mean_logp": -2.8306241035461426,
+              "min_logp": -7.34375,
+              "worst_quarter_logp": -6.546875,
+              "max_drop": 6.95703125,
+              "related_pairs": 0,
+              "old_score": -8.191170978546143,
+              "selection_score": -5.994491291046143
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Pan poseł Piotr",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Pan poseł Piotr przyszedł po pieniądze.",
+            "mean_logp": -3.1079232352120534,
+            "min_logp": -10.875,
+            "worst_quarter_logp": -7.76171875,
+            "max_drop": 8.359375,
+            "related_pairs": 0,
+            "old_score": -9.496595110212054,
+            "selection_score": -7.718079485212053
+          },
+          "candidates": [
+            {
+              "text": "Pan poseł Piotr przyszedł po pieniądze.",
+              "mean_logp": -3.1079232352120534,
+              "min_logp": -10.875,
+              "worst_quarter_logp": -7.76171875,
+              "max_drop": 8.359375,
+              "related_pairs": 0,
+              "old_score": -9.496595110212054,
+              "selection_score": -7.718079485212053
+            },
+            {
+              "text": "Pan poseł Piotr poskarży prezydenta.",
+              "mean_logp": -4.376604715983073,
+              "min_logp": -11.25,
+              "worst_quarter_logp": -10.354166666666666,
+              "max_drop": 10.447265625,
+              "related_pairs": 0,
+              "old_score": -12.687867736816406,
+              "selection_score": -9.431194559733072
+            },
+            {
+              "text": "Pan poseł Piotr prokuratorem.",
+              "mean_logp": -4.16248779296875,
+              "min_logp": -12.25,
+              "worst_quarter_logp": -9.645833333333334,
+              "max_drop": 9.734375,
+              "related_pairs": 0,
+              "old_score": -11.905716959635416,
+              "selection_score": -9.460144042968748
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Pan poseł Piotr przyszedł po pieniądze.",
+            "mean_logp": -3.1079232352120534,
+            "min_logp": -10.875,
+            "worst_quarter_logp": -7.76171875,
+            "max_drop": 8.359375,
+            "related_pairs": 0,
+            "old_score": -9.496595110212054,
+            "selection_score": -7.718079485212053
+          },
+          "candidates": [
+            {
+              "text": "Pan poseł Piotr przyszedł po pieniądze.",
+              "mean_logp": -3.1079232352120534,
+              "min_logp": -10.875,
+              "worst_quarter_logp": -7.76171875,
+              "max_drop": 8.359375,
+              "related_pairs": 0,
+              "old_score": -9.496595110212054,
+              "selection_score": -7.718079485212053
+            },
+            {
+              "text": "Pan poseł Piotr poskarży prezydenta.",
+              "mean_logp": -4.376604715983073,
+              "min_logp": -11.25,
+              "worst_quarter_logp": -10.354166666666666,
+              "max_drop": 10.447265625,
+              "related_pairs": 0,
+              "old_score": -12.687867736816406,
+              "selection_score": -9.431194559733072
+            },
+            {
+              "text": "Pan poseł Piotr próbuje przejąć prezydentową posadę.",
+              "mean_logp": -3.1436699761284723,
+              "min_logp": -12.4375,
+              "worst_quarter_logp": -7.653125,
+              "max_drop": 9.90625,
+              "related_pairs": 0,
+              "old_score": -9.942107476128474,
+              "selection_score": -8.532732476128471
+            }
+          ]
+        }
+      }
+    },
+    {
+      "prefix": "Postulaty potanienia polskiego",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Postulaty potanienia polskiego państwa podczas pierwszego posiedzenia.",
+            "mean_logp": -3.660070531508502,
+            "min_logp": -9.8125,
+            "worst_quarter_logp": -7.65625,
+            "max_drop": 8.89453125,
+            "related_pairs": 0,
+            "old_score": -10.156554906508502,
+            "selection_score": -7.978625219008501
+          },
+          "candidates": [
+            {
+              "text": "Postulaty potanienia polskiego państwa podczas pierwszego posiedzenia.",
+              "mean_logp": -3.660070531508502,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.65625,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -10.156554906508502,
+              "selection_score": -7.978625219008501
+            },
+            {
+              "text": "Postulaty potanienia polskiego państwa.",
+              "mean_logp": -3.984619140625,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.979166666666667,
+              "max_drop": 8.86328125,
+              "related_pairs": 0,
+              "old_score": -10.633186848958333,
+              "selection_score": -8.298486328125
+            },
+            {
+              "text": "Postulaty potanienia polskiego państwa po październikowej polityce.",
+              "mean_logp": -3.855425666360294,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.33125,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -10.189410041360293,
+              "selection_score": -8.173980353860294
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Postulaty potanienia polskiego państwa przeciwko planom przekształcenia.",
+            "mean_logp": -3.573656463623047,
+            "min_logp": -9.8125,
+            "worst_quarter_logp": -8.15625,
+            "max_drop": 9.140625,
+            "related_pairs": 0,
+            "old_score": -10.393968963623047,
+            "selection_score": -7.929125213623046
+          },
+          "candidates": [
+            {
+              "text": "Postulaty potanienia polskiego państwa podczas pierwszego posiedzenia.",
+              "mean_logp": -3.660070531508502,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.65625,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -10.156554906508502,
+              "selection_score": -7.978625219008501
+            },
+            {
+              "text": "Postulaty potanienia polskiego państwa przeciwko planom przekształcenia.",
+              "mean_logp": -3.573656463623047,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -8.15625,
+              "max_drop": 9.140625,
+              "related_pairs": 0,
+              "old_score": -10.393968963623047,
+              "selection_score": -7.929125213623046
+            },
+            {
+              "text": "Postulaty potanienia polskiego państwa po październikowej polityce.",
+              "mean_logp": -3.855425666360294,
+              "min_logp": -9.8125,
+              "worst_quarter_logp": -7.33125,
+              "max_drop": 8.89453125,
+              "related_pairs": 0,
+              "old_score": -10.189410041360293,
+              "selection_score": -8.173980353860294
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

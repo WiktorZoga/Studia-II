@@ -1,0 +1,26 @@
+{
+  "model": {
+    "name": "eryk-mazus/polka-1.1b",
+    "device": "mps"
+  },
+  "beam_width": 8,
+  "score": "mean_token_logp",
+  "samples": [
+    {
+      "input": "wprost|wyprosty|wyprostu|wyprost uwielbiała|wielbił|wielbiła|uwielbił|wielbiło|uwielbiał|uwielbiało|uwielbiały słuchać|osłuchać|słychać|usłuchać o|i|e|a|ó|ę|y|ą|u wartościach własnych|owłosionych macierzy|mocarz|macierzą|macierze|mocarza|mocarze|mocarzy|macierz",
+      "reference": "wprost uwielbiała słuchać o wartościach własnych macierzy",
+      "greedy": {
+        "prediction": "wyprostu uwielbiała słuchać o wartościach własnych macierzy",
+        "correct_positions": 5,
+        "n": 6,
+        "exact_match": false
+      },
+      "beam": {
+        "prediction": "wprost uwielbiała słuchać o wartościach własnych macierzy",
+        "correct_positions": 6,
+        "n": 6,
+        "exact_match": true
+      }
+    }
+  ]
+}

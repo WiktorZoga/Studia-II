@@ -1,0 +1,104 @@
+Zadanie 5 — wyniki dla 10 losowych prefiksów
+Źródło: prefiksy.txt; seed: 42; wariantów na metodę: 3
+Ocena: wyższa wartość oznacza wynik wybrany przez kryterium programu.
+
+1. Prefiks: Proszę pana posła
+  top-k:
+    1. Proszę pana posła po polsku.  (ocena: -7.245) [WYBRANY]
+    2. Proszę pana posła przedstawiać prace posłów.  (ocena: -7.378)
+    3. Proszę pana posła panafrykański premier powiedział prawdę.  (ocena: -11.414)
+  top-p:
+    1. Proszę pana posła po polsku.  (ocena: -7.245) [WYBRANY]
+    2. Proszę pana posła przedstawić plan pracy poselskiej.  (ocena: -7.310)
+    3. Proszę pana posła panafrykański premier powiedział prawdę.  (ocena: -11.414)
+
+2. Prefiks: Pan poseł Piotr
+  top-k:
+    1. Pan poseł Piotr prawa potrafi przetrzymać.  (ocena: -8.384) [WYBRANY]
+    2. Pan poseł Piotr pieprzy po pubie.  (ocena: -9.223)
+    3. Pan poseł Piotr portal ptasia policja podaje.  (ocena: -10.035)
+  top-p:
+    1. Pan poseł Piotr prawi prawdę polityczną.  (ocena: -8.346) [WYBRANY]
+    2. Pan poseł Piotr pieprzy po polsku.  (ocena: -8.791)
+    3. Pan poseł Piotr przez przypadek przegrał proces.  (ocena: -8.892)
+
+3. Prefiks: Postulaty potanienia polskiego
+  top-k:
+    1. Postulaty potanienia polskiego podatku przymusowego.  (ocena: -8.043)
+    2. Postulaty potanienia polskiego podatku paliwowego.  (ocena: -8.020)
+    3. Postulaty potanienia polskiego płacenia podatków.  (ocena: -7.834) [WYBRANY]
+  top-p:
+    1. Postulaty potanienia polskiego podatku przyniosą pożądane poprawki.  (ocena: -7.808) [WYBRANY]
+    2. Postulaty potanienia polskiego podatku paliwowego.  (ocena: -8.020)
+    3. Postulaty potanienia polskiego płacenia podatków.  (ocena: -7.834)
+
+4. Prefiks: Ponadto projekt precyzuje
+  top-k:
+    1. Ponadto projekt precyzuje przeglądy pojazdów po przestarzałym.  (ocena: -6.444)
+    2. Ponadto projekt precyzuje przesłanki przystąpienia przez przedstawicieli.  (ocena: -6.306) [WYBRANY]
+    3. Ponadto projekt precyzuje procedury postępowania przy przeniesieniu.  (ocena: -6.738)
+  top-p:
+    1. Ponadto projekt precyzuje przebieg pojazdu.  (ocena: -6.908)
+    2. Ponadto projekt precyzuje przesłanki przystąpienia przez przedstawicieli.  (ocena: -6.306) [WYBRANY]
+    3. Ponadto projekt precyzuje procedury postępowania przy przeniesieniu.  (ocena: -6.738)
+
+5. Prefiks: Po popełnieniu przestępstwa
+  top-k:
+    1. Po popełnieniu przestępstwa przestępca.  (ocena: -8.008)
+    2. Po popełnieniu przestępstwa prokuratura podejmuje postępowanie przygotowawcze.  (ocena: -4.918) [WYBRANY]
+    3. Po popełnieniu przestępstwa policjant powinien podać przebieg.  (ocena: -6.477)
+  top-p:
+    1. Po popełnieniu przestępstwa przestępca powinien przyjąć pokutę.  (ocena: -6.402)
+    2. Po popełnieniu przestępstwa prokuratura podejmuje postępowanie przygotowawcze.  (ocena: -4.918) [WYBRANY]
+    3. Po popełnieniu przestępstwa policjant powinien podać przebieg.  (ocena: -6.477)
+
+6. Prefiks: Panie pośle, proszę
+  top-k:
+    1. Panie pośle, proszę powiedzieć pani posłankom.  (ocena: -5.479)
+    2. Panie pośle, proszę powołać panu parlamentarzystów.  (ocena: -5.757)
+    3. Panie pośle, proszę przestrzec przed pustymi przemowami.  (ocena: -5.231) [WYBRANY]
+  top-p:
+    1. Panie pośle, proszę powiedzieć pani posłankom.  (ocena: -5.479)
+    2. Panie pośle, proszę powołać panu parlamentarzystów.  (ocena: -5.757)
+    3. Panie pośle, proszę przestrzec przed pustymi przemowami.  (ocena: -5.231) [WYBRANY]
+
+7. Prefiks: Proszę pana posła
+  top-k:
+    1. Proszę pana posła przerwę prowadzę panu poseł.  (ocena: -7.671)
+    2. Proszę pana posła pozwólcie prezydentowi poprowadzić postępowanie.  (ocena: -6.375) [WYBRANY]
+    3. Proszę pana posła przewodniczącego.  (ocena: -7.286)
+  top-p:
+    1. Proszę pana posła przerwę prowadzę panu poseł.  (ocena: -7.671)
+    2. Proszę pana posła pozwólcie państwo poprowadzić postępowanie.  (ocena: -6.086) [WYBRANY]
+    3. Proszę pana posła przewodniczącego.  (ocena: -7.286)
+
+8. Prefiks: Pani poseł, proszę
+  top-k:
+    1. Pani poseł, proszę przysłuchiwań przedstawicieli posłów.  (ocena: -7.943)
+    2. Pani poseł, proszę pamiętać.  (ocena: -6.922)
+    3. Pani poseł, proszę pamiętać przed pierwszą panią.  (ocena: -6.861) [WYBRANY]
+  top-p:
+    1. Pani poseł, proszę przysłuchiwań przedstawicieli posłów.  (ocena: -7.943)
+    2. Pani poseł, proszę pamiętać.  (ocena: -6.922)
+    3. Pani poseł, proszę pamiętać przed pierwszą panią.  (ocena: -6.861) [WYBRANY]
+
+9. Prefiks: Wózek widłowy warszawa
+  top-k:
+    1. Wózek widłowy warszawa w.  (ocena: -5.945) [WYBRANY]
+    2. Wózek widłowy warszawa warszawskich.  (ocena: -7.288)
+    3. Wózek widłowy warszawa warszawska wózkami.  (ocena: -6.962)
+  top-p:
+    1. Wózek widłowy warszawa w.  (ocena: -5.945) [WYBRANY]
+    2. Wózek widłowy warszawa warszawski.  (ocena: -7.019)
+    3. Wózek widłowy warszawa warszawska wózkami.  (ocena: -6.962)
+
+10. Prefiks: W wyniku wykonania
+  top-k:
+    1. W wyniku wykonania wstępnych wykopów wykryliśmy wypełniacze.  (ocena: -6.279) [WYBRANY]
+    2. W wyniku wykonania wyjaśnień wnioskodawcy.  (ocena: -6.632)
+    3. W wyniku wykonania wymaganych wniosków.  (ocena: -6.780)
+  top-p:
+    1. W wyniku wykonania wstępnych wykopów.  (ocena: -6.925)
+    2. W wyniku wykonania wyjaśnień wnioskodawcy.  (ocena: -6.632) [WYBRANY]
+    3. W wyniku wykonania wymaganych wniosków.  (ocena: -6.780)
+

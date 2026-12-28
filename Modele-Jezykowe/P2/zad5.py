@@ -1,5 +1,5 @@
-"""Generowanie zdań na jedną literę za pomocą ograniczonego samplingu słów."""
 import argparse
+import hashlib
 import json
 import random
 import re
@@ -79,7 +79,6 @@ def boundary_tokens(tokenizer):
 
 
 class WordConstraint(LogitsProcessor):
-    """Replace the artificial word-end EOS with actual boundary probability mass."""
     def __init__(self, trie, start, eos, boundaries):
         self.trie, self.start, self.eos = trie, start, eos
         self.boundaries = boundaries
@@ -87,8 +86,13 @@ class WordConstraint(LogitsProcessor):
     def __call__(self, input_ids, scores):
         result = torch.full_like(scores, -float("inf"))
         for row, ids in enumerate(input_ids):
+            tail = ids[self.start:].tolist()
+            if self.eos in tail:
+                # generate() can call the processor again after a row has ended.
+                result[row, self.eos] = 0.0
+                continue
             node = self.trie
-            for token in ids[self.start:].tolist():
+            for token in tail:
                 node = node[token]
             for token in node:
                 if token == self.eos:
@@ -131,29 +135,22 @@ def sample_word(model, prompt, paths, used, top_k, top_p, seed, boundaries):
     return lookup[path]
 
 
-def related_pairs(words):
-    """A deliberately conservative heuristic, not a Polish stemmer."""
-    return sum(1 for i, word in enumerate(words) for previous in words[:i]
-               if word != previous and len(word) >= 6 and len(previous) >= 6
-               and word[:5] == previous[:5])
-
-
-def quality_score(logp, text=""):
-    """Score mean, the weakest token, sudden drops, and related word forms."""
+def quality_score(logp, previous_logp=None):
+    """Score continuation by mean log-probability minus its largest drop."""
     if not logp:
         raise ValueError("Brak prawdopodobieństw tokenów")
+
     mean = sum(logp) / len(logp)
-    worst = sum(sorted(logp)[:max(1, (len(logp) + 3) // 4)]) / max(1, (len(logp) + 3) // 4)
-    minimum = min(logp)
-    drop = max((max(0.0, a - b) for a, b in zip(logp, logp[1:])), default=0.0)
-    words = prefix_words(text)
-    repeats = len(words) - len(set(words))
-    related = related_pairs(words)
-    old_score = mean + 0.5 * worst - 0.3 * drop - 3 * repeats - max(0, len(words) - 12) * 0.2
-    score = mean + 0.35 * minimum - 0.15 * max(0, drop - 3) - 3 * repeats - 1.5 * related
-    return {"mean_logp": mean, "min_logp": minimum, "worst_quarter_logp": worst,
-            "max_drop": drop, "related_pairs": related, "old_score": old_score,
-            "selection_score": score}
+    sequence = logp if previous_logp is None else [previous_logp, *logp]
+    drop = max(
+        (max(0.0, a - b) for a, b in zip(sequence, sequence[1:])),
+        default=0.0,
+    )
+    return {
+        "mean_logp": mean,
+        "max_drop": drop,
+        "selection_score": mean - drop,
+    }
 
 
 def candidate_log_probs(model, prefix, texts):
@@ -193,7 +190,11 @@ def generate(model, prefix, paths, top_k, top_p, seed, boundaries):
             continue
         if not valid_sentence(text, prefix):
             raise ValueError("Nie udało się wygenerować poprawnego zdania z tego prefiksu")
-        choices.append({"text": text, **quality_score(logp, text)})
+        # The fixed prefix is excluded from the mean, but its last scored
+        # token is included when measuring the transition into the continuation.
+        boundary = len(logp) - len(continuation_logp)
+        previous_logp = logp[boundary - 1] if boundary > 0 else None
+        choices.append({"text": text, **quality_score(continuation_logp, previous_logp)})
     if not choices:
         raise ValueError("Brak poprawnej kontynuacji dla tego prefiksu")
     return max(choices, key=lambda candidate: candidate["selection_score"])
@@ -211,8 +212,8 @@ def main():
         parser.error("--limit i --samples muszą być dodatnie")
     if args.output.exists():
         raise FileExistsError(args.output)
-    prefixes = select_prefixes(args.prefixes.read_text(encoding="utf-8").splitlines(),
-                               args.limit, args.seed)
+    prefix_data = args.prefixes.read_bytes()
+    prefixes = select_prefixes(prefix_data.decode("utf-8").splitlines(), args.limit, args.seed)
     letters = {prefix_words(prefix)[0][0] for prefix in prefixes}
     all_words = {letter: set() for letter in letters}
     with WORDS.open(encoding="utf-8") as source:
@@ -242,7 +243,9 @@ def main():
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("x", encoding="utf-8") as output:
         json.dump({"model": model.info(), "samples": args.samples, "new_words": NEW_WORDS,
-                   "results": results}, output, ensure_ascii=False, indent=2)
+                   "seed": args.seed, "prefixes_file": args.prefixes.name,
+                   "prefixes_sha256": hashlib.sha256(prefix_data).hexdigest(),
+                   "results": results}, output, ensure_ascii=False, indent=2, allow_nan=False)
     print(f"Zapisano wyniki: {args.output}")
 
 

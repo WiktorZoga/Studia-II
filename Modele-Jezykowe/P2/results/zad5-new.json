@@ -1,0 +1,163 @@
+{
+  "model": {
+    "name": "eryk-mazus/polka-1.1b",
+    "device": "mps"
+  },
+  "samples": 6,
+  "new_words": 4,
+  "results": [
+    {
+      "prefix": "Proszę pana posła",
+      "methods": {
+        "top-k": {
+          "best": {
+            "text": "Proszę pana posła pozwoli panu powiedzieć prościej.",
+            "mean_logp": -2.824820267526727,
+            "min_logp": -7.34375,
+            "worst_quarter_logp": -6.3375,
+            "max_drop": 6.908203125,
+            "related_pairs": 0,
+            "old_score": -8.066031205026727,
+            "selection_score": -5.981363236276727
+          },
+          "candidates": [
+            {
+              "text": "Proszę pana posła panafrykański pisarz przebiegły.",
+              "mean_logp": -4.389131433823529,
+              "min_logp": -15.1875,
+              "worst_quarter_logp": -8.46875,
+              "max_drop": 14.814453125,
+              "related_pairs": 0,
+              "old_score": -13.067842371323529,
+              "selection_score": -11.47692440257353
+            },
+            {
+              "text": "Proszę pana posła pewien problem pojawił.",
+              "mean_logp": -3.816142742450421,
+              "min_logp": -9.5,
+              "worst_quarter_logp": -7.1015625,
+              "max_drop": 9.11328125,
+              "related_pairs": 0,
+              "old_score": -10.10090836745042,
+              "selection_score": -8.05813492995042
+            },
+            {
+              "text": "Proszę pana posła pozwoli panu powiedzieć prościej.",
+              "mean_logp": -2.824820267526727,
+              "min_logp": -7.34375,
+              "worst_quarter_logp": -6.3375,
+              "max_drop": 6.908203125,
+              "related_pairs": 0,
+              "old_score": -8.066031205026727,
+              "selection_score": -5.981363236276727
+            },
+            {
+              "text": "Proszę pana posła piotra.",
+              "mean_logp": -4.10869140625,
+              "min_logp": -9.375,
+              "worst_quarter_logp": -7.760416666666667,
+              "max_drop": 8.98828125,
+              "related_pairs": 0,
+              "old_score": -10.685384114583332,
+              "selection_score": -8.28818359375
+            },
+            {
+              "text": "Proszę pana posła prosto prowokować.",
+              "mean_logp": -3.7088341346153846,
+              "min_logp": -7.75,
+              "worst_quarter_logp": -6.6484375,
+              "max_drop": 7.36328125,
+              "related_pairs": 0,
+              "old_score": -9.242037259615385,
+              "selection_score": -7.075826322115384
+            },
+            {
+              "text": "Proszę pana posła przytoczył przypadek pewnej pani.",
+              "mean_logp": -3.151150173611111,
+              "min_logp": -8.5625,
+              "worst_quarter_logp": -6.59375,
+              "max_drop": 8.126953125,
+              "related_pairs": 0,
+              "old_score": -8.886111111111111,
+              "selection_score": -6.917068142361111
+            }
+          ]
+        },
+        "top-p": {
+          "best": {
+            "text": "Proszę pana posła pozwoli panu powiedzieć.",
+            "mean_logp": -2.8306241035461426,
+            "min_logp": -7.34375,
+            "worst_quarter_logp": -6.546875,
+            "max_drop": 6.95703125,
+            "related_pairs": 0,
+            "old_score": -8.191170978546143,
+            "selection_score": -5.994491291046143
+          },
+          "candidates": [
+            {
+              "text": "Proszę pana posła panafrykański pisarz przebiegły.",
+              "mean_logp": -4.389131433823529,
+              "min_logp": -15.1875,
+              "worst_quarter_logp": -8.46875,
+              "max_drop": 14.814453125,
+              "related_pairs": 0,
+              "old_score": -13.067842371323529,
+              "selection_score": -11.47692440257353
+            },
+            {
+              "text": "Proszę pana posła pewien problem pojawił.",
+              "mean_logp": -3.816142742450421,
+              "min_logp": -9.5,
+              "worst_quarter_logp": -7.1015625,
+              "max_drop": 9.11328125,
+              "related_pairs": 0,
+              "old_score": -10.10090836745042,
+              "selection_score": -8.05813492995042
+            },
+            {
+              "text": "Proszę pana posła pozwoli panu powiedzieć.",
+              "mean_logp": -2.8306241035461426,
+              "min_logp": -7.34375,
+              "worst_quarter_logp": -6.546875,
+              "max_drop": 6.95703125,
+              "related_pairs": 0,
+              "old_score": -8.191170978546143,
+              "selection_score": -5.994491291046143
+            },
+            {
+              "text": "Proszę pana posła piotra.",
+              "mean_logp": -4.10869140625,
+              "min_logp": -9.375,
+              "worst_quarter_logp": -7.760416666666667,
+              "max_drop": 8.98828125,
+              "related_pairs": 0,
+              "old_score": -10.685384114583332,
+              "selection_score": -8.28818359375
+            },
+            {
+              "text": "Proszę pana posła prosto prowokować.",
+              "mean_logp": -3.7088341346153846,
+              "min_logp": -7.75,
+              "worst_quarter_logp": -6.6484375,
+              "max_drop": 7.36328125,
+              "related_pairs": 0,
+              "old_score": -9.242037259615385,
+              "selection_score": -7.075826322115384
+            },
+            {
+              "text": "Proszę pana posła przytocz pan pewien przepis.",
+              "mean_logp": -4.154157366071429,
+              "min_logp": -8.5625,
+              "worst_quarter_logp": -6.9375,
+              "max_drop": 8.130859375,
+              "related_pairs": 0,
+              "old_score": -10.062165178571428,
+              "selection_score": -7.9206612723214285
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

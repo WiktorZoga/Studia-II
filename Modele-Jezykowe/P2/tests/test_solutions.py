@@ -1,4 +1,5 @@
 import json
+import math
 from pathlib import Path
 import tempfile
 from types import SimpleNamespace
@@ -6,12 +7,9 @@ import unittest
 
 import torch
 
-from common import Model, accuracy, load_riddles, save_result
-from zad1 import binomial_tail, make_data, make_prompt, sample_facts
-from zad2 import WordSampler
-from zad3 import BM25, hybrid_rank
-from zad4 import beam_search, parse_variants
-from zad5 import generate_candidate, quality_score, valid_sentence
+from common import Model, accuracy, generate_words, load_riddles, make_trie, read_definitions, save_result
+from zad1 import create_tests, p_value
+from zad3 import rank_candidates
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -27,6 +25,7 @@ class Batch(dict):
 
 class Tokenizer:
     eos_token_id = 0
+    bos_token_id = None
 
     def encode(self, text, add_special_tokens=False):
         return {"": [], "a": [1], "b": [2], "bc": [2, 3],
@@ -80,26 +79,19 @@ class SolutionsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             lm.score_continuations("a", ["bc"])
 
-    def test_arithmetic_keeps_historical_facts_and_prompts(self):
-        previous = json.loads((ROOT/"results/zad1-full.json").read_text())
-        demos, development, test = make_data()
-        self.assertFalse(set(demos) & {fact for group in test.values() for fact in group})
-        self.assertFalse({f for group in development.values() for f in group}
-                         & {f for group in test.values() for f in group})
-        for fact, row in zip(sample_facts(test, 128), previous["test"]["records"]):
-            self.assertEqual(fact, (row["fact"]["a"], row["fact"]["b"]))
-            self.assertEqual(make_prompt(demos, fact), row["prompt"])
-        self.assertAlmostEqual(binomial_tail(24, 128, 1/11),
-                               previous["test"]["summary"]["one_sided_exact_binomial_p"])
+    def test_arithmetic_examples_are_disjoint_and_options_are_valid(self):
+        for row in create_tests():
+            self.assertNotIn(row["task"], row["examples"])
+            self.assertEqual(len(set(row["options"])), 4)
+            self.assertIn(row["answer"], row["options"])
+        self.assertAlmostEqual(p_value(1, 2), 1 - .75**2)
 
-    def test_trie_short_word_and_excluded_branches(self):
-        sampler = WordSampler(fake_lm(), ["kot", "kotek", "pies"])
-        self.assertEqual(sampler.sample("prompt", n=9)["samples"], ["kot"]*9)
-        self.assertEqual(sampler.sample("prompt", n=1, exclude={"kot"})["samples"], ["kotek"])
-        self.assertEqual(sampler.sample("prompt", n=1, exclude={"kot", "kotek"})["samples"], ["pies"])
-        self.assertEqual(sampler.sample("prompt", n=1, exclude={"kotek"})["samples"], ["kot"])
-        with self.assertRaises(ValueError):
-            sampler.sample("prompt", exclude={"kot", "kotek", "pies"})
+    def test_trie_supports_short_word_and_its_longer_extension(self):
+        lm = fake_lm()
+        trie, paths = make_trie(lm.tokenizer, ["kot", "kotek", "pies"])
+        self.assertEqual(trie[1], {0: {}, 2: {0: {}}})
+        self.assertEqual(paths[(1, 2, 0)], "kotek")
+        self.assertEqual(generate_words(lm, "pytanie", trie, paths, beams=1), ["kot"])
 
     def test_riddle_split_matches_previous_evaluation(self):
         previous = json.loads((ROOT/"results/zad2-test200.json").read_text())
@@ -113,41 +105,27 @@ class SolutionsTests(unittest.TestCase):
         self.assertEqual(result["accuracy"], 1/3)
         self.assertEqual(result["mrr@20"], 0.5)
 
-    def test_definition_retrieval_and_hybrid(self):
-        index = BM25({"kot": ["mruczy zwierzę"], "pies": ["szczeka zwierzę"]})
-        self.assertEqual(index.rank("mruczy")[0][0], "kot")
-        self.assertEqual(index.rank("nieznane"), [("kot", 0), ("pies", 0)])
-        self.assertEqual(hybrid_rank([("kot", 10), ("pies", 5)], {"pies": 8}, 8), ["kot", "pies"])
+    def test_course_definition_parser_keeps_distinct_single_word_entries(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "definitions.txt"
+            path.write_text("Kot ;; { { zool } } zwierzę\nkot ;; zwierzę\npies ;; ssak\n",
+                            encoding="utf-8")
+            self.assertEqual(read_definitions(path), {"kot": ["zwierzę"], "pies": ["ssak"]})
 
-    def test_beam_beats_greedy_and_ignores_variant_order(self):
-        scores = {"a": -1, "b": -2, "a x": -20, "b x": -3}
-        model = SimpleNamespace(score_texts=lambda texts: [scores[text] for text in texts])
-        groups = parse_variants("b|a x")
-        self.assertEqual(beam_search(groups, model, 1)[0][0], ["a", "x"])
-        self.assertEqual(beam_search(groups, model, 2)[0][0], ["b", "x"])
-        self.assertEqual(beam_search(groups, model), beam_search(parse_variants("a|b x"), model))
+    def test_fusion_keeps_full_vocabulary_and_caps_output(self):
+        words = [f"term{i:03d}" for i in range(100)]
+        ranking, lexical = rank_candidates(words, list(range(100, 0, -1)), [words[-1]])
+        self.assertEqual(len(ranking), 20)
+        self.assertIn(words[-1], ranking)
+        self.assertNotIn(words[-1], lexical)
 
-    def test_sentence_rules_and_probability_drop_penalty(self):
-        self.assertTrue(valid_sentence("Życzliwy żeglarz żartuje."))
-        for text in ["Piekarz  piecze.", "Piekarz piekarz.", "Piekarz gotuje.", "Piekarz piecze"]:
-            self.assertFalse(valid_sentence(text))
-        self.assertLess(quality_score([-1, -10, -1])["selection_score"],
-                        quality_score([-4, -4, -4])["selection_score"])
-
-    def test_alliteration_reuses_sampler_and_scores_original_text(self):
-        calls = []
-
-        def sample(prompt, **kwargs):
-            calls.append(kwargs)
-            return {"samples": [["przed", "podaniem"][len(calls)-1]]}
-
-        lm = SimpleNamespace(score_continuations=lambda prompt, texts: [-1., -100.],
-                             token_log_probs=lambda prompt, suffix: [-2., -2., -2.])
-        result = generate_candidate(lm, SimpleNamespace(sample=sample), "Prawdziwy piekarz")
-        self.assertEqual(result["text"], "Prawdziwy piekarz przed podaniem.")
-        self.assertIn("przed", calls[1]["exclude"])
-        self.assertEqual(result["termination"], "model_period")
-        self.assertEqual(result["selection_score"], -2.5)
+    def test_bonus_for_zero_and_answer_below_rank_twenty(self):
+        summary = accuracy([{"answer": "a", "ranking": []},
+                            {"answer": "b", "ranking": ["x"] * 20 + ["b"]}])
+        self.assertEqual(summary["mrr@20"], 0)
+        self.assertEqual(summary["bonus"], 0)
+        self.assertEqual(accuracy([{"answer": "a", "ranking": ["a"]}])["bonus"],
+                         0.5 + math.log2(20))
 
     def test_saving_preserves_existing_results(self):
         with tempfile.TemporaryDirectory() as directory:

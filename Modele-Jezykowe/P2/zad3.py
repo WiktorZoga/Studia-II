@@ -1,49 +1,67 @@
-from sklearn.feature_extraction.text import TfidfVectorizer
-from common import (Model, accuracy, generate_words, load_riddles,
-                    make_trie, read_definitions, rerank_by_definition, save_result)
+"""Połącz generację z P2.2 z rankingiem wszystkich definicji według TF-IDF."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
 
-LIMIT = 200
-SHORTLIST = 64
-BEAMS = 8
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+from common import COURSE_DEFINITIONS, Model, accuracy, load_riddles, read_definitions, rerank_by_definition, save_result
+
+RESULTS = Path(__file__).parent / "results"
+
+
+def rank_candidates(words, similarities, generated):
+    """Zsumuj odwrotności przesuniętych rang, z równą wagą obu metod."""
+    lexical = sorted(zip(words, similarities), key=lambda pair: (-pair[1], pair[0]))
+    generation_rank = {word: i for i, word in enumerate(generated, 1)}
+    scores = {}
+    for i, (word, similarity) in enumerate(lexical, 1):
+        score = 1 / (20 + i) if similarity > 0 else 0
+        if word in generation_rank:
+            score += 1 / (20 + generation_rank[word])
+        scores[word] = score
+    return sorted(scores, key=lambda word: (-scores[word], word))[:20], [w for w, _ in lexical[:20]]
 
 
 def main():
-    definitions = read_definitions()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--task2-results", type=Path, default=RESULTS / "zad2-final.json")
+    parser.add_argument("--definitions", type=Path, default=COURSE_DEFINITIONS)
+    parser.add_argument("--output", type=Path, default=RESULTS / "zad3-final.json")
+    args = parser.parse_args()
+    if args.output.exists():
+        raise FileExistsError(args.output)
+    generation = json.loads(args.task2_results.read_text(encoding="utf-8"))
+    riddles = load_riddles(len(generation["rows"]))
+    if [(r["id"], r["query"]) for r in riddles] != [
+            (r["id"], r["query"]) for r in generation["rows"]]:
+        raise ValueError("Wyniki P2.2 nie odpowiadają temu podziałowi zagadek")
+    definitions = read_definitions(args.definitions)
     words = list(definitions)
     texts = [" ".join(definitions[word]) for word in words]
-
-    # Podobieństwo zagadki do definicji słownikowych.
     tfidf = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5))
     vectors = tfidf.fit_transform(texts)
-    lm = Model()
+    lm = Model(generation["model"]["name"])
     rows = []
-
-    for i, riddle in enumerate(load_riddles(LIMIT), 1):
+    for i, (riddle, previous) in enumerate(zip(riddles, generation["rows"]), 1):
         similarities = (vectors @ tfidf.transform([riddle["query"]]).T).toarray().ravel()
-        best = similarities.argsort()[::-1][:SHORTLIST]
-        candidates = [words[j] for j in best]
+        generated = previous["ranking"]
+        fused, lexical = rank_candidates(words, similarities, generated)
+        ranking = rerank_by_definition(lm, riddle["query"], fused)
+        rows.append({**riddle, "retrieval": lexical, "generated": generated,
+                     "fused": fused, "ranking": ranking})
+        if i % 20 == 0:
+            print(f"{i}/{len(riddles)}", flush=True)
 
-        trie, paths = make_trie(lm.tokenizer, candidates)
-        generated = generate_words(lm, riddle["query"], trie, paths, BEAMS)
-        ranking = rerank_by_definition(lm, riddle["query"], generated)
-        rows.append({**riddle, "retrieval": candidates, "generated": generated,
-                     "ranking": ranking})
-        print(f"{i}/{LIMIT}: {ranking[0]}", flush=True)
-
-    lexical = accuracy([{**r, "ranking": r["retrieval"]} for r in rows])
-    plain = accuracy([{**r, "ranking": r["generated"]} for r in rows])
-    final = accuracy(rows)
-    recall = sum(r["answer"] in r["retrieval"] for r in rows) / len(rows)
-
-    print("TF-IDF:", lexical)
-    print("Generacja:", plain)
-    print("Po rerankingu:", final)
-    print(f"Recall@{SHORTLIST}: {recall:.1%}")
-
-    save_result("results/zad3.json", {
-        "model": lm.info(), "tfidf": lexical, "generation": plain,
-        "reranking": final, "recall": recall, "rows": rows,
-    })
+    summary = {"tfidf": accuracy([{**r, "ranking": r["retrieval"]} for r in rows]),
+               "generation": accuracy([{**r, "ranking": r["generated"]} for r in rows]),
+               "before_reranking": accuracy([{**r, "ranking": r["fused"]} for r in rows]),
+               "combined": accuracy(rows)}
+    print(summary)
+    save_result(args.output, {"model": generation["model"], "vocabulary_size": len(words),
+                              "definitions_sha256": hashlib.sha256(args.definitions.read_bytes()).hexdigest(),
+                              "summary": summary, "rows": rows})
 
 
 if __name__ == "__main__":
